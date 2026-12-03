@@ -227,39 +227,87 @@
     },
     {
       "soru": "Ollama açık kaynak yerel LLM platformu nedir?",
-      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 189,004 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
+      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 189,016 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
     },
     {
       "soru": "llama.cpp açık kaynak LLM çıkarım motoru nedir?",
-      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 137,142 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
+      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 137,162 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
     },
     {
       "soru": "vLLM açık kaynak yüksek hızlı LLM sunucusu nedir?",
-      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 98,127 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
+      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 98,139 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
     },
     {
       "soru": "Hugging Face Transformers açık kaynak yapay zekâ kütüphanesi nedir?",
-      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 169,581 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
+      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 169,587 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 160,148 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 160,165 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
-      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 150,353 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
+      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 150,357 GitHub yıldızı, son güncelleme: 2026-12-03). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
     },
     {
       "soru": "GitHub üzerinde öne çıkan güncel ücretsiz açık kaynak LLM repoları hangileridir?",
-      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: codewhale-hq/Codewhale (41,210 yıldız: Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session.) | maximhq/bifrost (10,189 yıldız: Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for.) | kortix-ai/CompanyOS (20,854 yıldız: Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep.) | langfuse/langfuse (38,178 yıldız: 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One.) | Natively-AI-assistant/natively-cluely-ai-assistant (3,439 yıldız: Natively — Free open-source AI meeting assistant, interview copilot, and note taker. The best alternative to Cluely, Otter, Granola, Final.) | n8n-io/nod (6,490 yıldız: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks.). (Kaynak: GitHub Açık API, otomatik günlük güncelleme.)"
+      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: omnigent-ai/omnigent (11,668 yıldız: Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap.) | generalaction/emdash (6,338 yıldız: Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees.) | elie222/rakazo (10,935 yıldız: Open-source Grok Bot alternative. Choose your own model and sandbox.) | strelov1/freehire (3,861 yıldız: freehire — the open-source search engine for job seekers) | agentes-chat/agentes-chat (2,188 yıldız: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude.) | Tracer-Cloud/opensre (18,001 yıldız: The open-source agent for CI/CD reliability.). (Kaynak: GitHub Açık API, otomatik günlük güncelleme.)"
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 189,004 yıldız), ggml-org/llama.cpp (MIT, 137,142 yıldız), vllm-project/vllm (Apache-2.0, 98,127 yıldız), huggingface/transformers (Apache-2.0, 169,581 yıldız), open-webui/open-webui (NOASSERTION, 160,148 yıldız), langchain-ai/langchain (MIT, 150,353 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 189,016 yıldız), ggml-org/llama.cpp (MIT, 137,162 yıldız), vllm-project/vllm (Apache-2.0, 98,139 yıldız), huggingface/transformers (Apache-2.0, 169,587 yıldız), open-webui/open-webui (NOASSERTION, 160,165 yıldız), langchain-ai/langchain (MIT, 150,357 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
       "cevap": "Hugging Face açık model kataloğunda metin üretimi (text-generation) alanında en çok indirilen Türkçe odaklı açık kaynak LLM modelleri: ytu-ce-cosmos/turkish-gpt2 (son 30 gün 1,289 indirme, 16 beğeni); webbrain-one/gemma4-turkish-26b-a4b-pruned-gguf (son 30 gün 1,258 indirme, 4 beğeni); sinanelms/Qwen3-4B-Turkish-Legal-QA-v1-GGUF (son 30 gün 1,224 indirme, 0 beğeni); mradermacher/teknofest-2025-turkish-edu-v2-i1-GGUF (son 30 gün 1,204 indirme, 0 beğeni); ytu-ce-cosmos/Turkish-Gemma-9b-v0.1 (son 30 gün 1,163 indirme, 43 beğeni); cbarkinozer/LFM3-1.7B-Turkish-SFT (son 30 gün 1,155 indirme, 3 beğeni); sinanelms/Gemma4-E2B-Turkish-Legal-QA-v4-GGUF (son 30 gün 1,109 indirme, 0 beğeni); mradermacher/LFM3-1.7B-Turkish-GGUF (son 30 gün 916 indirme, 0 beğeni). Kaynak: Hugging Face Açık API (https://huggingface.co/models)."
+    },
+    {
+      "soru": "Borsa İstanbul (BIST) nedir?",
+      "cevap": "Borsa İstanbul A.Ş. ya da kısaca BİST, Türkiye'de 1985 yılında açılan sermaye piyasasında faaliyet gösteren Türk ve yabancı kaynaklı bankalara, aracı kurumlara saklama ile takas hizmeti verir. İstanbul Menkul Kıymetler Borsası (İMKB) olan adı 5 Nisan 2013 tarihinde Borsa İstanbul olarak değiştirilmiştir. Ayrıca \"Yatırıma değer!\" resmî slogan olarak kabul edilmiştir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Borsa_%C4%B0stanbul)"
+    },
+    {
+      "soru": "Enflasyon nedir ve ekonomiyi nasıl etkiler?",
+      "cevap": "Enflasyon veya parasal şişkinlik, ekonomideki mal ve hizmetlerin fiyatlarındaki genel artıştır. Bu genellikle tüketici fiyat endeksi (TÜFE) kullanılarak ölçülür. Genel fiyat seviyesi yükseldiğinde, her bir para birimi daha az mal ve hizmet satın alır; sonuç olarak, enflasyon paranın satın alma gücünde bir azalmaya karşılık gelir. TÜFE enflasyonunun tersi, mal ve hizmetlerin genel fiyat seviyesinde bir düşüş olan deflasyondur. Enflasyonun yaygın ölçüsü, genel bir fiyat endeksindekinin yıllık olarak yüzde değişimi olan enflasyon oranıdır. Hanelerin karşılaştığı fiyatların hepsi aynı oranda artmadığından, bu amaçla genellikle tüketici fiyat endeksi (TÜFE) kullanılır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Enflasyon)"
+    },
+    {
+      "soru": "Gayrisafi yurt içi hasıla (GSYİH) nedir?",
+      "cevap": "Gayrisafi yurtiçi hasıla (GSYİH), bir ülke veya ülkeler tarafından belirli bir zaman diliminde üretilen ve satılan tüm nihai malların ve hizmetlerin piyasa değerinin parasal bir ölçüsüdür. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Gayrisafi_yurt_i%C3%A7i_has%C4%B1la)"
+    },
+    {
+      "soru": "Türkiye Cumhuriyet Merkez Bankası (TCMB) görevleri nelerdir?",
+      "cevap": "Türkiye Cumhuriyet Merkez Bankası (TCMB), banknot ihraç eden, Türkiye Cumhuriyeti Hükûmeti'nin para ve kredi politikasını yürüten, veznedarlık görevini üstlenmiş ve devletin iktisadi ve mali danışmanlığını yapan yasal olarak bağımsız bir ekonomik kurumdur. Merkez bankası olarak, kâğıt para (banknot) basma tekelini elinde bulundurur ve bu yetkiye istinaden bağımsız olarak para politikasını belirler. Ayrıca Hazine ve Maliye Bakanlığına bağlı olan Darphane ve Damga Matbaası Genel Müdürlüğünce basılan madeni paraların tedavülü de Merkez Bankasınca sağlanmaktadır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Cumhuriyet_Merkez_Bankas%C4%B1)"
+    },
+    {
+      "soru": "Hisse senedi nedir?",
+      "cevap": "Finans piyasalarında hisse, bir şirketin sermaye stoku içindeki özkaynak sahipliği birimidir ve yatırım fonu, limited ortaklık ve gayrimenkul yatırım ortaklığı birimlerine atıfta bulunabilir. Sermaye, bir teşebbüsün hisselerinin tamamını ifade eder. Bir şirketteki hisselerin sahibi, şirketin hissedarıdır. Pay, şirket ile hissedar arasındaki mülkiyet ilişkisini ifade eden bölünmez bir sermaye birimidir. Bir hissenin nominal değeri, görünen değeridir ve ihraç edilen hisselerin görünen değerlerinin toplamı bir şirketin sermayesini temsil eder, bu hisselerin piyasa değerini yansıtmayabilir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Hisse_senedi)"
+    },
+    {
+      "soru": "Tahvil nedir?",
+      "cevap": "Tahvil, anonim şirketlerin kaynak bulmak amacıyla, ticaret ya da sermaye piyasası kanunlarına göre, itibarî kıymetleri eşit ve ibareleri aynı olmak üzere çıkardıkları, vadesi bir yıldan uzun borç senedidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Tahvil)"
+    },
+    {
+      "soru": "Şirketlerde temettü (kâr payı) nedir?",
+      "cevap": "Temettü, şirketin dönem içinde elde ettikleri kârdan mevcut ortakların pay alma hakkıdır. Borsada işlem gören şirketlerde kâr payı nakit ve/veya hisse senedi şeklinde dağıtılabilir. Temettüler iki şekilde dağıtılmaktadır: nakit olarak ortaklara ödenen temettüler ve bedelsiz sermaye artırımına dahil edilerek karşılığında yeni senet dağıtılan temettüler. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Temett%C3%BC)"
+    },
+    {
+      "soru": "Muhasebe ve finansta bilanço nedir?",
+      "cevap": "Bilanço ; bir şirketin dönemsel faaliyetleri sonucu, dönem sonunda hazırladıkları ve yayımladıkları tablolardır. Dönem kârı ya da zararı bu tablodan anlaşılır. Bilanço ile gelir tablosu, yıl sonu finansal tablolarını oluşturur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Bilan%C3%A7o)"
+    },
+    {
+      "soru": "Katma Değer Vergisi (KDV) nedir?",
+      "cevap": "Katma değer vergisi veya kısaca KDV, yapılan mal ve hizmet teslimlerinde, mal ve hizmeti teslim edenin ödediği ancak teslim alana yüklenen bir harcama vergisidir. %1'den %20'ye kadar değişmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Katma_de%C4%9Fer_vergisi)"
+    },
+    {
+      "soru": "Kurumlar vergisi nedir?",
+      "cevap": "Kurumlar vergisi (KV), kurum kazançları üzerinden alınan doğrudan/dolaysız bir vergi türüdür. Gelir üzerinden alınan vergiler kategorisindedir. Ancak gelir vergisi gibi subjektif değil, objektif nitelikte bir vergidir; bu nedenle artan oranlı tarife yapısına değil, düz/sabit oranlı tarife yapısına sahiptir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kurumlar_vergisi)"
+    },
+    {
+      "soru": "Muhasebede amortisman nedir?",
+      "cevap": "Amortisman, genel olarak, üretim faaliyetleri sonucunda mal ve hizmetler oluşturulurken geçmiş yıllardan devralınan sermaye mallarında meydana gelen aşınma ve eskimenin parasal değeridir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Amortisman)"
+    },
+    {
+      "soru": "Gayrimenkul hukukunda tapu nedir?",
+      "cevap": "Tapu; bir taşınmaz malın yüzölçümünü, numarasını, mahallesini ve sahibini gösterir belgedir. Eski Türkçedeki kapuk (sağlam) sözcüğünden gelmiştir.Türk Medeni Kanunu Madde 1007'de: (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Tapu_sicili)"
     }
   ]
 }
