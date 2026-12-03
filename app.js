@@ -354,13 +354,13 @@
 
   function baglamOlustur(sorgu, sonuclar, sehir, terimler) {
     var parca = [];
-    (sonuclar || []).slice(0, 6).forEach(function (r) {
-      parca.push('S: ' + r.kayit.soru + '\nC: ' + r.kayit.cevap.slice(0, 900));
+    (sonuclar || []).slice(0, 8).forEach(function (r) {
+      parca.push('S: ' + r.kayit.soru + '\nC: ' + r.kayit.cevap.slice(0, 1400));
     });
-    (terimler || []).slice(0, 3).forEach(function (t) { parca.push('Terim: ' + t.terim + ' — ' + t.aciklama); });
+    (terimler || []).slice(0, 4).forEach(function (t) { parca.push('Terim: ' + t.terim + ' — ' + t.aciklama); });
     if (sehir) parca.push('Şehir: ' + sehirCevabi(sehir.sehir));
     var metin = parca.join('\n\n');
-    return metin.length > 7000 ? metin.slice(0, 7000) : metin;
+    return metin.length > 11000 ? metin.slice(0, 11000) : metin;
   }
 
   // ---------------------------------------------------------------- LLM KATMANI
@@ -496,8 +496,9 @@
       });
       if (!kalan.length) return { metin: sehirCevabi(sehir.sehir), kaynak: 'Şehir Bilgileri' };
     }
-    // 2) Birebir terim (ör. "tapu nedir") — kayıt birebir değilse sözlük önceliklidir
-    if (terimler.length && terimler[0].tam && (!en || en.kayitKapsam < 1)) {
+    var detayliSoru = sonuc.q.length >= 4 || /\b(nasil|adim|risk|fark|karsilastir|detay|ornek|hesapla|sart|belge|surec)\b/.test(duz);
+    // 2) Birebir terim (ör. "tapu nedir") — kısa tanım sorularında sözlük önceliklidir; detaylı sorularda LLM'e bağlam olarak gider
+    if (!detayliSoru && terimler.length && terimler[0].tam && (!en || en.kayitKapsam < 1)) {
       var t0 = terimler[0];
       return { metin: t0.terim + (t0.kategori ? ' (' + t0.kategori + ')' : '') + '\n' + t0.aciklama, kaynak: 'Terim Sözlüğü' };
     }
@@ -505,8 +506,8 @@
     if (en && en.guven >= AYAR.ESIK_DOGRUDAN && en.kapsam >= 0.8 && en.kayitKapsam >= 0.3) {
       return { metin: en.kayit.cevap, kaynak: 'Bilgi Bankası', guven: en.guven };
     }
-    // 4) Terim sözlüğü (terim sorunun büyük kısmını kapsıyorsa)
-    if (terimler.length && (!en || en.guven < 0.9)) {
+    // 4) Terim sözlüğü (yalnız kısa tanım sorularında; kapsamlı sorularda bağlam olarak LLM'e aktarılır)
+    if (!detayliSoru && terimler.length && (!en || en.guven < 0.9)) {
       return { metin: terimler.slice(0, 2).map(function (t) { return t.terim + (t.kategori ? ' (' + t.kategori + ')' : '') + '\n' + t.aciklama; }).join('\n\n'), kaynak: 'Terim Sözlüğü' };
     }
 
@@ -546,7 +547,7 @@
   }
 
   window.HasinderMotor = Object.freeze({
-    surum: '2.1.0',
+    surum: '2.2.0',
     llmSaglikKontrol: llmSaglikKontrol,
     tani: function () { return { llm: llmSaglik, sonLlmHatasi: sonLlmHatasi, kayit: bb.N, dosya: bb.dosyaSayisi, hatali: bb.hataliDosya, proxy: AYAR.LLM_PROXY_URL }; },
     ayar: AYAR,
@@ -561,21 +562,113 @@
 
   // ================================================================ SAYFA ARAYÜZÜ
   // Yalnız hasinder.ai ana sayfasında (#hasinder-app) çalışır; widget ile gömülen sitelerde çalışmaz.
-  function metniCiz(hedef, metin) {
-    String(metin).split('\n').forEach(function (satir) {
-      var p = document.createElement('p');
-      satir.split(/(https:\/\/[^\s]+)/g).forEach(function (parca) {
-        if (/^https:\/\/[^\s]+$/.test(parca)) {
-          var a = document.createElement('a');
-          a.href = parca; a.target = '_blank'; a.rel = 'noopener noreferrer';
-          a.textContent = parca.length > 60 ? parca.slice(0, 57) + '…' : parca;
-          p.appendChild(a);
-        } else if (parca) {
-          p.appendChild(document.createTextNode(parca));
-        }
-      });
-      hedef.appendChild(p);
+  // XSS korumalı saf DOM Markdown çizici (kalın, başlık, liste, tablo, alıntı, bağlantı)
+  function satirIciCiz(hedef, metin) {
+    var parcalar = String(metin).split(/(\*\*[^*]+\*\*|https:\/\/[^\s)]+)/g);
+    parcalar.forEach(function (parca) {
+      if (!parca) return;
+      if (/^\*\*[^*]+\*\*$/.test(parca)) {
+        var b = document.createElement('strong');
+        b.textContent = parca.slice(2, -2);
+        hedef.appendChild(b);
+      } else if (/^https:\/\/[^\s)]+$/.test(parca)) {
+        var a = document.createElement('a');
+        a.href = parca; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.textContent = parca.length > 60 ? parca.slice(0, 57) + '…' : parca;
+        hedef.appendChild(a);
+      } else {
+        hedef.appendChild(document.createTextNode(parca));
+      }
     });
+  }
+
+  function metniCiz(hedef, metin) {
+    var satirlar = String(metin).replace(/\r\n/g, '\n').split('\n');
+    var i = 0;
+    while (i < satirlar.length) {
+      var s = satirlar[i].trim();
+      if (!s) { i++; continue; }
+      // Yatay ayırıcı
+      if (/^[-*_]{3,}$/.test(s)) {
+        hedef.appendChild(document.createElement('hr'));
+        i++; continue;
+      }
+      // Markdown tablosu (| ... |)
+      if (/^\|.+\|$/.test(s)) {
+        var tSatirlar = [];
+        while (i < satirlar.length && /^\|.+\|$/.test(satirlar[i].trim())) {
+          var ham = satirlar[i].trim();
+          if (!/^\|[\s:|-]+\|$/.test(ham)) {
+            tSatirlar.push(ham.slice(1, -1).split('|').map(function (c) { return c.trim(); }));
+          }
+          i++;
+        }
+        if (tSatirlar.length) {
+          var sar = document.createElement('div'); sar.className = 'md-tablo-sar';
+          var tbl = document.createElement('table'); tbl.className = 'md-tablo';
+          tSatirlar.forEach(function (hucreler, rIdx) {
+            var tr = document.createElement('tr');
+            hucreler.forEach(function (h) {
+              var cell = document.createElement(rIdx === 0 ? 'th' : 'td');
+              satirIciCiz(cell, h);
+              tr.appendChild(cell);
+            });
+            tbl.appendChild(tr);
+          });
+          sar.appendChild(tbl);
+          hedef.appendChild(sar);
+        }
+        continue;
+      }
+      // Başlık (# .. ###)
+      var baslik = s.match(/^#{1,4}\s+(.+)$/);
+      if (baslik) {
+        var hEl = document.createElement('div'); hEl.className = 'md-baslik';
+        satirIciCiz(hEl, baslik[1]);
+        hedef.appendChild(hEl);
+        i++; continue;
+      }
+      // Alıntı (> ...)
+      if (/^>\s?/.test(s)) {
+        var bq = document.createElement('blockquote'); bq.className = 'md-not';
+        var notSatir = [];
+        while (i < satirlar.length && /^>\s?/.test(satirlar[i].trim())) {
+          notSatir.push(satirlar[i].trim().replace(/^>\s?/, ''));
+          i++;
+        }
+        satirIciCiz(bq, notSatir.join(' '));
+        hedef.appendChild(bq);
+        continue;
+      }
+      // Madde listesi (- veya • veya *)
+      if (/^[-•*]\s+/.test(s)) {
+        var ul = document.createElement('ul'); ul.className = 'md-liste';
+        while (i < satirlar.length && /^[-•*]\s+/.test(satirlar[i].trim())) {
+          var li = document.createElement('li');
+          satirIciCiz(li, satirlar[i].trim().replace(/^[-•*]\s+/, ''));
+          ul.appendChild(li);
+          i++;
+        }
+        hedef.appendChild(ul);
+        continue;
+      }
+      // Numaralı liste (1. ...)
+      if (/^\d+\.\s+/.test(s)) {
+        var ol = document.createElement('ol'); ol.className = 'md-liste';
+        while (i < satirlar.length && /^\d+\.\s+/.test(satirlar[i].trim())) {
+          var oli = document.createElement('li');
+          satirIciCiz(oli, satirlar[i].trim().replace(/^\d+\.\s+/, ''));
+          ol.appendChild(oli);
+          i++;
+        }
+        hedef.appendChild(ol);
+        continue;
+      }
+      var p = document.createElement('p');
+      satirIciCiz(p, s);
+      hedef.appendChild(p);
+      i++;
+    }
   }
 
   function sayfaBaslat() {

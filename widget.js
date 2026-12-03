@@ -50,6 +50,12 @@
     '.hw-k{align-self:flex-end;background:#ccfbf1;color:#134e4a}' +
     '.hw-a{align-self:flex-start;background:#fff;border:1px solid #e5e7eb}' +
     '.hw-a a{color:#0f766e}' +
+    '.hw-a p{margin:0 0 5px}.hw-a p:last-of-type{margin-bottom:0}' +
+    '.hw-a ul,.hw-a ol{margin:4px 0 6px 16px}.hw-a li{margin:2px 0}' +
+    '.hw-a blockquote{margin:6px 0;padding:6px 8px;border-left:3px solid #0d9488;background:#f0fdfa;border-radius:4px;font-size:12.5px}' +
+    '.hw-a table{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0}' +
+    '.hw-a th,.hw-a td{border:1px solid #e5e7eb;padding:4px 6px;text-align:left}' +
+    '.hw-a th{background:#f0fdfa;color:#0f766e}' +
     '.hw-kay{display:block;margin-top:6px;font-size:11px;color:#6b7280}' +
     '.hw-bekle{color:#6b7280;font-style:italic}' +
     '.hw-oneriler{display:flex;flex-wrap:wrap;gap:6px}' +
@@ -72,17 +78,91 @@
     '@media (prefers-reduced-motion:no-preference){.sabit.acik{animation:hwAc .18s ease-out}}' +
     '@keyframes hwAc{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}';
 
-  function metniCiz(hedef, metin) {
-    String(metin).split(/(https:\/\/[^\s]+)/g).forEach(function (parca) {
-      if (/^https:\/\/[^\s]+$/.test(parca)) {
+  function satirIciCiz(hedef, metin) {
+    String(metin).split(/(\*\*[^*]+\*\*|https:\/\/[^\s)]+)/g).forEach(function (parca) {
+      if (!parca) return;
+      if (/^\*\*[^*]+\*\*$/.test(parca)) {
+        var b = document.createElement('strong');
+        b.textContent = parca.slice(2, -2);
+        hedef.appendChild(b);
+      } else if (/^https:\/\/[^\s)]+$/.test(parca)) {
         var a = document.createElement('a');
         a.href = parca; a.target = '_blank'; a.rel = 'noopener noreferrer';
         a.textContent = parca.length > 50 ? parca.slice(0, 47) + '…' : parca;
         hedef.appendChild(a);
-      } else if (parca) {
+      } else {
         hedef.appendChild(document.createTextNode(parca));
       }
     });
+  }
+
+  function metniCiz(hedef, metin) {
+    var satirlar = String(metin).replace(/\r\n/g, '\n').split('\n');
+    var i = 0;
+    while (i < satirlar.length) {
+      var s = satirlar[i].trim();
+      if (!s) { i++; continue; }
+      if (/^[-*_]{3,}$/.test(s)) { i++; continue; }
+      if (/^\|.+\|$/.test(s)) {
+        var rows = [];
+        while (i < satirlar.length && /^\|.+\|$/.test(satirlar[i].trim())) {
+          var ham = satirlar[i].trim();
+          if (!/^\|[\s:|-]+\|$/.test(ham)) rows.push(ham.slice(1, -1).split('|').map(function (c) { return c.trim(); }));
+          i++;
+        }
+        if (rows.length) {
+          var tbl = document.createElement('table');
+          rows.forEach(function (cells, rIdx) {
+            var tr = document.createElement('tr');
+            cells.forEach(function (c) {
+              var td = document.createElement(rIdx === 0 ? 'th' : 'td');
+              satirIciCiz(td, c);
+              tr.appendChild(td);
+            });
+            tbl.appendChild(tr);
+          });
+          hedef.appendChild(tbl);
+        }
+        continue;
+      }
+      if (/^>\s?/.test(s)) {
+        var bq = document.createElement('blockquote');
+        var notlar = [];
+        while (i < satirlar.length && /^>\s?/.test(satirlar[i].trim())) {
+          notlar.push(satirlar[i].trim().replace(/^>\s?/, ''));
+          i++;
+        }
+        satirIciCiz(bq, notlar.join(' '));
+        hedef.appendChild(bq);
+        continue;
+      }
+      if (/^[-•*]\s+/.test(s)) {
+        var ul = document.createElement('ul');
+        while (i < satirlar.length && /^[-•*]\s+/.test(satirlar[i].trim())) {
+          var li = document.createElement('li');
+          satirIciCiz(li, satirlar[i].trim().replace(/^[-•*]\s+/, ''));
+          ul.appendChild(li);
+          i++;
+        }
+        hedef.appendChild(ul);
+        continue;
+      }
+      if (/^\d+\.\s+/.test(s)) {
+        var ol = document.createElement('ol');
+        while (i < satirlar.length && /^\d+\.\s+/.test(satirlar[i].trim())) {
+          var oli = document.createElement('li');
+          satirIciCiz(oli, satirlar[i].trim().replace(/^\d+\.\s+/, ''));
+          ol.appendChild(oli);
+          i++;
+        }
+        hedef.appendChild(ol);
+        continue;
+      }
+      var p = document.createElement('p');
+      satirIciCiz(p, s.replace(/^#{1,4}\s+/, ''));
+      hedef.appendChild(p);
+      i++;
+    }
   }
 
   function el(etiket, sinif, metin) {
