@@ -1,0 +1,141 @@
+{
+  "dataset": [
+    {
+      "soru": "Arsa değer analizi nokta bazında (ada/parsel) nasıl yapılır ve hangi parametreler kullanılır?",
+      "cevap": "Ada ve parsel bazında profesyonel arsa değer analizi 5 katmanda yapılır: 1) Kadastro ve Tapu Doğrulama (TKGM Parsel Sorgu / MEGSİS): İl, ilçe, mahalle/köy, ada, parsel, pafta, yüzölçümü, tapu niteliği (arsa, tarla, bağ, bahçe, zeytinlik), hisse durumu ve geometri/cephe bilgisi alınır. 2) İmar ve Yapılaşma Hakkı (e-Plan / Belediye e-İmar): İmar fonksiyonu (konut, ticaret, sanayi, turizm, tarım), TAKS, KAKS (Emsal), Hmax (maksimum yükseklik), çekme mesafeleri, plan notları ve henüz imar uygulaması yapılmamışsa DOP (Düzenleme Ortaklık Payı — yasal üst sınır %45) kesintisi hesaplanır. 3) Emsal Karşılaştırma: Aynı mahalle veya en fazla 1-2 km yarıçaptaki, benzer imar ve yüzölçümüne (±%30) sahip güncel emsaller toplanır; en düşük ve en yüksek aykırı değerler elenerek ortalama ve medyan TL/m² bulunur. 4) Altyapı ve Konum Düzeltmesi: Asfalt/stabilize/toprak/kadastral yol durumu, elektrik, su, doğalgaz, eğim, köşe parsel avantajı, ana arter/ulaşım yakınlığı fiyata katsayı olarak yansıtılır. 5) Hukuki ve Doğal Risk Analizi: Şerh, ipotek, haciz, sit alanı, kıyı kenar çizgisi, orman/2B, tarım büyük ova koruma alanı ve aktif deprem fayı kontrol edilir. Kesin ve resmi değerleme için SPK lisanslı gayrimenkul değerleme uzmanına ve ilgili belediye/TKGM kayıtlarına başvurulmalıdır.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "TAKS, KAKS (Emsal) ve kat adedi ile bir arsanın inşaat alanı ve kat karşılığı değeri nasıl hesaplanır?",
+      "cevap": "Bir imar parselinin inşaat potansiyeli üç temel formülle hesaplanır: 1) Maksimum Taban Oturumu = Net İmar Parseli Alanı x TAKS. (Örn: 1.000 m² net arsa ve TAKS 0.30 için zemin oturumu en fazla 300 m² olur; planlarda belirtilmemişse ayrık/blok nizamda genellikle 0.40'ı geçmez.) 2) Toplam Emsal İnşaat Alanı = Net İmar Parseli Alanı x KAKS (Emsal). (Örn: 1.000 m² ve KAKS 1.50 için 1.500 m² emsale dahil inşaat alanı çıkar.) 3) Yaklaşık Kat Adedi = Emsal İnşaat Alanı / Taban Alanı (1.500 / 300 = 5 kat); ancak belediye imar planındaki Hmax veya kat adedi sınırı bağlayıcıdır. 4) Geliştirme (Artık Değer) Yaklaşımı: Üretilebilecek satılabilir toplam net/brüt daire veya ticari alan, bölgedeki yeni konut m² satış fiyatıyla çarpılarak toplam proje hasılatı bulunur; bu hasılatın arsa sahibine düşen kat karşılığı oranı (bölgeye göre genellikle %30-%55) arsanın geliştirme değerini gösterir. Terkler (DOP) ve belediye plan notlarındaki emsal harici alanlar (otopark, sığınak, balkon limitleri) mutlaka belediyeden alınacak resmi İmar Durum Belgesi ile teyit edilmelidir.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "Konut değerleme (AVM - Otomatik Değerleme Modeli) nasıl çalışır ve hangi kriterleri kullanır?",
+      "cevap": "Otomatik Konut Değerleme Modelleri (AVM), çoklu veri katmanını birleştirerek piyasa değeri ve güven aralığı üretir: 1) Konum ve Mikro-Bölge: İl, ilçe, mahalle ve sokak/site bazında birim m² fiyatı; metro, okul, hastane, sahil ve ticaret merkezlerine mesafe. 2) Fiziksel Özellikler: Brüt ve net m², oda sayısı (1+1, 2+1, 3+1 vb.), bina yaşı, bulunduğu kat ve toplam kat sayısı, asansör, otopark, güvenlik/site imkânları, cephe/manzara ve ısıtma sistemi (kombi, merkezi, yerden ısıtma, soba). 3) Hukuki ve Teknik Durum: Kat mülkiyeti (iskanlı) ile kat irtifakı/hisseli tapu farkı, krediye uygunluk, bina deprem yönetmeliği dönemi (1999 öncesi, 2000-2018, 2018 sonrası TBDY) ve zemin sınıfı. 4) Piyasa Emsalleri ve Trend: Aynı mahalledeki son 3-6 aylık satılık ve kiralık ilanların aykırı değerlerden arındırılmış medyan m² değeri, ortalama pazarlama süresi (satış hızı) ve TCMB Konut Fiyat Endeksi (KFE) trendi. 5) Gelir Yaklaşımı: Güncel kira değeri ile bölgesel kira çarpanı (amortisman süresi) çarpılarak emsal fiyatıyla çapraz doğrulama yapılır.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "Konut ve gayrimenkulde kira çarpanı ve amortisman süresi (geri dönüş süresi) nasıl hesaplanır?",
+      "cevap": "Kira çarpanı ve amortisman süresi, bir gayrimenkulün fiyatının kira gelirine göre ne kadar makul olduğunu ölçen temel yatırım göstergeleridir. Formüller: Aylık Kira Çarpanı = Satış Fiyatı / Aylık Brüt Kira; Yıllık Amortisman (Geri Dönüş) Süresi = Satış Fiyatı / (Aylık Brüt Kira x 12); Brüt Yıllık Kira Getirisi (%) = (Yıllık Brüt Kira / Satış Fiyatı) x 100. Örnek: 4.500.000 TL değerindeki bir konut aylık 25.000 TL kira getiriyorsa yıllık kira 300.000 TL olur; amortisman süresi 4.500.000 / 300.000 = 15 yıl (180 ay), yıllık brüt kira getirisi %6,67'dir. Türkiye genelinde konut amortisman süreleri bölgeye ve piyasa döngüsüne göre genellikle 12-18 yıl arasında değişir; ticari mülklerde bu süre daha kısa olabilir. Net getiri hesabında emlak vergisi, gelir vergisi, aidat/bakım ve olası boş kalma süreleri de dikkate alınmalıdır.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "Premium bölge analizi nasıl yapılır ve hangi açık resmi veriler kullanılır?",
+      "cevap": "Premium bölge analizi bir gayrimenkulü tekil parselin ötesinde mahalle/ilçe makro dinamikleriyle 6 ana boyutta puanlar (0-100): 1) Lokasyon ve Erişilebilirlik: Ana ulaşım aksları, raylı sistem, havalimanı, eğitim/sağlık tesisleri ve günlük yaşam merkezlerine erişim. 2) Yatırım ve Fiyat Trendi: TCMB EVDS Konut Fiyat Endeksi (KFE), il/ilçe yıllık nominal ve reel fiyat değişimi, kira çarpanı/amortisman süresi ve pazarlama hızı. 3) Altyapı ve İmar Gelişimi: e-Plan onaylı yeni imar planları, kentsel dönüşüm alanları, organize sanayi/lojistik ve kamu ulaşım yatırımları. 4) Demografi ve Talep (TÜİK): Nüfus artış hızı, göç dengesi, yaş dağılımı, hanehalkı büyüklüğü, eğitim/gelir profili ve yıllık konut satış/yapı ruhsatı hacmi. 5) Risk Profili: AFAD deprem tehlike haritası (PGA ivme değeri), zemin sıvılaşma/heyelan/taşkın riski, sit/koruma kısıtları ve UYAP icra yoğunluğu. 6) Gelecek Projeksiyonu: Arz-talep dengesi, yeni yapı ruhsatı stoku ve orta-uzun vadeli gelişim koridoru potansiyeli.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "Belediye rayiç bedeli ile gerçek piyasa değeri (ederi) arasındaki fark nedir?",
+      "cevap": "Belediye rayiç bedeli (asgari ölçüde arsa ve arazi metrekare birim değeri), 4 yılda bir takdir komisyonları tarafından belirlenen ve emlak vergisi ile tapu harcı tabanını oluşturan resmi vergi değeridir. Gerçek piyasa değeri ise açık piyasada alıcı ve satıcının güncel arz-talep koşullarında uzlaştığı fiili işlem bedelidir. Türkiye'de belediye rayiç bedelleri çoğu bölgede gerçek piyasa değerinin çok altında kalır; bu nedenle rayiç bedel yalnızca taban referans ve vergi/harç kontrolü için kullanılır, gerçek değerleme ise güncel emsal karşılaştırma, gelir (kira çarpanı) ve maliyet/geliştirme yaklaşımlarıyla yapılır. Tapu harcı (alıcı %2 + satıcı %2 = toplam %4) kanunen gerçek satış bedeli üzerinden beyan edilmelidir ve belediye rayiç bedelinden düşük gösterilemez.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "TKGM Parsel Sorgu, MEGSİS ve e-Plan verileri gayrimenkul analizinde nasıl kullanılır?",
+      "cevap": "TKGM (Tapu ve Kadastro Genel Müdürlüğü) MEGSİS altyapısı ve Parsel Sorgu servisi (https://parselsorgu.tkgm.gov.tr), Türkiye genelindeki parsellerin resmi kadastro sınırlarını (vektörel geometri), koordinatlarını, tapu yüzölçümünü, pafta numarasını ve taşınmaz niteliğini (arsa, tarla, kargir ev vb.) sağlar. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı e-Plan sistemi ile TUCBS (Türkiye Ulusal Coğrafi Bilgi Sistemi) standartları ise onaylı nazım ve uygulama imar planlarını sunar. Nokta analizinde önce TKGM ile parselin konumu, gerçek alanı ve şekli doğrulanır; ardından e-Plan ve ilgili belediyenin e-İmar sistemi üzerinden imar fonksiyonu, TAKS/KAKS ve terk durumu kontrol edilir. Resmi mülkiyet kısıtlamaları (şerh, ipotek, haciz, irtifak) kişisel veri olduğundan yalnızca malikin WebTapu (https://webtapu.tkgm.gov.tr) kaydından veya yetkili sorgudan doğrulanabilir.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "UYAP e-Satış icra ve ihale verileri emlak değerlemesinde nasıl değerlendirilir?",
+      "cevap": "UYAP e-Satış portalında yayımlanan gayrimenkul icra ve ortaklığın giderilmesi (izale-i şuyu) ilanları, mahkemece atanan bilirkişilerin hazırladığı kıymet takdiri (muhammen bedel), parsel özellikleri, imar durumu ve yapı sınıfı özetlerini içerir. Bu veriler bölgedeki resmi bilirkişi değerlendirmelerini görmek için faydalı bir ikincil referanstır. Ancak kıymet takdiri raporları satış tarihinden aylar veya 1-2 yıl önce hazırlanmış olabileceğinden enflasyon/piyasa artışı dikkate alınmalı; ayrıca ihalede taşınmazın mevcut tahliye, kiracı, şerh ve KDV/damga vergisi yükümlülükleri şartnameden mutlaka kontrol edilmelidir.",
+      "kategori": "emlak-nokta-analiz"
+    },
+    {
+      "soru": "Marmara Bölgesi arsa ve konut değerleme dinamikleri nelerdir?",
+      "cevap": "Marmara Bölgesi (İstanbul, Kocaeli, Bursa, Tekirdağ, Sakarya, Balıkesir, Çanakkale, Edirne, Kırklareli, Yalova, Bilecik) Türkiye'nin en yüksek gayrimenkul işlem hacmine ve en geniş fiyat makasına sahip bölgesidir. Konut değerlemesinde İstanbul'da merkezi/raylı sistem ve Boğaz-sahil aksları yüksek m² değerine sahipken, bina yaşı ve 2018 TBDY deprem uyumu fiyatta belirleyici fark yaratır. Arsa analizinde İstanbul çeperi (Arnavutköy, Çatalca, Silivri, Şile), Tekirdağ/Çorlu-Çerkezköy-Kapaklı sanayi hattı, Kocaeli/Gebze-Dilovası lojistik kuşağı, Sakarya/Sapanca-Karasu ve Çanakkale Köprüsü/Kuzey Marmara otoyolu etkileşimindeki koridorlar öne çıkar. Tarım arazilerinde büyük ova koruma alanı ve su havzası (İSKİ vb.) mutlak/kısa mesafe koruma sınırları mutlaka kontrol edilmelidir.",
+      "kategori": "bolge-profili"
+    },
+    {
+      "soru": "Ege Bölgesi arsa ve konut değerleme dinamikleri nelerdir?",
+      "cevap": "Ege Bölgesi (İzmir, Muğla, Aydın, Manisa, Denizli, Afyonkarahisar, Kütahya, Uşak) kıyı turizm/yazlık şeridi ile iç kesim tarım ve sanayi havzası arasında keskin değer farklılıkları gösterir. Muğla (Bodrum, Fethiye, Marmaris, Datça, Urla-Çeşme aksı) ve İzmir kıyı ilçelerinde arsa ve villa m² fiyatları çok yüksektir; ancak kıyı kenar çizgisi, 1./2./3. derece arkeolojik veya doğal sit alanları, özel çevre koruma bölgesi (ÖÇK) ve zeytinlik kanunu (3573 sayılı Kanun) yapılaşma kısıtları değerlemede en kritik risk faktörleridir. İç Ege'de (Manisa OSB, Denizli sanayi, İzmir Torbalı-Kemalpaşa-Menemen) konut amortisman süreleri kıyı yazlık bölgelere kıyasla daha dengeli olup düzenli kira ve sanayi/lojistik arsa talebi öne çıkar.",
+      "kategori": "bolge-profili"
+    },
+    {
+      "soru": "Akdeniz Bölgesi arsa ve konut değerleme dinamikleri nelerdir?",
+      "cevap": "Akdeniz Bölgesi (Antalya, Mersin, Adana, Hatay, Isparta, Burdur, Kahramanmaraş, Osmaniye) turizm, sera tarımı, liman ticareti ve yabancı/yerli göç dinamikleriyle şekillenir. Antalya (Konyaaltı, Muratpaşa, Kaş, Alanya, Döşemealtı, Serik) yüksek kira getirisi ve turizm sezon etkisiyle öne çıkarken, Mersin (Mezitli, Yenişehir, Erdemli, Tarsus) liman, Çukurova Havalimanı ve görece erişilebilir fiyatlarıyla hızlı büyüme gösteren bir aks oluşturur. Arsa analizinde tarım/seracılık verimliliği, sulama ve enerji altyapısı, orman/2B sınırları ve turizm tesis imarı belirleyicidir. Doğu Akdeniz illerinde (Hatay, Kahramanmaraş, Adana, Osmaniye) zemin etüdü, deprem yönetmeliği ve yeni rezerv/imar alanları konut ve arsa değerlemesinde birincil kontrol maddesidir.",
+      "kategori": "bolge-profili"
+    },
+    {
+      "soru": "İç Anadolu Bölgesi arsa ve konut değerleme dinamikleri nelerdir?",
+      "cevap": "İç Anadolu Bölgesi (Ankara, Konya, Kayseri, Eskişehir, Sivas, Aksaray, Nevşehir, Niğde, Kırıkkale, Kırşehir, Karaman, Yozgat, Çankırı) yüksek arsa arzı, planlı genişleme koridorları ve nispeten düşük deprem riskli geniş alanlarıyla dengeli bir piyasa yapısına sahiptir. Ankara'da Çankaya, Gölbaşı, Yenimahalle, Etimesgut/Bağlıca-Yaşamkent ve Temelli/Polatlı sanayi-lojistik hattı; Konya, Kayseri ve Eskişehir'de üniversite, OSB ve hızlı tren bağlantılı yeni gelişim bölgeleri öne çıkar. Geniş yüzölçümlü tarlalarda kadastral yol, sulama/kuyu imkânı, arazi toplulaştırma durumu ve 5403 sayılı Toprak Koruma Kanunu bölünemez asgari arazi büyüklüğü kuralları değerlemede kritik rol oynar.",
+      "kategori": "bolge-profili"
+    },
+    {
+      "soru": "Karadeniz Bölgesi arsa ve konut değerleme dinamikleri nelerdir?",
+      "cevap": "Karadeniz Bölgesi (Samsun, Trabzon, Ordu, Sakarya-Düzce-Bolu geçişi, Zonguldak, Rize, Giresun, Tokat, Çorum, Amasya, Kastamonu, Karabük, Bartın, Sinop, Artvin, Gümüşhane, Bayburt) topografya nedeniyle imarlı düz arsa arzının kısıtlı olduğu bir yapıdadır. Samsun (Atakum), Trabzon (Ortahisar, Yomra) ve Ordu (Altınordu) bölgesel ticaret, üniversite ve turizm merkezleri olarak yüksek konut likiditesi sunar. Arsa ve arazi değerlemesinde eğim/heyelan riski, dere yatağı/taşkın sınırı, fındık/çay bahçesi tapu vasfı, kadastro yolu açıklığı ve kentsel/kırsal altyapı erişimi fiyatı doğrudan %30-%60 oranında etkiler.",
+      "kategori": "bolge-profili"
+    },
+    {
+      "soru": "Doğu Anadolu ve Güneydoğu Anadolu Bölgeleri arsa ve konut değerleme dinamikleri nelerdir?",
+      "cevap": "Güneydoğu Anadolu (Gaziantep, Şanlıurfa, Diyarbakır, Mardin, Batman, Adıyaman, Siirt, Şırnak, Kilis) genç nüfus artışı, güçlü sanayi/ihracat merkezleri (Gaziantep OSB, Diyarbakır, Şanlıurfa) ve yüksek yeni konut talebiyle öne çıkar. Doğu Anadolu'da (Erzurum, Malatya, Elazığ, Van, Kars, Erzincan, Ağrı, Bitlis, Muş, Bingöl, Iğdır, Ardahan, Hakkâri, Tunceli) üniversite, sınır ticareti, lojistik ve tarım/hayvancılık merkezleri değer belirleyicidir. Her iki bölgede de konut değerlemesinde yeni deprem yönetmeliği (2018 TBDY), ısı yalıtımı/doğalgaz erişimi ve yeni uydu kent/rezerv yapı alanlarına yakınlık; tarla ve arsa değerlemesinde ise sulama projeleri (GAP vb.), mera/hazine sınırları ve tapu hisse/kadastro netliği mutlaka kontrol edilmelidir.",
+      "kategori": "bolge-profili"
+    },
+    {
+      "soru": "Gayrimenkul CRM, MLS ve EİDS nedir; emlak ofislerinde değerleme ve satış sürecine nasıl bağlanır?",
+      "cevap": "Gayrimenkul CRM (Müşteri İlişkileri Yönetimi), satıcı/malik, alıcı, kiracı ve portföy kayıtlarını tek boru hattında (pipeline) yöneterek randevu, arama geçmişi, teklif ve WhatsApp/e-posta iletişimini otomatikleştirir. MLS (Multiple Listing Service), yetki belgeli emlak ofislerinin portföy ve alıcı taleplerini güvenli ve komisyon paylaşım kurallarıyla ortak havuzda eşleştirmesini sağlar. EİDS (Elektronik İlan Doğrulama Sistemi) ise Ticaret Bakanlığı tarafından yürütülen, taşınmaz sahibinin e-Devlet üzerinden yetki vermesiyle sahte/mükerrer ilanları önleyen resmi doğrulama sistemidir. Değerleme motoru CRM ve MLS ile entegre çalıştığında, sisteme yeni eklenen bir portföyün emsal raporu anında çıkarılır ve uygun bütçeli alıcı talepleriyle otomatik eşleştirilir.",
+      "kategori": "emlak-crm-mls"
+    },
+    {
+      "soru": "Otonom çoklu yapay zekâ ajan (multi-agent) mimarisi ile gayrimenkul nokta analizi nasıl çalışır?",
+      "cevap": "Otonom çoklu ajan mimarisi, karmaşık bir gayrimenkul değerleme talebini uzman alt görevlere böler: 1) Veri Toplama Ajanı: TKGM parsel öznitelikleri, e-Plan imar bilgileri, TCMB Konut Fiyat Endeksi, TÜİK demografi/satış verileri ve izinli emsal havuzunu toplar. 2) Doğrulama ve Temizlik Ajanı: Eksik alanları, aykırı fiyatları, tapu niteliği/imar çelişkilerini ve hukuki riskleri (şerh, sit, DOP) işaretler. 3) Hesaplama ve Skorlama Ajanı: Emsal medyanı, TAKS/KAKS inşaat alanı, kira çarpanı/amortisman süresi ve 6 boyutlu bölge skorlarını deterministik formüllerle hesaplar. 4) Raporlama Ajanı (hasinder.ai): Yalnızca doğrulanmış sayısal veriler üzerinden şeffaf, spekülasyondan uzak, kaynaklı ve SPK ekspertiz uyarılı Türkçe değerleme raporu üretir.",
+      "kategori": "emlak-nokta-analiz"
+    }
+  ],
+  "terimler": [
+    {
+      "terim": "AVM (Otomatik Değerleme Modeli)",
+      "kategori": "Değerleme",
+      "aciklama": "Büyük veri, emsal ilanlar, resmi endeksler ve makine öğrenmesi kullanarak bir gayrimenkulün tahmini piyasa değerini ve güven aralığını saniyeler içinde hesaplayan yazılım modeli."
+    },
+    {
+      "terim": "Kira Çarpanı",
+      "kategori": "Yatırım",
+      "aciklama": "Gayrimenkulün satış fiyatının aylık brüt kira bedeline bölünmesiyle elde edilen ve yatırım geri dönüş hızını gösteren katsayı (ay cinsinden)."
+    },
+    {
+      "terim": "Amortisman Süresi",
+      "kategori": "Yatırım",
+      "aciklama": "Bir gayrimenkulün satın alma bedelinin yıllık brüt kira geliriyle kaç yılda geri kazanılacağını gösteren süre (Satış Fiyatı / Yıllık Kira)."
+    },
+    {
+      "terim": "DOP (Düzenleme Ortaklık Payı)",
+      "kategori": "İmar",
+      "aciklama": "İmar Kanunu 18. madde uygulaması sırasında yol, park, okul, cami gibi kamu alanları için ham araziden bedelsiz olarak düşülen yasal pay (üst sınır %45)."
+    },
+    {
+      "terim": "Hmax (Yençok)",
+      "kategori": "İmar",
+      "aciklama": "İmar planında bir parsel üzerinde yapılacak binanın metre veya kat adedi cinsinden ulaşabileceği azami yükseklik sınırı."
+    },
+    {
+      "terim": "MEGSİS",
+      "kategori": "Kadastro",
+      "aciklama": "Tapu ve Kadastro Genel Müdürlüğü'nün tapu kayıtları ile kadastro vektör haritalarını bütünleştirdiği Mekânsal Gayrimenkul Sistemi."
+    },
+    {
+      "terim": "TUCBS",
+      "kategori": "CBS",
+      "aciklama": "Türkiye Ulusal Coğrafi Bilgi Sistemi; kamu kurumlarının coğrafi verilerini ortak standartlarda paylaşmasını sağlayan ulusal altyapı."
+    },
+    {
+      "terim": "e-Plan",
+      "kategori": "İmar",
+      "aciklama": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından yürütülen, onaylı mekânsal ve imar planlarının dijital kayıt ve paylaşım sistemi."
+    },
+    {
+      "terim": "KFE (Konut Fiyat Endeksi)",
+      "kategori": "Ekonomi",
+      "aciklama": "TCMB tarafından kalite etkisinden arındırılmış şekilde yayımlanan ve Türkiye ile bölgesel bazda konut fiyat değişimlerini izleyen resmi endeks."
+    },
+    {
+      "terim": "EİDS (Elektronik İlan Doğrulama Sistemi)",
+      "kategori": "Mevzuat",
+      "aciklama": "Ticaret Bakanlığı tarafından yürütülen, emlak ilanlarının malik onayı ve yetki belgesiyle doğrulanmasını zorunlu kılan resmi sistem."
+    },
+    {
+      "terim": "MLS (Multiple Listing Service)",
+      "kategori": "CRM / Portföy",
+      "aciklama": "Yetkili gayrimenkul danışmanlarının ve ofislerinin portföy ile alıcı taleplerini belirli paylaşım kurallarıyla ortak havuzda eşleştirdiği sistem."
+    }
+  ]
+}
