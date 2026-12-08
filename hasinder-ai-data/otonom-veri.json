@@ -151,27 +151,27 @@
     },
     {
       "soru": "1 Amerikan Doları kaç Türk Lirası?",
-      "cevap": "Güncel döviz verilerine göre 1 Amerikan Doları 51.00 Türk Lirası değerindedir (döviz kuru tarihi: 2026-12-04). Kaynak: Frankfurter App (https://api.frankfurter.app)."
+      "cevap": "Güncel döviz verilerine göre 1 Amerikan Doları 51.02 Türk Lirası değerindedir (döviz kuru tarihi: 2026-12-07). Kaynak: Frankfurter App (https://api.frankfurter.app)."
     },
     {
       "soru": "TCMB güncel Amerikan Doları (USD) kuru ne kadar?",
-      "cevap": "TCMB resmî günlük döviz bültenine göre (04.12.2026) 1 Amerikan Doları (USD) döviz alış 50.8084 TL, döviz satış 50.8999 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
+      "cevap": "TCMB resmî günlük döviz bültenine göre (07.12.2026) 1 Amerikan Doları (USD) döviz alış 50.9287 TL, döviz satış 51.0205 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
     },
     {
       "soru": "TCMB güncel Euro (EUR) kuru ne kadar?",
-      "cevap": "TCMB resmî günlük döviz bültenine göre (04.12.2026) 1 Euro (EUR) döviz alış 54.8849 TL, döviz satış 54.9838 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
+      "cevap": "TCMB resmî günlük döviz bültenine göre (07.12.2026) 1 Euro (EUR) döviz alış 55.2517 TL, döviz satış 55.3512 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
     },
     {
       "soru": "TCMB güncel İngiliz Sterlini (GBP) kuru ne kadar?",
-      "cevap": "TCMB resmî günlük döviz bültenine göre (04.12.2026) 1 İngiliz Sterlini (GBP) döviz alış 65.6076 TL, döviz satış 65.9496 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
+      "cevap": "TCMB resmî günlük döviz bültenine göre (07.12.2026) 1 İngiliz Sterlini (GBP) döviz alış 66.0875 TL, döviz satış 66.4320 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
     },
     {
       "soru": "TCMB güncel resmi döviz kurları (USD, EUR, GBP ve diğerleri) nelerdir?",
-      "cevap": "TCMB resmî günlük döviz kurları (04.12.2026): USD: Alış 50.8084 TL / Satış 50.8999 TL; EUR: Alış 54.8849 TL / Satış 54.9838 TL; GBP: Alış 65.6076 TL / Satış 65.9496 TL; CHF: Alış 59.4017 TL / Satış 59.7831 TL; SAR: Alış 13.5365 TL / Satış 13.5609 TL; CNY: Alış 7.5746 TL / Satış 7.6737 TL; AED: Alış 13.7560 TL / Satış 13.9360 TL. Kaynak: TCMB (https://www.tcmb.gov.tr)."
+      "cevap": "TCMB resmî günlük döviz kurları (07.12.2026): USD: Alış 50.9287 TL / Satış 51.0205 TL; EUR: Alış 55.2517 TL / Satış 55.3512 TL; GBP: Alış 66.0875 TL / Satış 66.4320 TL; CHF: Alış 59.6303 TL / Satış 60.0131 TL; SAR: Alış 13.5674 TL / Satış 13.5919 TL; CNY: Alış 7.5975 TL / Satış 7.6969 TL; AED: Alış 13.7887 TL / Satış 13.9691 TL. Kaynak: TCMB (https://www.tcmb.gov.tr)."
     },
     {
       "soru": "1 Euro kaç Türk Lirası?",
-      "cevap": "Güncel çapraz kurlara göre 1 Euro yaklaşık 55.08 Türk Lirası seviyesindedir (tarih: 2026-12-04). Kaynak: Frankfurter App."
+      "cevap": "Güncel çapraz kurlara göre 1 Euro yaklaşık 55.43 Türk Lirası seviyesindedir (tarih: 2026-12-07). Kaynak: Frankfurter App."
     },
     {
       "soru": "Türkiye'nin 2025 yılı cari işlemler dengesi (USD) ne kadardı?",
@@ -227,39 +227,39 @@
     },
     {
       "soru": "Ollama açık kaynak yerel LLM platformu nedir?",
-      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 189,407 GitHub yıldızı, son güncelleme: 2026-12-07). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
+      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 189,561 GitHub yıldızı, son güncelleme: 2026-12-08). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
     },
     {
       "soru": "llama.cpp açık kaynak LLM çıkarım motoru nedir?",
-      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 137,972 GitHub yıldızı, son güncelleme: 2026-12-07). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
+      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 138,132 GitHub yıldızı, son güncelleme: 2026-12-08). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
     },
     {
       "soru": "vLLM açık kaynak yüksek hızlı LLM sunucusu nedir?",
-      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 98,353 GitHub yıldızı, son güncelleme: 2026-12-07). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
+      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 98,458 GitHub yıldızı, son güncelleme: 2026-12-08). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
     },
     {
       "soru": "Hugging Face Transformers açık kaynak yapay zekâ kütüphanesi nedir?",
-      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 169,712 GitHub yıldızı, son güncelleme: 2026-12-07). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
+      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 169,741 GitHub yıldızı, son güncelleme: 2026-12-08). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 160,398 GitHub yıldızı, son güncelleme: 2026-12-07). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 160,513 GitHub yıldızı, son güncelleme: 2026-12-08). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
-      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 150,461 GitHub yıldızı, son güncelleme: 2026-12-07). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
+      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 150,512 GitHub yıldızı, son güncelleme: 2026-12-08). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
     },
     {
       "soru": "GitHub üzerinde öne çıkan güncel ücretsiz açık kaynak LLM repoları hangileridir?",
-      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: QwenLM/qwen-code (31,173 yıldız: An open-source AI coding agent that lives in your terminal.) | openobserve/openobserve (23,313 yıldız: Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM.) | makecindy/cindy (11,044 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | browser-use/browser-use (122,922 yıldız: Browser Use: open source browser agent infrastructure) | kortix-ai/CompanyOS (20,867 yıldız: Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep.) | paperclipai/paperclip (120,035 yıldız: The open-source app everyone uses to manage agents at work). (Kaynak: GitHub Açık API, otomatik günlük güncelleme.)"
+      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: MervinPraison/PraisonAI (9,873 yıldız: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that.) | paperclipai/paperclip (120,340 yıldız: The open-source app everyone uses to manage agents at work) | omnigent-ai/omnigent (11,718 yıldız: Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap.) | makecindy/cindy (11,090 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | agentes-chat/agentes-chat (2,243 yıldız: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude.) | sandbox-quantum/switch (5,249 yıldız: Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub.). (Kaynak: GitHub Açık API, otomatik günlük güncelleme.)"
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 189,407 yıldız), ggml-org/llama.cpp (MIT, 137,972 yıldız), vllm-project/vllm (Apache-2.0, 98,353 yıldız), huggingface/transformers (Apache-2.0, 169,712 yıldız), open-webui/open-webui (NOASSERTION, 160,398 yıldız), langchain-ai/langchain (MIT, 150,461 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 189,561 yıldız), ggml-org/llama.cpp (MIT, 138,132 yıldız), vllm-project/vllm (Apache-2.0, 98,458 yıldız), huggingface/transformers (Apache-2.0, 169,741 yıldız), open-webui/open-webui (NOASSERTION, 160,513 yıldız), langchain-ai/langchain (MIT, 150,512 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
-      "cevap": "Hugging Face açık model kataloğunda metin üretimi (text-generation) alanında en çok indirilen Türkçe odaklı açık kaynak LLM modelleri: bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF (son 30 gün 4,277 indirme, 0 beğeni); webbrain-one/gemma4-turkish-26b-a4b-pruned-gguf (son 30 gün 3,100 indirme, 4 beğeni); serkanpeker/Turkish-Gemma-9b-T1-GGUF (son 30 gün 1,902 indirme, 0 beğeni); sinanelms/Gemma4-E2B-Turkish-Legal-QA-v4-GGUF (son 30 gün 1,489 indirme, 0 beğeni); ytu-ce-cosmos/turkish-gpt2 (son 30 gün 1,453 indirme, 16 beğeni); cbarkinozer/LFM3-1.7B-Turkish-SFT (son 30 gün 1,429 indirme, 3 beğeni); sinanelms/Qwen3-4B-2507-Turkish-Legal-QA-v5-GGUF (son 30 gün 1,361 indirme, 0 beğeni); yusufbaykaloglu/qwen3.5-4b-turkish-sft-gguf (son 30 gün 1,357 indirme, 3 beğeni). Kaynak: Hugging Face Açık API (https://huggingface.co/models)."
+      "cevap": "Hugging Face açık model kataloğunda metin üretimi (text-generation) alanında en çok indirilen Türkçe odaklı açık kaynak LLM modelleri: bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF (son 30 gün 4,289 indirme, 0 beğeni); webbrain-one/gemma4-turkish-26b-a4b-pruned-gguf (son 30 gün 3,169 indirme, 4 beğeni); serkanpeker/Turkish-Gemma-9b-T1-GGUF (son 30 gün 1,918 indirme, 0 beğeni); QuantFactory/Turkish-Llama-8b-Instruct-v0.1-GGUF (son 30 gün 1,744 indirme, 1 beğeni); QuantFactory/Turkish-Llama-8b-v0.1-GGUF (son 30 gün 1,696 indirme, 4 beğeni); cbarkinozer/LFM3-1.7B-Turkish-SFT (son 30 gün 1,506 indirme, 3 beğeni); sinanelms/Gemma4-E2B-Turkish-Legal-QA-v4-GGUF (son 30 gün 1,490 indirme, 0 beğeni); ytu-ce-cosmos/turkish-gpt2 (son 30 gün 1,470 indirme, 16 beğeni). Kaynak: Hugging Face Açık API (https://huggingface.co/models)."
     },
     {
       "soru": "Borsa İstanbul (BIST) nedir?",
