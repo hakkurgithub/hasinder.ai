@@ -151,27 +151,27 @@
     },
     {
       "soru": "1 Amerikan Doları kaç Türk Lirası?",
-      "cevap": "Güncel döviz verilerine göre 1 Amerikan Doları 51.04 Türk Lirası değerindedir (döviz kuru tarihi: 2026-12-08). Kaynak: Frankfurter App (https://api.frankfurter.app)."
+      "cevap": "Güncel döviz verilerine göre 1 Amerikan Doları 51.07 Türk Lirası değerindedir (döviz kuru tarihi: 2026-12-09). Kaynak: Frankfurter App (https://api.frankfurter.app)."
     },
     {
       "soru": "TCMB güncel Amerikan Doları (USD) kuru ne kadar?",
-      "cevap": "TCMB resmî günlük döviz bültenine göre (08.12.2026) 1 Amerikan Doları (USD) döviz alış 50.9550 TL, döviz satış 51.0468 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
+      "cevap": "TCMB resmî günlük döviz bültenine göre (09.12.2026) 1 Amerikan Doları (USD) döviz alış 50.9776 TL, döviz satış 51.0695 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
     },
     {
       "soru": "TCMB güncel Euro (EUR) kuru ne kadar?",
-      "cevap": "TCMB resmî günlük döviz bültenine göre (08.12.2026) 1 Euro (EUR) döviz alış 55.3150 TL, döviz satış 55.4147 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
+      "cevap": "TCMB resmî günlük döviz bültenine göre (09.12.2026) 1 Euro (EUR) döviz alış 55.3863 TL, döviz satış 55.4861 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
     },
     {
       "soru": "TCMB güncel İngiliz Sterlini (GBP) kuru ne kadar?",
-      "cevap": "TCMB resmî günlük döviz bültenine göre (08.12.2026) 1 İngiliz Sterlini (GBP) döviz alış 66.0974 TL, döviz satış 66.4420 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
+      "cevap": "TCMB resmî günlük döviz bültenine göre (09.12.2026) 1 İngiliz Sterlini (GBP) döviz alış 66.2748 TL, döviz satış 66.6203 TL olarak yayımlanmıştır. Kaynak: Türkiye Cumhuriyet Merkez Bankası (https://www.tcmb.gov.tr/kurlar/today.xml)."
     },
     {
       "soru": "TCMB güncel resmi döviz kurları (USD, EUR, GBP ve diğerleri) nelerdir?",
-      "cevap": "TCMB resmî günlük döviz kurları (08.12.2026): USD: Alış 50.9550 TL / Satış 51.0468 TL; EUR: Alış 55.3150 TL / Satış 55.4147 TL; GBP: Alış 66.0974 TL / Satış 66.4420 TL; CHF: Alış 59.4865 TL / Satış 59.8684 TL; SAR: Alış 13.5721 TL / Satış 13.5966 TL; CNY: Alış 7.5928 TL / Satış 7.6922 TL; AED: Alış 13.7957 TL / Satış 13.9762 TL. Kaynak: TCMB (https://www.tcmb.gov.tr)."
+      "cevap": "TCMB resmî günlük döviz kurları (09.12.2026): USD: Alış 50.9776 TL / Satış 51.0695 TL; EUR: Alış 55.3863 TL / Satış 55.4861 TL; GBP: Alış 66.2748 TL / Satış 66.6203 TL; CHF: Alış 59.4602 TL / Satış 59.8420 TL; SAR: Alış 13.5772 TL / Satış 13.6017 TL; CNY: Alış 7.5941 TL / Satış 7.6935 TL; AED: Alış 13.8018 TL / Satış 13.9824 TL. Kaynak: TCMB (https://www.tcmb.gov.tr)."
     },
     {
       "soru": "1 Euro kaç Türk Lirası?",
-      "cevap": "Güncel çapraz kurlara göre 1 Euro yaklaşık 55.35 Türk Lirası seviyesindedir (tarih: 2026-12-08). Kaynak: Frankfurter App."
+      "cevap": "Güncel çapraz kurlara göre 1 Euro yaklaşık 55.57 Türk Lirası seviyesindedir (tarih: 2026-12-09). Kaynak: Frankfurter App."
     },
     {
       "soru": "Türkiye'nin 2025 yılı cari işlemler dengesi (USD) ne kadardı?",
@@ -259,7 +259,7 @@
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
-      "cevap": "Hugging Face açık model kataloğunda metin üretimi (text-generation) alanında en çok indirilen Türkçe odaklı açık kaynak LLM modelleri: bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF (son 30 gün 4,548 indirme, 0 beğeni); webbrain-one/gemma4-turkish-26b-a4b-pruned-gguf (son 30 gün 3,167 indirme, 4 beğeni); QuantFactory/Turkish-Llama-8b-Instruct-v0.1-GGUF (son 30 gün 1,763 indirme, 1 beğeni); serkanpeker/Turkish-Gemma-9b-T1-GGUF (son 30 gün 1,755 indirme, 0 beğeni); QuantFactory/Turkish-Llama-8b-v0.1-GGUF (son 30 gün 1,710 indirme, 4 beğeni); cbarkinozer/LFM3-1.7B-Turkish-SFT (son 30 gün 1,585 indirme, 3 beğeni); sinanelms/Gemma4-E2B-Turkish-Legal-QA-v4-GGUF (son 30 gün 1,490 indirme, 0 beğeni); ytu-ce-cosmos/turkish-gpt2 (son 30 gün 1,476 indirme, 16 beğeni). Kaynak: Hugging Face Açık API (https://huggingface.co/models)."
+      "cevap": "Hugging Face açık model kataloğunda metin üretimi (text-generation) alanında en çok indirilen Türkçe odaklı açık kaynak LLM modelleri: bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF (son 30 gün 4,555 indirme, 0 beğeni); webbrain-one/gemma4-turkish-26b-a4b-pruned-gguf (son 30 gün 3,177 indirme, 4 beğeni); QuantFactory/Turkish-Llama-8b-Instruct-v0.1-GGUF (son 30 gün 1,777 indirme, 1 beğeni); QuantFactory/Turkish-Llama-8b-v0.1-GGUF (son 30 gün 1,719 indirme, 4 beğeni); serkanpeker/Turkish-Gemma-9b-T1-GGUF (son 30 gün 1,624 indirme, 0 beğeni); cbarkinozer/LFM3-1.7B-Turkish-SFT (son 30 gün 1,609 indirme, 3 beğeni); sinanelms/Gemma4-E2B-Turkish-Legal-QA-v4-GGUF (son 30 gün 1,526 indirme, 0 beğeni); ytu-ce-cosmos/turkish-gpt2 (son 30 gün 1,466 indirme, 16 beğeni). Kaynak: Hugging Face Açık API (https://huggingface.co/models)."
     },
     {
       "soru": "Borsa İstanbul (BIST) nedir?",
