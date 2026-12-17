@@ -1,0 +1,67 @@
+{
+  "olusturuldu": "otonom-vikipedi",
+  "kategori": "Hukuk, Ticaret Hukuku, Gayrimenkul ve İş Dünyası",
+  "kaynak": "Türkçe Vikipedi Açık Bilgi Ansiklopedisi (CC BY-SA)",
+  "dataset": [
+    {
+      "soru": "Becayiş nedir?",
+      "cevap": "TDK sözlüğüne göre becayişin kelime anlamı \"karşılıklı yer değiştirme\"dir. Becayiş, Türkiye'de farklı bir anlam kazanmış ve memuriyet ile ilgili bir kavram haline gelmiştir. 657 sayılı Devlet Memurları Kanunu'nun 73. Maddesinde becayiş, \"Aynı kurumun başka başka yerlerde bulunan aynı sınıftaki memurları, karşılıklı olarak yer değiştirme suretiyle atanmalarını isteyebilirler. Bu isteğin yerine getirilmesi atamaya yetkili amirlerince uygun bulunmasına bağlıdır.\" şeklinde tanımlanmış ve açıklanmıştır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Becayi%C5%9F)"
+    },
+    {
+      "soru": "Deregülasyon nedir?",
+      "cevap": "Piyasa ekonomisi için kullanılan bu terim, serbest piyasada malların kişilerin kendi özgür ekonomik anlayışlarına göre şekillenmesidir. Ayrıca burada önemli olan sermayenin elde tutulmasını sağlamak olduğundan katı ekonomik kuralların tümü devre dışı bırakılmıştır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Dereg%C3%BClasyon)"
+    },
+    {
+      "soru": "Federal İdare Mahkemesi nedir?",
+      "cevap": "Federal İdare Mahkemesi (Almanca: Bundesverwaltungsgericht), Almanya'daki en yüksek dereceli beş yüksek yargı mahkemesinden biridir. Mahkeme, ülkedeki en yüksek dereceli idare hukuku mahkemesidir. Genel olarak vatandaş ile devlet arasındaki sorunları çözmeye çalışır. Bundesverwaltungsgericht, eski Alman İmparatorluğu'nun adalet mahkemesinin olduğu binaya, Leipzig'e konumlandırılmıştır (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Federal_%C4%B0dare_Mahkemesi)"
+    },
+    {
+      "soru": "Fonksiyon gaspı nedir?",
+      "cevap": "Fonksiyon gaspı, Görev gaspı veya İşlev gaspı, yasama, yürütme ve yargı organlarından herhangi birisinin, bir diğerinin yetkisini hakkı olmadığı halde kullanmasıdır. İdarenin fonksiyon gaspı işlemleri, yok hükmünde sayılır. Fonksiyon gaspı genel olarak yasama organının yetkisinde olması sebebiyle gasp teşkil eden işlemler ve yargı organının yetkisinde olması sebebiyle gasp teşkil eden işlemler olarak ikiye ayrılır. Yasama organının yetkisinde bulunan fonksiyon gaspına en iyi örnek vergi ile ilgili uyuşmazlıklarda yaşanan sorunlardır. Çünkü vergi koymak, yalnızca Türkiye'de yasama organı olan TBMM'nin yetkisindedir. Yargı organının yetkisinde olması sebebiyle gasp teşkil eden eyleme ise; köy muhtarı seçilen bir kişi hakkında İlçe İdare Kurulunun bu kişinin muhtar seçilmeden önce hüküm giymesi nedeniyle görevden alması örnek gösterilebilir. Çünkü bu gasp eyleminde, söz konusu muhtarın muhtarlıktan alınması görevi İlçe İdare Kurulunun değil, Seçim Kurulunun görevidir. Terim, zaman zaman \"yetki gaspı\" ile karıştırılmaktadır. Yetki gaspı, fonksiyon gaspından farklı olarak; idarenin yetkisinde... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Fonksiyon_gasp%C4%B1)"
+    },
+    {
+      "soru": "Görev uyuşmazlığı nedir?",
+      "cevap": "Görev uyuşmazlığı, idare hukukunda ortaya çıkan bir durumdur. Olumlu ve olumsuz görev uyuşmazlığı olarak ikiye ayrılır. Olumlu görev uyuşmazlığı, iki mahkemenin aynı davada kendini görevli sayması ile oluşur. İki ayrı mahkemenin aynı dava dosyasını incelemesi bu kapsama girmektedir. Davanın mükerrer olarak farklı dairelerde açılması bu duruma sebep olmaktadır. Bir mahkemenin kanunen görevli olmadığı bir davaya bakması da bu kapsama girmektedir. Olumsuz görev uyuşmazlığı ise mahkemelerin karşılıklı olarak davada görevsizlik kararı vermelerinin ardından oluşur. İdari yargılama sırasında mahkeme evvela davayı incelerken kendisinin görevli olup olmadığını sorgulamaktadır. Görevsizlik iddiası ve itirazı taraflarca da mahkemeye sunulacağı gibi mahkeme bunu re'sen de dikkate alabilir. Mahkeme kendisinin görevsiz olduğuna karar verirse, görevsizlik kararı verir. Aksi durumda ise itirazı reddeder. Görevsizlik kararları kanun yolu açık olarak verilir, kararı istinaf etmek mümkündür. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/G%C3%B6rev_uyu%C5%9Fmazl%C4%B1%C4%9F%C4%B1)"
+    },
+    {
+      "soru": "Haksız fiil nedir?",
+      "cevap": "Haksız fiil, hukuk kurallarına aykırı bir şekilde diğer bir kişinin malvarlığı veya şahıs varlığında zarar meydana gelmesine neden olan eylemdir. Bir haksız fiilden bahsedilebilmesi için zarara sebep olan fiilin öncelikle hukuka aykırı olması gerekir. Hukuka aykırı fiil maddi ya da manevi bir zarara neden olmalıdır. Zarara sebep olan kişi fiilinden dolayı kusurlu olmalı ve zararla zarara uğratan fiil arasında neden sonuç ilişkisi olarak da ifade edilebilecek bir illiyet bağı bulunmalıdır. Bazı hallerde eylem hukuka aykırı sayılamayacağı için haksız fiilden de söz edilemez. Eylem bir kamu gücünün kullanılmasından kaynaklanıyorsa, özel hukuktan kaynaklanan bir hakkın kullanımı söz konusuysa, zarar görenin rızası varsa, bilimsel bir eleştiri yapılıyorsa, meşru müdafaa hakkı kullanılıyorsa, zorda kalma (ıztırar) hali ve kendi hakkını korumanın şartları varsa hukuka aykırılık unsuru gerçekleşmediği için haksız fiilin varlığından da söz edilemez. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Haks%C4%B1z_fiil)"
+    },
+    {
+      "soru": "Halka açık alan nedir?",
+      "cevap": "Halka açık alan veya Kamusal alan, genellikle herkese açık ve erişilebilir bir yerdir. Yollar (yaya kaldırımı dahil), kent meydanı, parklar ve plajlar genellikle kamusal alan olarak kabul edilir. Sınırlı ölçüde, halk kütüphanesi gibi halka açık hükûmet binaları kamusal alanlardır, ancak kullanım alanları kısıtlı alanlara ve daha büyük sınırlara sahip olma eğilimindedirler. Kamusal alan olarak kabul edilmemesine rağmen, kaldırımlardan ve kamu mahallelerinden görülebilen özel mülkiyete sahip binalar veya mülkler, örneğin açık hava reklamcılığı ile kamusal görsel manzarayı etkileyebilir. Son zamanlarda \"paylaşılan alan\" kavramı, otomobiller ve diğer araçlar tarafından ortak olarak kullanılan kamusal alandaki yayaların deneyimini geliştirmek için geliştirilmiştir. Kamusal alan da felsefe, kentsel coğrafya, görsel sanatlar, kültürel çalışmalar, sosyal bilgiler ve kentsel tasarım ile ilgili eleştirel teori için bir mihenk taşı haline gelmiştir. 'Kamusal alan' terimi, daha büyük sosyal alan kavramının bir unsuru olan 'toplanma yeri' gibi başka şeyler anlamına da gelir. Kamusal alanlar genellikle... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Halka_a%C3%A7%C4%B1k_alan)"
+    },
+    {
+      "soru": "Kamu gücü nedir?",
+      "cevap": "Kamu gücü, kamu idaresinin kamu yararı amacını gerçekleştirebilmesi için sahip olduğu ayrıcalıkları ve yükümlülükleri ifade eden bir kavramdır. İdarenin kamu gücü olmadan yürüttüğü faaliyetler özel hukukun kapsamına girmekte olup bu davalar aslî mahkemelerde görülür. Bu sebeple özel hukukun kapsamını aşan birtakım yetki ve yükümlülükleri kamu gücü olarak tanımlanır ve bundan doğan davalar idari yargıda görülür. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kamu_g%C3%BCc%C3%BC)"
+    },
+    {
+      "soru": "Kapitüler nedir?",
+      "cevap": "Kapitüler (Orta Çağ Latincesi: capitulare), Merovenj ve Karolenj hanedanlarının Frank sarayından, özellikle de Batı Roma İmparatorluğu'nun 5. yüzyılın sonlarında çöküşünden bu yana batıdaki ilk Roma imparatoru olan Şarlman'ın sarayından çıkan bir dizi yasama veya idari eylemdi. Bunlara bu adın verilmesinin nedeni, resmen capitula (capitulum'un çoğulu, \"baş(lık)\" anlamına gelen caput'un küçültülmüş hali: bölümler) adı verilen bölümlere ayrılmış olmalarıydı. Kapitüler hazırlanır hazırlanmaz Frank İmparatorluğu'nun çeşitli görevlilerine, başpiskoposlara, piskoposlara, Missus dominicus'a ve kontlara gönderilirdi ve bir kopyası şansölye tarafından saray arşivlerinde saklanırdı. Kapitüler düzenleyen son imparator 898'de Lambert'ti. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kapit%C3%BCler)"
+    },
+    {
+      "soru": "Tazminat nedir?",
+      "cevap": "Tazminat, hukuka aykırı bir eylem sonucunda meydana gelen maddi veya manevi zarara karşılık olarak ödenen bedel, zarar ödencesidir. Tazminat zararların giderilmesini amacıyla sorumlu tarafından zarar görene ödenen veya mahkeme tarafından ödenmesine karar verilen parasal veya bir değer veya edimdir. Mahkemelerce kişilik haklarının uğradığı zararları gidermek için manevi tazminat, hukuka aykırı eylem nedeniyle mal varlığında yaşanan eksilmeleri karşılamak üzere maddi tazminat veya bir hukuka aykırı eylemin yarattığı düşünülen tüm zararın ödetilmesi amacıyla cezalandırıcı tazminat ödenmesine karar verilebilir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Tazminat)"
+    },
+    {
+      "soru": "İdare hukuku nedir?",
+      "cevap": "İdare hukuku, ya da idari hukuk veya yönetim hukuku, temeli anayasada belirlenen, idarenin faaliyet ve örgütlenmesine ilişkin kurallar öngören, kamuya tanınan üstünlük ve ayrıcalıklar ile bireye tanınan hak ve hürriyetlerin dengelenmesini sağlayan hukuk dalıdır. Öncelikle seçilmiş hükümet ile ona bağlı bürokrasi başta olmak üzere devletin yürütme organı kurumlarının faaliyetlerini düzenler. Yürütmenin yönetmelikler gibi kural koyma faaliyetlerine ve yasaların uygulanmasına dair denetimi içerir. İdare hukuku, kamu hukukunun bir dalı olarak kabul edilir; bu nedenle özel hukuktan farklıdır. \"İdare hukuku, en geniş anlamıyla idarenin hukukudur.\" İdare hukuku, 19. yüzyılda ortaya çıkması bakımından kaynağını Roma'dan alan birçok hukuk dalına nazaran daha genç bir hukuk dalıdır. Gelişimini, değişen devlet modeli anlayışına bağlı olarak hızla sürdürmekte olan idare hukukunun uygulanmasından doğan uyuşmazlıklar idari yargıda çözümlenir. Bu hukuk dalı merkezi yönetimin tarihsel olarak güçlü olduğu ve buna bağlı biçimde devlete yüklenen iş ve işlemlerin daha fazla olduğu Kıta Avrupası geleneğinde... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0dare_hukuku)"
+    },
+    {
+      "soru": "İdare mahkemesi nedir?",
+      "cevap": "İdare mahkemeleri, idare hukuku alanında, özellikle kamu gücünün kullanılması ile ilgili anlaşmazlıkların çözümünde görev yapan mahkemelerdir. Ülkelerin kendine özgü tarihsel, siyasi ve sosyal şartları idari kararların denetimi açısından değişik sistemlerin ortaya çıkmasına yol açmıştır. Bu mahkemeler Kara Avrupası hukuk düzenini kabul etmiş Avrupa devletlerinde bulunur ve genel mahkemelerden ayrıdır. Anglosakson hukukunda ise Common Law kapsamında idare hukuk adıyla ayrı bir alan bulunmamaktadır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0dare_mahkemesi)"
+    },
+    {
+      "soru": "İdari sözleşmeler nedir?",
+      "cevap": "İdarî sözleşmeler, kamu hizmetlerinin yürütülmesi amacıyla, kamu idaresi ile özel hukuk kişileri arasında yapılan ve kamu hukukuna tâbi olan sözleşmelerdir. Bir sözleşmenin idarî sözleşme olması için, taraflarından birisi kamu tüzel kişisi olmalıdır. Ayrıca bu sözleşmelerde idareye üstün yetkiler tanınır ve uyuşmazlıklar idari yargıda çözümlenir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0dari_s%C3%B6zle%C5%9Fmeler)"
+    },
+    {
+      "soru": "İdari vesayet nedir?",
+      "cevap": "İdarî Vesayet veya yönetsel vesayet, özellikle üniter yapılı devletlerde genel idare sınıfı ile yerinden yönetim alanı arasında idarî açıdan bütünlük sağlamaya yarayan denetim mekanizmasıdır. Diğer tamamlayıcı denetim mekanizması genel idare sınıfı içerisinde yer alan merkezi yönetim ile taşra teşkilatı arasında bağ kuran \"hiyerarşi\"dir. İdarenin bütünlüğü ilkesi ile doğrudan bağı olan idarî vesayet, merkezi yönetim ve taşra teşkilatı ile yerinden yönetim kademeleri arasında ilişki kurar. Daha çok bölgeli devletlerde görülür. Kısaca yerel yönetimlerin merkezî yönetim tarafından denetlenmesidir. Ek olarak idare hukuku ve anayasal kurallar içerisinde üstün astı denetlemesi anlamına da gelmektedir. Türkiye'de 1982 Anayasası'nın 127. Maddesi'nde idarî vesayetten bahsedilmektedir. İdare hukukunda önemli yeri vardır. İdarî Vesayet Merkezi Yönetimin yerel yönetimler üzerindeki denetim yetkisine denir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0dari_vesayet)"
+    },
+    {
+      "soru": "İş yapma kolaylığı endeksi nedir?",
+      "cevap": "İş Yapma Kolaylığı Endeksi Dünya Bankası Grubu tarafından oluşturulmuş bir endekstir. Üst sıralarda (düşük sayısal değer) yer alan ülkeler iş yapma açısından kolay, düzenli ve malvarlığı konusunda güçlü korumaların yer aldığı ülkelerdir. Dünya Bankası tarafından finanse edilen bu ampirik araştırma, bu kuralların iyileştirilmesinin ekonomik büyümeye etkisini artırdığını ortaya koymuştur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_yapma_kolayl%C4%B1%C4%9F%C4%B1_endeksi)"
+    }
+  ]
+}

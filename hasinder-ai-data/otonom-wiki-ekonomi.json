@@ -1,0 +1,67 @@
+{
+  "olusturuldu": "otonom-vikipedi",
+  "kategori": "Ekonomi, Finans, Dış Ticaret ve Lojistik",
+  "kaynak": "Türkçe Vikipedi Açık Bilgi Ansiklopedisi (CC BY-SA)",
+  "dataset": [
+    {
+      "soru": "Finansal muhasebe nedir?",
+      "cevap": "Finansal muhasebe, bir işletme ile ilgili finansal işlemlerin özeti, analizi ve raporlanması ile ilgili muhasebe alanıdır. Bu, kamuya açık mali denetim ve mali bilanço'ların hazırlanmasını içerir. Hissedarlar, taşeron'lar, bankalar, çalışanlar, devlet dairesi, işletme sahipleri ve diğer paydaşlar, karar verme amacıyla bu tür bilgileri almak isteyen kişilere örnektir. Mali muhasebe hem yerel hem de uluslararası muhasebe standartlarına tabidir. Genel Olarak Kabul Edilen Muhasebe İlkeleri (GAAP), herhangi bir yargı alanında kullanılan finansal muhasebe için standart yönergeler çerçevesidir. Bu, muhasebecilerin, finansal tabloların kaydedilmesi, özetlenmesi ve hazırlanmasında izlediği standartları, sözleşmeleri ve kuralları içerir. Öte yandan, Uluslararası Finansal Raporlama Standartları (IFRS), belirli işlem türlerinin ve diğer olayların finansal tablolarda nasıl raporlanması gerektiğini belirten bir dizi muhasebe standardıdır. IFRS, Uluslararası Muhasebe Standartları Kurulu (IASB) tarafından yayınlanır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Finansal_muhasebe)"
+    },
+    {
+      "soru": "Finansal varlık nedir?",
+      "cevap": "Finansal varlık, değeri banka mevduatları, tahvil ve hisse senetleri gibi sözleşmelerden türeyen bir varlıktır. Finansal varlıklar genellikle emtia veya gayrimenkul gibi sabit varlıklardan daha çok likiditeye sahiptirler ve finansal piyasalarda işlem görebilmektedirler. Finansal olmayan varlıklar, bazen gerçek varlıklar da denilen, arazi, emlak veya taşınmaz mal gibi sabit ya da maddi varlıkları ve fikri mülkiyet gibi maddi olmayan varlıkları kapsar. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Finansal_varl%C4%B1k)"
+    },
+    {
+      "soru": "Gelir tablosu nedir?",
+      "cevap": "Gelir tablosu, işletmenin belirli bir dönemde elde ettiği tüm gelirler ile bu gelirlerin elde edilmesi için katlandığı giderleri ve bunların sonucunda oluşan kâr veya zararı gösteren bir mâlî tablodur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Gelir_tablosu)"
+    },
+    {
+      "soru": "Genel Kabul Görmüş Muhasebe İlkeleri nedir?",
+      "cevap": "Genel Kabul Görmüş Muhasebe İlkeleri, Gelir tablosu ilkeleri ve bilanço ilkelerinden oluşan ilkelerdir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Genel_Kabul_G%C3%B6rm%C3%BC%C5%9F_Muhasebe_%C4%B0lkeleri)"
+    },
+    {
+      "soru": "Kapitalizm nedir?",
+      "cevap": "Kapitalizm, bir yandan belirli bir ekonomik ve toplumsal düzeni, diğer yandan ise ekonomi tarihinin bir dönemini ifade eder. Karl Marx ve Max Weber tarafından tanımlanan ve analiz edilen “modern” kapitalizm ile Fernand Braudel (1902–1985) ve Immanuel Wallerstein (1930–2019) tarafından analiz edilen tarihsel “dünya sistemi” olarak kapitalizm arasında ayrım yapılmalıdır. Küresel tarih açısından Friedrich Lenger, kapitalizmin başlangıcını, erken modern ticaret kapitalizminin ortaya çıktığı 15. yüzyılın sonlarına tarihler. Çağdaş kapitalizm dönemi, 18. yüzyılda Avrupa'da sanayi devrimiyle başlayan ve günümüze kadar süren ekonomi tarihinde belirli bir dönemi ifade eder. Bu dönem, Avrupa Orta Çağ'ındaki feodalizm ve mutlak monarşiler devrindeki merkantilizm dönemlerinin ardından gelmiştir. Tarihsel değişimler, kapitalizmin sayısız tanımı ve ideolojik farklılıklar göz önüne alındığında, kapitalizmin temel özellikleri tartışmalıdır. Genel olarak (modern) kapitalizm, üretim araçlarının özel mülkiyeti (sermaye olarak da adlandırılır) ve üretimin ve tüketimin piyasa (piyasa ekonomisi) tarafından... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kapitalizm)"
+    },
+    {
+      "soru": "Kasa hesabı nedir?",
+      "cevap": "Bir işletmede nakit hareketlerini takip etmek için açılan hesaba kasa hesabı adı verilir. Bu hesabın borçlu tarafına işletmeye giren paralar, alacaklı tarafına da işletmeden çıkan paralar yazılır. Kasa hesabı doğrudan doğruya kasa ile ilgili ödeme ve tahsilatların kaydedildiği hesaptır. Kasaya giren paralar kasanın borcu, kasadan ödenen veya çıkan paralar da kasanın alacağı demektir. Buna göre hesabın borç ve alacak toplamları birbirine eşit olursa kasada mevcut olmadığı anlaşılır. Hesabın borç toplamı alacak toplamından fazla ise aradaki fark kasada bulunması gereken mevcudu gösterir. Hesabın alacak toplamı ise borç toplamından fazla olamaz, zira kasaya giren ve çıkan paralar hesaba aynı değerler ile kaydedildiğinden giren paradan çıkan paranın fazla olması imkânsızdır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kasa_hesab%C4%B1)"
+    },
+    {
+      "soru": "Kayıt tutma nedir?",
+      "cevap": "Kayıt tutma finansal işlemlerin kaydıdır ve işletmede muhasebe sürecinin bir parçasıdır. İşlemler, satın alma, satış, makbuz ve bireysel bir kişi veya kuruluş / kurum tarafından yapılan ödemeleri içerir. Tek girişli ve çift girişli defter tutma sistemleri dahil olmak üzere çeşitli standart kayıt tutma yöntemleri vardır. Bunlar \"gerçek\" kayıt tutma olarak görünse de, finansal işlemlerin kaydedilmesi için herhangi bir işlem, kayıt tutma işlemidir. Kayıt tutma, bir işletmenin günlük finansal işlemlerini kaydeden bir muhasebecinin eseridir. Genellikle günlük defterleri (satışların, alımların, makbuzların ve ödemelerin kayıtlarını içeren) tutarlar ve nakit veya kredili her bir finansal işlemi doğru günlük defterine, yani küçük kasa defterine, tedarikçi defteri, müşteri defterine gelirler. Bundan sonra bir muhasebeci, muhasebeci tarafından kaydedilen bilgilerden finansal raporlar oluşturabilir. Kayıt tutma, temel olarak finansal muhasebenin kayıt tutma yönlerini ifade eder ve tüm işlemler ve bir işletmenin diğer etkinlikleri için kaynak belgeler hazırlamayı içerir. Muhasebeci kitapları deneme... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kay%C4%B1t_tutma)"
+    },
+    {
+      "soru": "Keşide nedir?",
+      "cevap": "Keşide, bir çek veya bir poliçenin düzenlenerek imza edilmesi ve ödeme emri niteliğindeki bu çek ya da poliçenin muhataba ibraz edilmek üzere lehdara veya hamile verilmesi. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Ke%C5%9Fide)"
+    },
+    {
+      "soru": "Maliyet muhasebesi nedir?",
+      "cevap": "Maliyet muhasebesi, \"ticari malların üretimi ve hizmetlerin gerçekleştirilmesi için yapılan maliyet ölçümlerinin kayıt altına alınması ve raporlanması için sistematik bir prosedür dizisi olarak tanımlanır. Maliyet muhasebesi, maliyetlerin tanınması, sınıflandırılması, tahsis edilmesi, toplanması, raporlanması ve bunların standart maliyetlerle karşılaştırılması için gerekli yöntemleri kapsar.\" (IMA) Genellikle yönetim muhasebesinin bir alt kümesi olarak kabul edilen maliyet muhasebesinin nihai hedefi, yönetime maliyet verimliliği ve kabiliyetine dayalı olarak iş uygulamalarının ve süreçlerinin nasıl optimize edileceği hakkında tavsiyelerde bulunmaktır. Maliyet muhasebesi, yönetimin mevcut operasyonları kontrol etmesi ve gelecek planlaması için ihtiyaç duyduğu ayrıntılı maliyet bilgilerini sağlar. Maliyet muhasebesi bilgileri finansal muhasebede de yaygın olarak kullanılmaktadır ancak bu bilgilerin birincil işlevi, yöneticilerin karar vermelerine olanak sağlamaktır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Maliyet_muhasebesi)"
+    },
+    {
+      "soru": "Muhasebe nedir?",
+      "cevap": "Muhasebe, bir işletmenin varlıkları ve kaynakları üzerindeki mali nitelikteki bilgileri kayıt, sınıflandırma, özetleme, analiz etme ve yorumlama gibi fonksiyonlar ile takip eden bilimsel bir sistemdir. En yaygın muhasebe türleri denetim muhasebesi, bütçe, maliyet muhasebesi, adli muhasebe, çevresel muhasebe, finansal muhasebe, fon muhasebesi, devlet muhasebesi, yönetim muhasebesi, sosyal muhasebe, vergi muhasebesi'dir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Muhasebe)"
+    },
+    {
+      "soru": "Mükellefiyet nedir?",
+      "cevap": "Finansal muhasebede mükellefiyet, geçmiş işlemler veya diğer geçmiş olaylar sonucunda işletmenin diğer işletmelere yapmak zorunda olduğu ekonomik faydaların gelecekteki fedakarlıkları olarak tanımlanır. Gelecekte varlıkların devri veya kullanımı, hizmetlerin sağlanması veya diğer ekonomik faydaların getirilmesi ile sonuçlanabilir. Muhasebe denklemi varlıklar, borçlar ve öz sermaye ile ilgilidir. Muhasebe denklemi, bilançonun matematiksel yapısıdır. Muhtemelen en çok kabul edilen borç muhasebesi tanımı, Uluslararası Muhasebe Standartları Kurulu (IASB) tarafından kullanılan tanımdır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/M%C3%BCkellefiyet)"
+    },
+    {
+      "soru": "Oktay Güvemli nedir?",
+      "cevap": "Oktay Güvemli, bilim insanı, yazar ve akademisyendir. Muhasebe ve Finans Tarihi Vakfı'nın kurucusudur. Yurt dışında birçok kongre ve konferansa katılan Prof. Güvemli, 2008 Yılında İstanbul'da 12. Dünya Muhasebe Tarihçileri Kongresi’ni (12.WCAH) organize etti ve başkanlığını yaptı. 2007’de Edirne’de, 2010 ve 2013 yıllarında İstanbul’da, Balkanlar ve Orta Doğu Ülkeleri Muhasebe ve Muhasebe Tarihi Konferanslarını (BMAC) organize etti ve başkanlığını yaptı. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Oktay_G%C3%BCvemli)"
+    },
+    {
+      "soru": "Ordino nedir?",
+      "cevap": "Ordino, Konşimentoda yazılı malların kısım kısım çekilebilmesini temin etmek üzere hazırlanan emir veya talimattır. Bir malı yükleme veya boşaltmadan önce vapur ve nakliye acentelerinden kaptana ya da nakliyeciye hitaben bir ordino (emir mektubu) verilir. Buna \"teslim emri\" de denir. Malı yükletecek veya boşaltacak olan mal sahibi bu ordino ile vapurun kaptanına ya da nakliyeciye başvurarak işlemin tamamlanmasını sağlar. Mal noksansız yüklendikten sonra kaptan ordino yerine mal sahibine konşimento adlı bir belge verir. Ordino aynı zamanda eski 1615 sayılı Gümrük Kanununa göre konşimentoya karşılık eşyanın çekilmesi için talimat idi. Ancak 2000 yılında yürürlüğe giren 4458 sayılı Türk Gümrük Mevzuatı zorunlu uygulamasına göre ordino kaldırılmış yerine konşimentonun ibrazı esası getirilmiştir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Ordino)"
+    },
+    {
+      "soru": "Sayıştay nedir?",
+      "cevap": "Sayıştay, Yüksek Denetim kurumudur; yani, yürütme organı üzerinde mali ve/veya yasal denetim yapan (ör. Yasal denetim veya Dış denetim) bir devlet kurumu. Çeşitli ülkelerde bulunan Sayıştaylar aşağıda listelenmiştir. Sayıştay (Avusturya) Sayıştay (Avustralya) Federal Sayıştay (Almanya) Sayıştay ve Baş Denetçilik (Bangladeş) Sayıştay (Belçika) Sayıştay (Benin) Sayıştay (Birleşik Krallık) Sayıştay (Bulgaristan) Sayıştay (Brezilya) Sayıştay (Cezayir) Sayıştay (Endonezya) Sayıştay (Fas) Sayıştay (Fildişi Sahilleri) Sayıştay (Fransa) Danıştay (Hollanda) Sayıştay (İsveç) Sayıştay (İtalya) Sayıştay (Lüksemburg) Sayıştay (Moldova) Sayıştay (Norveç) Sayıştay (Portekiz) Sayıştay (Romanya) Sayıştay (Slovenya) Sayıştay (Tunus) Sayıştay (Türkiye) (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Say%C4%B1%C5%9Ftay)"
+    },
+    {
+      "soru": "Ön muhasebeci nedir?",
+      "cevap": "Ön muhasebeci, işyerleri ve işletmelerde mali işlemleri sınıflandırarak resmi kurallar dahilinde yazılı hale getiren kişidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C3%96n_muhasebeci)"
+    }
+  ]
+}

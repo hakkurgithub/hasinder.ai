@@ -90,8 +90,8 @@ def main():
         return 0
 
     zaman = dt.datetime.fromisoformat(son["created_at"].replace("Z", "+00:00"))
-    if dt.datetime.now(dt.timezone.utc) - zaman > dt.timedelta(hours=26):
-        print("26 saattir calisma yok -> yeniden baslatiliyor.")
+    if dt.datetime.now(dt.timezone.utc) - zaman > dt.timedelta(hours=8):
+        print("8 saattir calisma yok -> yeniden baslatiliyor.")
         yeniden_baslat()
     else:
         print("Ajan saglikli.")

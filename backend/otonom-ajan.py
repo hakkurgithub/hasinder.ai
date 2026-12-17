@@ -139,7 +139,7 @@ def sema_denetle(ad, veri):
                 return f"dataset[{i}].soru boş veya metin değil"
             if not isinstance(cevap, str) or not cevap.strip():
                 return f"dataset[{i}].cevap boş veya metin değil"
-            if ad in OTONOM_DOSYALAR and not (15 <= len(cevap.strip()) <= 5000):
+            if (ad in OTONOM_DOSYALAR or ad.startswith("otonom-")) and not (15 <= len(cevap.strip()) <= 5000):
                 return f"dataset[{i}].cevap uzunluğu 15-5000 dışında"
     if "terimler" in veri:
         bilinen = True

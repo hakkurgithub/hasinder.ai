@@ -2,7 +2,7 @@ name: Otonom Veri Guncelleme Ajani
 
 on:
   schedule:
-    - cron: '0 0 * * *'     # Gunde 1 kez (00:00 UTC = 03:00 TR)
+    - cron: '15 */4 * * *'   # 4 saatte bir (gunde 6 kez — acik kaynak bilgi bankasi surekli buyur)
   workflow_dispatch:
 
 concurrency:
@@ -15,7 +15,7 @@ permissions:
 jobs:
   update-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Depoyu kopyala
         uses: actions/checkout@v4
@@ -33,7 +33,9 @@ jobs:
       - name: Scraper (hasinder.com icra kurullari)
         run: python backend/scraper.py
 
-      - name: Veri toplayici (Dunya Bankasi / doviz)
+      - name: Otonom acik kaynak veri toplayici (TCMB, Dunya Bankasi, Resmi Gazete, Vikipedi kategorileri, GitHub/HF)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python backend/veri-toplayici.py
 
       - name: Manifest guncelle
@@ -53,7 +55,7 @@ jobs:
           fi
           git commit -m "Otonom Veri Guncellemesi [skip ci]"
           for i in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git pull --rebase origin main && git push origin HEAD:main && break
             sleep $((i * 10))
           done
-          echo "Push basarisiz" && exit 1
+          curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/hasinder-ai-data/manifest.json" > /dev/null || true

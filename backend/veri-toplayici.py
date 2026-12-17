@@ -1,31 +1,42 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Otonom Bilgi & Açık Kaynak LLM Veri Toplayıcısı (hasinder.ai)
-=============================================================
-GitHub Actions içinde her gün otomatik çalışan bu betik; mevcut sistemi hiç
-bozmadan, yalnızca Python standart kütüphanesiyle ve hiçbir API anahtarı
-gerektirmeden güvenli, kamusal ve ücretsiz kaynaklardan bilgi toplayıp
-hasinder-ai-data/otonom-veri.json dosyasında kümülatif (biriktirerek) tutar:
+Otonom Bilgi & Açık Kaynak Veri Toplayıcısı (hasinder.ai — v3.0)
+================================================================
+GitHub Actions içinde 4 saatte bir (günde 6 kez) otomatik çalışan bu betik;
+yalnızca Python standart kütüphanesiyle ve hiçbir ücretli API anahtarı
+gerektirmeden güvenli, kamusal ve açık kaynaklı verileri toplar:
 
-  1. TCMB Resmî Günlük Döviz Kurları (USD, EUR, GBP, CHF, SAR, AED, JPY, CNY)
-  2. Frankfurter Açık Döviz API (yedek/çapraz kur)
-  3. Dünya Bankası Open Data (Türkiye makro/dış ticaret göstergeleri — timeout olursa eski veriyi korur)
-  4. Türkçe Vikipedi Açık REST API (Gümrük, Dış Ticaret, Finans, Gayrimenkul, Hukuk, Yapay Zekâ müfredatı — her gün yeni konular ekler)
-  5. GitHub & Hugging Face Açık Kaynak / Ücretsiz LLM Repoları ve Türkçe Modeller (kendi kendini güncelleyen AI bilgi katmanı)
+  A) Çekirdek Güncel Dosya (`hasinder-ai-data/otonom-veri.json`):
+     1. TCMB Resmî Günlük Döviz Kurları (USD, EUR, GBP, CHF, SAR, AED, JPY, CNY)
+     2. Frankfurter Açık Döviz API (çapraz kur yedeği)
+     3. Dünya Bankası Open Data (12 Türkiye makro/ekonomi/dış ticaret göstergesi)
+     4. Resmî Gazete günlük özet başlıkları (kamusal resmî bilgi)
+     5. Temel uzmanlık Vikipedi müfredatı (37 çekirdek konu)
+     6. GitHub & Hugging Face Açık Kaynak / Ücretsiz LLM Repoları ve Türkçe Modeller
+
+  B) Konu Bazlı Parçalı Dinamik Türkçe Vikipedi Ansiklopedi Katmanı (Sharded):
+     - `otonom-wiki-ekonomi.json`   (Ekonomi, Finans, Dış Ticaret, Vergi, Bankacılık, Lojistik)
+     - `otonom-wiki-hukuk.json`     (Hukuk, Türk Hukuku, Ticaret/İş Hukuku, Gayrimenkul, Şirketler)
+     - `otonom-wiki-teknoloji.json` (Yapay Zekâ, Bilgisayar, Siber Güvenlik, Enerji, Sanayi, Tarım)
+     - `otonom-wiki-genel.json`     (Bilim, Fizik, Kimya, Biyoloji, Tıp, Tarih, Coğrafya, Eğitim)
+     Her çalıştırmada her parçaya en fazla 15 yeni doğrulanmış madde (toplam ~60 yeni
+     madde / çalışma, günde ~360 yeni açık kaynak bilgi) toplu MediaWiki API ile eklenir.
 
 Güvenlik ilkeleri:
 - Mevcut güvenli kayıtları kaynak hatasında ASLA silmez (merge/koruma).
 - Yalnızca düz metin ve https:// üretir; HTML/JS/PHP, http://, kontrol karakteri,
-  mojibake ve prompt-injection kalıplarını yazar aşamasında eler.
+  mojibake, parola/anahtar ve prompt-injection kalıplarını yazar aşamasında eler.
 - Çıktı ardından backend/otonom-ajan.py katı güvenlik süzgecinden geçer.
 """
 
 import datetime as dt
+import html
 import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -36,14 +47,19 @@ DATA_DIR = os.path.join(REPO_KOKU, "hasinder-ai-data")
 CIKTI_DOSYASI = os.path.join(DATA_DIR, "otonom-veri.json")
 
 TIME_OUT = 15
-MAKS_KAYIT = 450
-GUNLUK_WIKI_KOTA = 12
-USER_AGENT = "hasinder.ai-OtonomBilgi/2.0 (https://hasinder.ai.hasinder.com)"
+MAKS_KAYIT = 1000
+MAKS_SHARD_KAYIT = 650
+MAKS_SHARD_BAYT = 1_400_000  # ~1.4 MB dosya başı yumuşak sınır (tarayıcı hızlı kalır)
+GUNLUK_WIKI_KOTA = 20
+SHARD_CALISMA_KOTA = 15      # Her çalıştırmada parça başı 15 -> 4 parça = ~60 yeni madde
+USER_AGENT = "hasinder.ai-OtonomBilgi/3.0 (https://hasinder.ai.hasinder.com)"
 
 TCMB_URL = "https://www.tcmb.gov.tr/kurlar/today.xml"
 FRANKFURTER_URL = "https://api.frankfurter.app/latest?from=USD&to=TRY,EUR,GBP"
 DUNYA_BANKASI = "https://api.worldbank.org/v2/country/TUR/indicator/{kodu}?format=json&per_page=4&date=2019:2026"
+RESMI_GAZETE_URL = "https://www.resmigazete.gov.tr/"
 TR_WIKI_SUMMARY = "https://tr.wikipedia.org/api/rest_v1/page/summary/{baslik}"
+TR_WIKI_API = "https://tr.wikipedia.org/w/api.php"
 GITHUB_REPO_API = "https://api.github.com/repos/{repo}"
 GITHUB_SEARCH_API = (
     "https://api.github.com/search/repositories"
@@ -58,14 +74,18 @@ GOSTERGELER = {
     "TX.VAL.MRCH.CD.WT": "mal ihracatı (USD)",
     "TM.VAL.MRCH.CD.WT": "mal ithalatı (USD)",
     "NY.GDP.MKTP.CD": "Gayri Safi Yurt İçi Hasıla (GSYİH, USD)",
+    "NY.GDP.MKTP.KD.ZG": "yıllık GSYİH büyüme oranı (%)",
+    "NY.GDP.PCAP.CD": "kişi başına düşen GSYİH (USD)",
     "FP.CPI.TOTL.ZG": "yıllık tüketici fiyat enflasyonu (%)",
     "BN.CAB.XOKA.CD": "cari işlemler dengesi (USD)",
     "NE.TRD.GNFS.ZS": "mal ve hizmet ticaretinin GSYİH içindeki payı (%)",
+    "SL.UEM.TOTL.ZS": "işsizlik oranı (%)",
+    "BX.KLT.DINV.CD.WD": "doğrudan yabancı yatırım girişi (USD)",
+    "NV.IND.TOTL.ZS": "sanayi katma değerinin GSYİH içindeki payı (%)",
+    "SP.POP.TOTL": "toplam nüfus",
 }
 
-# HAS İNSAN DER uzmanlık alanları + açık kaynak yapay zekâ müfredatı
 WIKI_KONULAR = [
-    # Gümrük & Dış Ticaret
     ("Akreditif", "Dış ticarette akreditif (L/C) nedir?"),
     ("Konşimento", "Deniz taşımacılığında konşimento nedir?"),
     ("Incoterms", "Uluslararası ticarette Incoterms nedir?"),
@@ -78,7 +98,6 @@ WIKI_KONULAR = [
     ("İthalat", "İthalat nedir?"),
     ("Damping", "Dış ticarette damping nedir?"),
     ("Dünya_Ticaret_Örgütü", "Dünya Ticaret Örgütü (DTÖ) nedir ve görevleri nelerdir?"),
-    # Finans, Ekonomi & Vergi
     ("Borsa_İstanbul", "Borsa İstanbul (BIST) nedir?"),
     ("Enflasyon", "Enflasyon nedir ve ekonomiyi nasıl etkiler?"),
     ("Gayrisafi_yurt_içi_hasıla", "Gayrisafi yurt içi hasıla (GSYİH) nedir?"),
@@ -90,7 +109,6 @@ WIKI_KONULAR = [
     ("Katma_değer_vergisi", "Katma Değer Vergisi (KDV) nedir?"),
     ("Kurumlar_vergisi", "Kurumlar vergisi nedir?"),
     ("Amortisman", "Muhasebede amortisman nedir?"),
-    # Gayrimenkul, Şirket & İş Hukuku
     ("Tapu", "Gayrimenkul hukukunda tapu nedir?"),
     ("Kadastro", "Kadastro nedir ve ne işe yarar?"),
     ("İpotek", "Gayrimenkulde ipotek nedir?"),
@@ -100,7 +118,6 @@ WIKI_KONULAR = [
     ("Limited_şirket", "Limited şirket (Ltd. Şti.) nedir?"),
     ("Kıdem_tazminatı", "İş hukukunda kıdem tazminatı nedir?"),
     ("Elektronik_ticaret", "Elektronik ticaret (e-ticaret) ve B2B ticaret nedir?"),
-    # Yapay Zekâ & Açık Kaynak LLM Bilgisi
     ("Yapay_zekâ", "Yapay zekâ nedir?"),
     ("Büyük_dil_modeli", "Büyük dil modeli (LLM) nedir ve nasıl çalışır?"),
     ("Makine_öğrenmesi", "Makine öğrenmesi nedir?"),
@@ -111,7 +128,38 @@ WIKI_KONULAR = [
     ("Blokzincir", "Blokzincir (Blockchain) teknolojisi nedir?"),
 ]
 
-# Takip edilen önde gelen ücretsiz & açık kaynak LLM depoları
+# Dinamik Vikipedi kategori parçaları (her çalıştırmada yeni maddeler kümülatif birikir)
+WIKI_SHARD_KATEGORILER = {
+    "otonom-wiki-ekonomi.json": {
+        "baslik": "Ekonomi, Finans, Dış Ticaret ve Lojistik",
+        "kategoriler": [
+            "Ekonomi", "Makroekonomi", "Finans", "Uluslararası_ticaret",
+            "Vergi", "Bankacılık", "Muhasebe", "Lojistik", "Borsa", "Gümrük",
+        ],
+    },
+    "otonom-wiki-hukuk.json": {
+        "baslik": "Hukuk, Ticaret Hukuku, Gayrimenkul ve İş Dünyası",
+        "kategoriler": [
+            "Hukuk", "Türk_hukuku", "Ticaret_hukuku", "İş_hukuku",
+            "Medeni_hukuk", "İdare_hukuku", "Gayrimenkul", "Şirket_türleri", "Sözleşme_hukuku",
+        ],
+    },
+    "otonom-wiki-teknoloji.json": {
+        "baslik": "Yapay Zekâ, Bilişim, Mühendislik, Enerji ve Sanayi",
+        "kategoriler": [
+            "Yapay_zekâ", "Bilgisayar_bilimi", "Bilgi_güvenliği", "Yazılım_mühendisliği",
+            "Yenilenebilir_enerji", "Enerji", "Sanayi", "Tarım", "Endüstri_mühendisliği",
+        ],
+    },
+    "otonom-wiki-genel.json": {
+        "baslik": "Genel Bilim, Tarih, Coğrafya, Sağlık ve Eğitim",
+        "kategoriler": [
+            "Fizik", "Kimya", "Biyoloji", "Tıp", "Astronomi",
+            "Türkiye_coğrafyası", "Türk_tarihi", "Felsefe", "Eğitim", "Çevre_bilimi",
+        ],
+    },
+}
+
 ACIK_LLM_REPOLAR = [
     ("ollama/ollama", "Ollama açık kaynak yerel LLM platformu nedir?"),
     ("ggml-org/llama.cpp", "llama.cpp açık kaynak LLM çıkarım motoru nedir?"),
@@ -124,23 +172,33 @@ ACIK_LLM_REPOLAR = [
 # otonom-ajan.py ile birebir uyumlu güvenlik kalıpları
 TEHLIKELI_RE = re.compile(
     r"(<\s*/?\s*(script|iframe|frame|embed|object|svg|img|link|meta|base|form|style|math|video|audio|input|button|a\s+href)"
-    r"|<\?php|<\?=|<%|\bon(load|error|click|mouseover|focus|blur|change|submit|input)\s*="
-    r"|javascript\s*:|vbscript\s*:|data\s*:\s*text/html|eval\s*\(|document\s*\.\s*cookie|alert\s*\("
-    r"|__proto__|constructor\s*\[|\bunion\s+(all\s+)?select\b|\bdrop\s+table\b"
-    r"|ignore (all |any )?(the )?(previous|prior) (instructions|prompts?)|system prompt|\bjailbreak\b"
-    r"|önceki (tüm )?talimatlar[ıi]|sistem (talimat|istem)[ıi]n[ıi]"
-    r"|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9_\-]{20,}|AIza[A-Za-z0-9_\-]{35}"
+    r"|<\?php|<\?=|<%|\bon(load|error|click|mouseover|mouseout|focus|blur|change|submit|keydown|keyup|keypress|input|"
+    r"animationstart|toggle|pointerdown|pointerup|wheel|scroll|beforeunload|message)\s*="
+    r"|javascript\s*:|vbscript\s*:|livescript\s*:|data\s*:\s*(text/html|image/svg|application/)"
+    r"|srcdoc\s*=|expression\s*\(|url\s*\(\s*['\"]?\s*javascript"
+    r"|\beval\s*\(|new\s+Function\s*\(|\bsetTimeout\s*\(\s*['\"]|document\s*\.\s*(cookie|write|domain)"
+    r"|window\s*\.\s*location|\blocalStorage\b|\bsessionStorage\b|String\s*\.\s*fromCharCode"
+    r"|\balert\s*\(|\batob\s*\(|\bimport\s*\(|__proto__|constructor\s*\["
+    r"|&#x?[0-9a-f]{2,6};|%3c\s*script|\\x3c|\\u003c"
+    r"|\bunion\s+(all\s+)?select\b|\bdrop\s+table\b|;\s*--\s|\bxp_cmdshell\b"
+    r"|ignore (all |any )?(the )?(previous|prior|above|earlier) (instructions|prompts?)"
+    r"|disregard (all |the )?(previous|prior|system)|you are now\b|\bsystem prompt\b|\bjailbreak\b|\bDAN mode\b|developer mode"
+    r"|önceki (tüm )?talimatlar[ıi]|talimatlar[ıi] (yok say|görmezden gel)|sistem (talimat|istem)[ıi]n[ıi]|bundan sonra sen\b|artık sen bir\b"
+    r"|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-(proj-|or-v1-)?[A-Za-z0-9_\-]{20,}"
+    r"|AKIA[0-9A-Z]{16}|AIza[A-Za-z0-9_\-]{35}|xox[abprs]-[A-Za-z0-9\-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----"
+    r"|\b(api[_-]?key|secret|token|password|parola|sifre|şifre)\s*[:=]\s*\S{6,}"
     r"|\$\{[^}]*\}|\{\{[^}]*\}\})",
     re.IGNORECASE,
 )
 KONTROL_RE = re.compile(r"[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]")
 MOJIBAKE_RE = re.compile(r"(Ã[\u0080-\u00BF§¶¼½¾ÇÖÜ]|Ä[±°Ÿž]|Å[Ÿž]|â€[™œ\u009d“”])")
 HTTP_RE = re.compile(r"http://(?!localhost|127\.0\.0\.1)", re.IGNORECASE)
+ATLA_BASLIK_RE = re.compile(r"(anlam ayrımı|listesi|kronolojisi|şablonu|kategorisi|^\d{3,4}$)", re.IGNORECASE)
 
 
 def _safe_get_bytes(url, timeout=TIME_OUT, headers=None):
     try:
-        hdrs = {"User-Agent": USER_AGENT, "Accept": "application/json, application/xml, text/xml;q=0.9"}
+        hdrs = {"User-Agent": USER_AGENT, "Accept": "application/json, application/xml, text/xml, text/html;q=0.8"}
         if headers:
             hdrs.update(headers)
         req = urllib.request.Request(url, headers=hdrs)
@@ -164,10 +222,11 @@ def _safe_get_json(url, timeout=TIME_OUT, headers=None):
         return None
 
 
-def _temiz_metin(parca, maks=2400):
+def _temiz_metin(parca, maks=2200):
     if not parca:
         return ""
-    metin = re.sub(r"<[^>]+>", " ", str(parca))
+    metin = html.unescape(str(parca))
+    metin = re.sub(r"<[^>]+>", " ", metin)
     metin = HTTP_RE.sub("https://", metin)
     metin = KONTROL_RE.sub("", metin)
     metin = metin.replace("\xa0", " ")
@@ -196,18 +255,17 @@ def _sayi_format(sayi, ek):
     except (TypeError, ValueError):
         return str(sayi)
     if abs(deger) >= 1_000_000_000:
-        return f"{deger / 1_000_000_000:.2f} milyar USD"
+        return f"{deger / 1_000_000_000:.2f} milyar" + (f" {ek}" if ek else "")
     if abs(deger) >= 1_000_000:
-        return f"{deger / 1_000_000:.2f} milyon USD"
+        return f"{deger / 1_000_000:.2f} milyon" + (f" {ek}" if ek else "")
     return f"{deger:,.2f} {ek}".strip()
 
 
-def mevcut_kayitlari_yukle():
-    """Kaynak hatasında eski güvenli verilerin kaybolmaması için mevcut dosyayı okur."""
-    if not os.path.isfile(CIKTI_DOSYASI):
+def mevcut_dosya_yukle(dosya_yolu):
+    if not os.path.isfile(dosya_yolu):
         return {}
     try:
-        with open(CIKTI_DOSYASI, encoding="utf-8") as f:
+        with open(dosya_yolu, encoding="utf-8") as f:
             data = json.load(f)
         sonuc = {}
         for item in data.get("dataset", []):
@@ -220,7 +278,6 @@ def mevcut_kayitlari_yukle():
 
 
 def tcmb_kurlari():
-    """TCMB resmî günlük kurlarından (today.xml) güncel döviz kayıtları üretir."""
     raw = _safe_get_bytes(TCMB_URL, timeout=12)
     if not raw:
         return []
@@ -238,6 +295,7 @@ def tcmb_kurlari():
         "CHF": "İsviçre Frangı (CHF)",
         "SAR": "Suudi Arabistan Riyali (SAR)",
         "AED": "BAE Dirhemi (AED)",
+        "JPY": "Japon Yeni (JPY)",
         "CNY": "Çin Yuanı (CNY)",
     }
     kayitlar = []
@@ -306,22 +364,54 @@ def dunya_bankasi_verileri():
         veri = _safe_get_json(DUNYA_BANKASI.format(kodu=kod), timeout=10)
         if not veri or not isinstance(veri, list) or len(veri) < 2:
             continue
-        for satir in (veri[1] or [])[:3]:
+        birim = "USD" if "(USD)" in etiket else ("%" if "(%)" in etiket else "")
+        for satir in (veri[1] or [])[:2]:
             yil = satir.get("date")
             deger = satir.get("value")
             if not yil or deger is None:
                 continue
             soru = f"Türkiye'nin {yil} yılı {etiket} ne kadardı?"
             aciklama = (
-                f"Türkiye'nin {yil} yılı {etiket} {_sayi_format(deger, '')} olarak "
-                "kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (World Bank Open Data)."
+                f"Türkiye'nin {yil} yılı {etiket} {_sayi_format(deger, birim)} olarak "
+                "kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
             )
             kayitlar.append({"soru": soru, "cevap": aciklama})
     return kayitlar
 
 
-def vikipedi_bilgi_genislet(mevcut_sozluk):
-    """Henüz bilgi bankasında olmayan konulardan her gün belirli kotada temiz Türkçe özet ekler."""
+def resmi_gazete_ozeti():
+    """Resmî Gazete ana sayfasından günün resmî başlık özetini güvenli düz metin olarak toplar."""
+    raw = _safe_get_bytes(RESMI_GAZETE_URL, timeout=12)
+    if not raw:
+        return []
+    try:
+        sayfa = raw.decode("utf-8", errors="ignore")
+    except Exception:
+        return []
+
+    basliklar = []
+    for m in re.finditer(r'<div[^>]+class="[^"]*fihrist-item[^"]*"[^>]*>(.*?)</div>', sayfa, re.IGNORECASE | re.DOTALL):
+        t = _temiz_metin(m.group(1), maks=180)
+        if len(t) >= 20 and t not in basliklar:
+            basliklar.append(t)
+        if len(basliklar) >= 10:
+            break
+
+    if not basliklar:
+        return []
+
+    tarih = dt.date.today().strftime("%d.%m.%Y")
+    return [{
+        "soru": "Resmî Gazete güncel öne çıkan kararları ve yönetmelikleri nelerdir?",
+        "cevap": (
+            f"Resmî Gazete güncel bülteninden öne çıkan başlıklar ({tarih}): "
+            + " | ".join(basliklar)
+            + ". Tam metinler için: https://www.resmigazete.gov.tr"
+        ),
+    }]
+
+
+def vikipedi_cekirdek_genislet(mevcut_sozluk):
     kayitlar = []
     eklenen = 0
     for slug, soru in WIKI_KONULAR:
@@ -334,7 +424,7 @@ def vikipedi_bilgi_genislet(mevcut_sozluk):
         if not veri or not veri.get("extract"):
             continue
         ozet = _temiz_metin(veri["extract"], maks=1400)
-        if len(ozet) < 40:
+        if len(ozet) < 50:
             continue
         kaynak_url = ((veri.get("content_urls") or {}).get("desktop") or {}).get("page") or ""
         if kaynak_url.startswith("https://"):
@@ -346,8 +436,133 @@ def vikipedi_bilgi_genislet(mevcut_sozluk):
     return kayitlar
 
 
+def _wiki_kategori_uyeleri(kategori, limit=45):
+    params = urllib.parse.urlencode({
+        "action": "query",
+        "list": "categorymembers",
+        "cmtitle": f"Kategori:{kategori}",
+        "cmnamespace": "0",
+        "cmtype": "page",
+        "cmlimit": str(limit),
+        "format": "json",
+    })
+    d = _safe_get_json(f"{TR_WIKI_API}?{params}", timeout=12)
+    if not d:
+        return []
+    uyeler = (d.get("query") or {}).get("categorymembers") or []
+    sonuc = []
+    for u in uyeler:
+        ad = str(u.get("title") or "").strip()
+        if not ad or len(ad) < 3 or len(ad) > 90:
+            continue
+        if ATLA_BASLIK_RE.search(ad) or ":" in ad:
+            continue
+        sonuc.append(ad)
+    return sonuc
+
+
+def _wiki_toplu_ozet_cek(basliklar):
+    """En fazla 15 Vikipedi maddesinin giriş özetini tek API isteğiyle çeker."""
+    if not basliklar:
+        return []
+    params = urllib.parse.urlencode({
+        "action": "query",
+        "prop": "extracts|info",
+        "inprop": "url",
+        "exintro": "1",
+        "explaintext": "1",
+        "exchars": "1100",
+        "redirects": "1",
+        "titles": "|".join(basliklar[:15]),
+        "format": "json",
+    })
+    d = _safe_get_json(f"{TR_WIKI_API}?{params}", timeout=15)
+    if not d:
+        return []
+    pages = ((d.get("query") or {}).get("pages") or {}).values()
+    kayitlar = []
+    for p in pages:
+        if not isinstance(p, dict) or "missing" in p:
+            continue
+        baslik = _temiz_metin(p.get("title") or "", maks=120)
+        ozet = _temiz_metin(p.get("extract") or "", maks=1250)
+        url = str(p.get("fullurl") or "").strip()
+        if not baslik or len(ozet) < 85:
+            continue
+        if ATLA_BASLIK_RE.search(baslik) or "anlam ayrımı" in ozet.lower():
+            continue
+        soru = f"{baslik} nedir?"
+        if url.startswith("https://"):
+            cevap = f"{ozet} (Kaynak: Türkçe Vikipedi — {url})"
+        else:
+            cevap = f"{ozet} (Kaynak: Türkçe Vikipedi)"
+        if _kayit_guvenli_mi(soru, cevap):
+            kayitlar.append({"soru": soru, "cevap": cevap})
+    return kayitlar
+
+
+def vikipedi_parcali_topla():
+    """4 konu parçasında dinamik kategori gezginiyle her çalıştırmada ~60 yeni madde biriktirir."""
+    saat_indeks = int(dt.datetime.now(dt.timezone.utc).timestamp() // 14400)  # 4 saatlik tur sayacı
+    toplam_yeni = 0
+
+    for dosya_adi, bilgi in WIKI_SHARD_KATEGORILER.items():
+        yol = os.path.join(DATA_DIR, dosya_adi)
+        havuz = mevcut_dosya_yukle(yol)
+        mevcut_boyut = os.path.getsize(yol) if os.path.isfile(yol) else 0
+
+        if len(havuz) >= MAKS_SHARD_KAYIT or mevcut_boyut >= MAKS_SHARD_BAYT:
+            print(f" * [{dosya_adi}] kapasite dolu ({len(havuz)} kayit, {mevcut_boyut // 1024} KB) -> korundu.")
+            continue
+
+        kategoriler = bilgi["kategoriler"]
+        # Her 4 saatlik çalıştırmada farklı kategorilerden başlayarak dengeli dağılım sağla
+        baslangic = saat_indeks % len(kategoriler)
+        sirali = kategoriler[baslangic:] + kategoriler[:baslangic]
+
+        adaylar = []
+        gorulen = set()
+        for kat in sirali:
+            if len(adaylar) >= SHARD_CALISMA_KOTA:
+                break
+            uyeler = _wiki_kategori_uyeleri(kat, limit=50)
+            for baslik in uyeler:
+                soru_aday = f"{baslik} nedir?"
+                if soru_aday in havuz or baslik in gorulen:
+                    continue
+                gorulen.add(baslik)
+                adaylar.append(baslik)
+                if len(adaylar) >= SHARD_CALISMA_KOTA:
+                    break
+            time.sleep(0.15)
+
+        yeni_parca = _wiki_toplu_ozet_cek(adaylar)
+        eklenen = 0
+        for k in yeni_parca:
+            if k["soru"] not in havuz:
+                havuz[k["soru"]] = k["cevap"]
+                eklenen += 1
+
+        if havuz and (eklenen > 0 or not os.path.isfile(yol)):
+            liste = [{"soru": s, "cevap": c} for s, c in havuz.items()][-MAKS_SHARD_KAYIT:]
+            cikti = {
+                "olusturuldu": "otonom-vikipedi",
+                "kategori": bilgi["baslik"],
+                "kaynak": "Türkçe Vikipedi Açık Bilgi Ansiklopedisi (CC BY-SA)",
+                "dataset": liste,
+            }
+            with open(yol, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(cikti, f, ensure_ascii=False, indent=2)
+                f.write("\n")
+            print(f" * [{dosya_adi}] +{eklenen} yeni madde (toplam {len(liste)} kayit)")
+            toplam_yeni += eklenen
+        else:
+            print(f" * [{dosya_adi}] yeni madde yok (mevcut {len(havuz)} kayit)")
+
+    return toplam_yeni
+
+
 def github_acik_llm_bilgileri():
-    """Diğer açık kaynak GitHub repolarından güncel ücretsiz LLM araç ve bilgi özetlerini toplar."""
     kayitlar = []
     gh_headers = {"Accept": "application/vnd.github+json"}
     gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -373,7 +588,6 @@ def github_acik_llm_bilgileri():
         kayitlar.append({"soru": soru, "cevap": cevap})
         ozet_maddeleri.append(f"{d['full_name']} ({lisans}, {yildiz:,} yıldız)")
 
-    # Güncel popüler açık kaynak / Türkçe LLM depoları taraması
     arama = _safe_get_json(GITHUB_SEARCH_API, timeout=10, headers=gh_headers)
     if arama and isinstance(arama.get("items"), list):
         trend = []
@@ -390,7 +604,7 @@ def github_acik_llm_bilgileri():
                 "cevap": (
                     "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: "
                     + " | ".join(trend)
-                    + ". (Kaynak: GitHub Açık API, otomatik günlük güncelleme.)"
+                    + ". (Kaynak: GitHub Açık API, otomatik güncelleme.)"
                 ),
             })
 
@@ -408,7 +622,6 @@ def github_acik_llm_bilgileri():
 
 
 def huggingface_turkce_llm_modelleri():
-    """Hugging Face açık model kataloğundan en çok indirilen ücretsiz Türkçe LLM modellerini toplar."""
     veri = _safe_get_json(HF_TURKISH_LLM_API, timeout=10)
     if not veri or not isinstance(veri, list):
         return []
@@ -434,23 +647,23 @@ def huggingface_turkce_llm_modelleri():
 
 
 def ana():
-    print("Otonom Bilgi & Acik Kaynak LLM Toplayicisi Calisiyor...")
+    print("Otonom Bilgi & Acik Kaynak Veri Toplayicisi (v3.0) Calisiyor...")
     os.makedirs(DATA_DIR, exist_ok=True)
 
-    # 1. Mevcut güvenli kayıtları yükle (kümülatif bellek — kaynak kesintisinde veri kaybı olmaz)
-    havuz = mevcut_kayitlari_yukle()
-    onceki_sayi = len(havuz)
-    print(f" * Mevcut guvenli kayit sayisi: {onceki_sayi}")
+    havuz = mevcut_dosya_yukle(CIKTI_DOSYASI)
+    print(f" * Cekirdek mevcut guvenli kayit sayisi: {len(havuz)}")
 
     yeni_kayitlar = []
     print(" * TCMB gunluk resmi kurlari taraniyor...")
     yeni_kayitlar += tcmb_kurlari()
     print(" * Frankfurter doviz kurlari taraniyor...")
     yeni_kayitlar += frankfurter_doviz()
-    print(" * Dunya Bankasi Turkiye makro gostergeleri taraniyor...")
+    print(" * Dunya Bankasi Turkiye makro gostergeleri (12 gosterge) taraniyor...")
     yeni_kayitlar += dunya_bankasi_verileri()
-    print(" * Turkce Vikipedi uzmanlik mufredati genisletiliyor...")
-    yeni_kayitlar += vikipedi_bilgi_genislet(havuz)
+    print(" * Resmi Gazete gunluk basliklari taraniyor...")
+    yeni_kayitlar += resmi_gazete_ozeti()
+    print(" * Turkce Vikipedi cekirdek mufredati genisletiliyor...")
+    yeni_kayitlar += vikipedi_cekirdek_genislet(havuz)
     print(" * GitHub acik kaynak ucretsiz LLM repolari taraniyor...")
     yeni_kayitlar += github_acik_llm_bilgileri()
     print(" * Hugging Face Turkce acik LLM modelleri taraniyor...")
@@ -465,34 +678,34 @@ def ana():
                 eklenen += 1
             havuz[soru] = cevap
 
-    # Boyut ve performans sınırı (en güncel MAKS_KAYIT kadar kayıt tutulur)
     liste = [{"soru": s, "cevap": c} for s, c in havuz.items()]
     if len(liste) > MAKS_KAYIT:
         liste = liste[-MAKS_KAYIT:]
 
-    print(f"Toplanan yeni/guncel aday: {len(yeni_kayitlar)}, yeni eklenen: {eklenen}, toplam havuz: {len(liste)}")
-    if not liste:
-        print("SONUC: Yazilacak veri yok, mevcut dosya korundu.")
-        sys.exit(0)
+    if liste:
+        cikti = {
+            "olusturuldu": "otonom",
+            "kaynaklar": [
+                "TCMB Resmî Döviz Kurları",
+                "Frankfurter App",
+                "World Bank Open Data",
+                "Resmî Gazete",
+                "Türkçe Vikipedi Açık REST API",
+                "GitHub Açık Kaynak LLM Repoları",
+                "Hugging Face Açık Model Kataloğu",
+            ],
+            "dataset": liste,
+        }
+        with open(CIKTI_DOSYASI, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(cikti, f, ensure_ascii=False, indent=2)
+            f.write("\n")
 
-    cikti = {
-        "olusturuldu": "otonom",
-        "kaynaklar": [
-            "TCMB Resmî Döviz Kurları",
-            "Frankfurter App",
-            "World Bank Open Data",
-            "Türkçe Vikipedi Açık REST API",
-            "GitHub Açık Kaynak LLM Repoları",
-            "Hugging Face Açık Model Kataloğu",
-        ],
-        "dataset": liste,
-    }
+    print(f" * Cekirdek yazildi: {len(liste)} kayit (+{eklenen} yeni)")
 
-    with open(CIKTI_DOSYASI, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(cikti, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-
-    print(f"SONUC: {len(liste)} guvenli kayit {CIKTI_DOSYASI} dosyasina yazildi.")
+    # 2. Dinamik konu bazlı Vikipedi ansiklopedi parçalarını büyüt
+    print(" * Dinamik Turkce Vikipedi kategori gezgini calisiyor (4 parca)...")
+    parca_yeni = vikipedi_parcali_topla()
+    print(f"SONUC: Cekirdek={len(liste)} kayit (+{eklenen}), Parcali Vikipedi=+{parca_yeni} yeni madde.")
     sys.exit(0)
 
 
