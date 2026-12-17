@@ -62,6 +62,66 @@
     {
       "soru": "Ön muhasebeci nedir?",
       "cevap": "Ön muhasebeci, işyerleri ve işletmelerde mali işlemleri sınıflandırarak resmi kurallar dahilinde yazılı hale getiren kişidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C3%96n_muhasebeci)"
+    },
+    {
+      "soru": "Antrepo nedir?",
+      "cevap": "Antrepo ya da ardiye, gümrük vergisine konu olup da henüz vergi ve resimleri ödenmemiş envanter ve diğer malların korunduğu, gerekiyorsa küçük tamamlayıcı işlemlerin yapıldığı gümrük binalarına yakın olan bir tür ticari depodur. Antrepolar, üreticiler, imalatçılar, ithalatçılar, ihracatçılar, toptancılar, perakendeciler, nakliye işletmeleri vb. tarafından kullanılır. Hammadde, mamul mal, ara mal, yedek parça, yardımcı malzeme, diğer stok ve rezervler antrepoda bulunabilir. Ulusal lojistikte Antrepo kelime olarak Fransızcadan Türkçeye geçmiştir ve kelime anlamı olarak gümrüklere gelen ticari eşyanın konulduğu, korunduğu yer, ardiye anlamlarına gelmektedir. Antrepo gümrük gözetimi altında bulunan eşyanın konulması amacıyla kurulan ve kuruluşunda aranılacak koşulları ve nitelikleri yönetmelikle belirlenen yerlere denir. Ayrıca antrepolar eşyanın gümrük mevzuatında düzenlenen şekilde konulması halinde süresiz kalabildiği ve eşyanın antrepoda kaldığı süre içerisinde eşyaya terettüp eden vergilerin ödenmediği bir gümrük rejimidir. Antrepolarda genellikle malları kamyonlara yüklemek ve boşaltmak... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Antrepo)"
+    },
+    {
+      "soru": "Aracı kurum nedir?",
+      "cevap": "Aracı kuruluş ya da aracı kurum; sermaye piyasası faaliyetlerinde bulunmak üzere Sermaye Piyasası Kurulu’nca(SPK) yetkili kılınmış bankalar ve aracı kurumlardır. Bankalar kuruluş, denetim, gözetim, muhasebe, mali tablo ve rapor standartları konularında Bankacılık Kanunu'na tabidir (SPK Kanunu md.50). Aracı kuruluşların kuruluş, faaliyet ve yetkilendirilmelerine ilişkin esaslar Sermaye Piyasası Kurulu’nun (Kurul) Seri: V No:46 sayılı “Aracılık Faaliyetleri ve Aracı Kuruluşlara İlişkin Esaslar Tebliği” ile düzenlenmiştir. Bu tebliğin amacı, Sermaye Piyasası Kanunu'nda sayılan aracılık faaliyetleri ile bu faaliyetleri Kanun çerçevesinde yürütecek kuruluşların, kuruluş, faaliyet ve yetkilendirilmelerine ilişkin esasları düzenlemektir. Adı geçen tebliğde yer alan düzenlemelere ana başlıklar altında aşağıda yer verilmiştir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Arac%C4%B1_kurum)"
+    },
+    {
+      "soru": "Askerî lojistik nedir?",
+      "cevap": "Askerî lojistik, silahlı kuvvetlerin harekât, tedarik ve bakımının planlanması ve yürütülmesi bilim dalıdır. Askerî teçhizat tasarımı, geliştirilmesi, temin edilmesi, depolanması, dağıtımı, bakım ve onarımı, tahliyesi ve bertaraf edilmesi; askerî personelin ulaşımı; tesislerin temin edilmesi ya da inşası, bakım ve onarımı, işletilmesi ve bertaraf edilmesi; hizmetlerin temin edilmesi veya donanımı; sağlık ve tıbbi hizmet desteği sağlamak gibi görevlerle ilgilenir. Lojistik, en genel haliyle hayatımızın önemli bir parçasıdır. Lojistikten en az biçimde de olsa yararlanmayan bir faaliyet neredeyse yoktur. Lojistiğin temel fonksiyonlarından biri eksik ya da ihtiyaç duyulan malların ikame edilmesi olduğundan mal tüketiminin olduğu her yer ve zamanda lojistiğe rastlanır. Savaş, oldukça karmaşık bir süreç olarak nitelendirilir ve lojistikle tarih boyunca iç içe olmuştur. Askerî lojistik geniş kapsamlı bir konu olduğundan farklı zamanlarda, farklı araştırmacılar tarafından farklı şekillerde tanımlanmıştır. Jerome G. Peppers, lojistiği silahlı kuvvetlerin askeri-savunma kabiliyetlerini yaratan... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Asker%C3%AE_lojistik)"
+    },
+    {
+      "soru": "Bitcoin Gold nedir?",
+      "cevap": "Bitcoin Gold, 2017 yılında orijinal Bitcoin blok zincirinin bir çatalı (hard fork) olarak oluşturulan bir kripto para birimidir. Bitcoin Gold, ASIC'ler yerine GPU aracılığıyla madencilik yapılabilmesi için tasarlanmıştır. Bitcoin Gold'un ana amacı Bitcoin'i yeniden merkeziyetsiz hale getirmektir. Borsa simgesi BTG'dir ve maksimum arzı 21 milyondur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Bitcoin_Gold)"
+    },
+    {
+      "soru": "Borsa nedir?",
+      "cevap": "Borsa, alınıp satılabilir menkul kıymetler, stok, hisse senedi, emtialar, döviz, istikraz, vadeli kontratlar ve opsiyon sözleşmelerinin halka açık satıldığı veya satın alındığı organize bir piyasadır. Sermaye piyasası, üretken faaliyetleri destekleyen bir yatırım mekanizması oluşturur ve borsa ise bu amaca ulaşmak için kullanılan bir pazardır. Borsa, yatırımcıların faaliyetleri için güvenli bir ortam yaratmasının yanı sıra düzenli işlem mekanizmasına, güncel fiyatlara ve gerçek zamanlı alışveriş yapmaya sahip olmasından dolayı popülerdir. Yaygın borsa türlerine hisse senedi piyasası, menkul kıymetler borsası, mal piyasası, para piyasası, opsiyon borsası, emtia borsası, kripto para borsası, uluslararası döviz piyasası, tezgâh üstü piyasa, türev piyasası, spot piyasa aittir. Borsa, ilk defa 1409'da Brugge, Belçika'da kurumsallaştı ve hızla bulunduğu bölgenin yakınlarına yayıldı: Flandre, Gent, Amsterdam gibi. Modern borsa sistemine en benzer sistem Anvers, Belçika'da kurulan Anvers Borsası'dır ve belgelenen ilk borsa iflası, 1636'da Hollanda'da gerçekleşmiştir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Borsa)"
+    },
+    {
+      "soru": "Depo nedir?",
+      "cevap": "Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla yapılmış özel yapılardır. Mamul mal üreticileri, ticari işletmeler, ithalat ve ihracat firmaları, toptan satıcılar, perakendeciler, nakliye firmaları gibi pek çok sektör tarafından kullanılmakta olan depolar, daha çok şehirlerin endüstriyel bölgelerinde yer almaktadır. Depo ayrıca Demiryolu, deniz taşımacılığı ve hava yolu taşımacılığı bünyesinde yükleme ve boşaltma mekanları olarak da kullanılabilmektedir. İçerisindeki mevcut mal sirkülasyonunun sağlanabilmesi amacıyla vinç, forklift gibi araçlar ve buna yardımcı palet adı verilen genellikle ağaç hammaddeli altlıkların kullanımı önemlidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Depo)"
+    },
+    {
+      "soru": "Freight forwarders nedir?",
+      "cevap": "Freight forwarders uluslararası kargo taşımacılığı yapan şahıs veya şirketlerdir. Temel olarak dört farklı çeşitte taşıma hizmeti vermektedirler. Bu taşıma hizmetleri deniz, hava, kara ve Demiryoludur. Bu taşıma çeşitleri kendi aralarında parsiyel ve full olarak ikiye ayrılırlar. Uluslararası freight forwarderlar combine kargo taşımacılığı da yapmaktadırlar. Uluslararası malların gönderiminde kullanılan ticari evrakların düzenlenmesi de uzmanlık alanlarına girer. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Freight_forwarders)"
+    },
+    {
+      "soru": "ISPM 15 nedir?",
+      "cevap": "ISPM 15, kalınlığı 6 mm'den fazla olan ve gemi ile nakledilecek ahşap ambalaj malzemelerinin üreticisi tarafından işaretlenmesi için Uluslararası Bitki Koruma Birliği ile yapılan sözleşme esasına dayanır. Bütün ahşaptan oluşan ambalaj malzemeleri (palet, sandık, kasa, takoz vs.) ısıl işleme tabi tutularak ya da metil bromür ile fümigasyon yapılmış olmalı ya da ambalaj malzemeleri kâğıt, plastik, ahşap kökenli ürün (sunta vb.) diğer alternatif malzemelerden oluşmalıdır. Yandaki şekildeki işaretleme malzeme üzerine yapılır. Bu işaret aynı zamanda standardın gerektirdiği işlemin yapıldığına dair yapanın Uluslararası Bitki Koruma Birliği 'ye taahhüdüdür ve sorumluluk üreticiye aittir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/ISPM_15)"
+    },
+    {
+      "soru": "Kamçı etkisi nedir?",
+      "cevap": "Kamçı etkisi (İngilizce: Bullwhip effect), tedarik zincirinde tahminlerin verimsizliğini tarif eden bir dağıtım kanalı olgusudur. Tedarik zincirinde, müşteri ihtiyaçlarının maksimum seviyelere ulaştığı durumların envanterde yaratacağı büyük dalgalanmaları ifade eder. Bu kavram ilk olarak Jay Forrester ‘ın Industrial Dynamics (1961) kitabında ortaya atılmıştır, bu sebeple Forrester etkisi olarak da bilinir. Kamçı etkisi ismiyle anılmasının sebebi, kamçının salınım sırasında genliğinin artarak devam etmesidir. Dalga kaynağından uzaklaştıkça, dalga desenindeki sapmalar artmaktadır. Benzer şekilde, yapılan tahminlerin doğruluğu tedarik zincirinde yukarılara çıkıldıkça azalır. Örneğin perakende sektöründe, birçok tüketici ürününde tüketim miktarları oldukça tutarlıdır. Ancak bu sinyal, tüketici satın alma alışkanlıklarından uzaklaştıkça daha kaotik ve beklenmedik hale gelebilir. 1990 da, Standford Üniversitesinden Mühendislik ve Yönetim bilimleri profesörü Hau Lee'nin, Volvo hakkında yazdığı bir hikâye, kavramın tedarik zinciriyle bütünleşmesine yardım etmiştir. Satış ve pazarlama, yeşil... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kam%C3%A7%C4%B1_etkisi)"
+    },
+    {
+      "soru": "Lojistik nedir?",
+      "cevap": "Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir. Herhangi bir pazarlama veya üretim organizasyonunun lojistik destek olmadan başarılması çok zordur. Lojistik; nakliye, envanter, depolama, malzeme idaresi ve ambalajlama bilgilerinin birleştirilmesini kapsar. Lojistik işletme sorumluluğu, ham maddenin coğrafi konumlanması, sürecin işletilmesi ve ihtiyaçların mümkün olan en düşük maliyetle karşılanarak işin bitirilmesidir. Lojistik yönetimi, tedarik zinciri yönetimi ve tedarik zinciri mühendisliği'nin bir parçasıdır. Lojistik kelimesinin Türk Dil Kurumu sözlüğüne göre anlamı, \"geri hizmet\" olarak verilmiştir. TDK sözlüğünde \"Kişilerin ihtiyaçlarını karşılamak üzere her türlü ürünün, hizmetin ve bilgi akışının çıkış noktasından varış noktasına kadar taşınmasının etkili ve verimli bir biçimde planlanması ve uygulanması.\" olarak tanımlanmıştır. Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanımlanabilir. Lojistik bir proses bilimidir. Tüm endüstriyel sektörlerde... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Lojistik)"
+    },
+    {
+      "soru": "TNT Express nedir?",
+      "cevap": "TNT Express, uluslararası bir kurye dağıtım hizmetleri şirketidir. Merkezi Hoofddorpdur. Hollanda'da bulunan FedEx'in bir yan kuruluşudur. Türkiye'de, FedEx'in servis sağlayıcısı olarak görev yapmaktadır. 26 Mayıs 2011 tarihinde TNT Express ana şirketi TNT NV'den ayrıldı. TNT NV daha sonra kendisini PostNL olarak değiştirdi. Mart 2012'de UPS, TNT Express'i 6,7 milyar ABD doları karşılığında satın alma niyetini açıkladı. Ancak anlaşma, UPS'in Avrupa Komisyonu'ndan rekabet gerekçesiyle izin alamaması nedeniyle engellendiği açıklandıktan sonra Ocak 2013'te sona erdi. Nisan 2015'te FedEx, Avrupa'daki faaliyetlerini genişletmeye çalıştığı için TNT Express'i 4,4 milyar avro karşılığında satın alma niyetinde olduğunu açıkladı. Avrupa Komisyonu planlanan satın alma konusunda daha fazla soruşturma başlattı. 8 Ocak 2016'da Avrupa Komisyonu anlaşmayı onayladı ve anlaşma 25 Mayıs 2016'da tamamlandı. Ağustos 2017'de TNT Express, NotPetya siber saldırısından kötü etkilendi. Çünkü bazı operasyon ve iletişim sistemleri, siber saldırının kaynağı olan Ukrayna'da bulunuyordu. TNT Express, çok uzun bir... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/TNT_Express)"
+    },
+    {
+      "soru": "Transit ticaret nedir?",
+      "cevap": "Transit ticaret, alış ve satış bedelleri arasında lehte fark esas olmak üzere, gerçek ve tüzel kişi transit tacirince satın alınan yabancı menşeli veya yerli menşeli olup da yurt dışına satılmış malların doğrudan doğruya ithalat ve ihracat rejimi hükümlerine tabi olmaksızın başka bir ülkeye satılmasıdır. İlgili kanunlarda düzenlenmiş istisnai durumlar dışında transit ticarete konu eşyaya ilişkin gümrük vergileri teminata bağlanır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Transit_ticaret)"
+    },
+    {
+      "soru": "Transport tekniği nedir?",
+      "cevap": "Transport tekniği, yükleri düşey doğrultuda indirip kaldıran ve yatay doğrultuda yer değiştirme hareketi sağlayan makinelerle çalışma tekniğidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Transport_tekni%C4%9Fi)"
+    },
+    {
+      "soru": "Türkiye'de lojistik nedir?",
+      "cevap": "Türkiye'de lojistik sektörü, Türkiye'deki ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesini sağlayan lojistik sektörünü tanımlar. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_lojistik)"
+    },
+    {
+      "soru": "Üçüncü taraf lojistik nedir?",
+      "cevap": "Üçüncü taraf lojistik, bir şirketin kendi nakliye, depolama ve dağıtım işlemlerini dışarıya vermesi ve bu işlemlerin başka şirket tarafından yürütülmesi anlamına gelmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C3%9C%C3%A7%C3%BCnc%C3%BC_taraf_lojistik)"
     }
   ]
 }

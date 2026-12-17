@@ -62,6 +62,66 @@
     {
       "soru": "İstanbul Teknik Üniversitesi Enerji Enstitüsü nedir?",
       "cevap": "İstanbul Teknik Üniversitesi Enerji Enstitüsü veya kısaca İTÜ Enerji Enstitüsü, 1961 yılında İstanbul Teknik Üniversitesi'nde Nükleer Enerji Enstitüsü olarak faaliyetlerine başlamıştır. 2003 yılında ise Enstitü, enerjinin diğer branşlarını da kapsayacak şekilde yeniden yapılandırılarak Enerji Enstitüsü halini almıştır. Enstitüde Yenilenebilir Enerji, Nükleer Araştırmalar, Enerji Planlaması ve Yönetimi ve Konvansiyonel Enerji anabilim dalları altında çalışmalar yapılmaktadır. Türkiye'nin çalışan tek nükleer araştırma reaktörü olan İTÜ TRIGA Mark-II Nükleer Araştırma ve Eğitim Reaktörü de bu enstitüde bulunmaktadır. Endüstri ile yakın iş birliği içerisinde bulunan Enstitüde doğrudan endüstri tarafından kurulmuş çok sayıda laboratuvar, endüstri destekli araştırma projeleri ve yine endüstri destekli araştırma görevlileri yer almaktadır. Enstitü aynı zamanda Türkiye'nin ilk tematik Teknokenti olan \"Enerji Teknokenti\"ne de ev sahipliği yapmaktadır. Enstitüde sadece lisansüstü eğitim verilmekte olup; 2012 - 2013 öğretim yılı itibarıyla, 250 yüksek lisans ve 50 doktora öğrencisi bulunmaktadır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi_Enerji_Enstit%C3%BCs%C3%BC)"
+    },
+    {
+      "soru": "Actuatur Sensor Interface nedir?",
+      "cevap": "Actuatur Sensor Interface (AS-Interface, AS i, Aktüator Sensör Arayüzü), PLC, DCS ve PC temelli otomasyon sistemlerinde kullanılan iletişim protokolüdür. Protokol temel olarak 2 telli kablo üzerinden sahada kullanılan basit I/O (aktüatör, sensör, döner sensör vb.) aletlerini birleştirmede kullanılır. Bu kablo hem 24 V DC gerilim hem de data haberleşmesi için kullanılır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Actuatur_Sensor_Interface)"
+    },
+    {
+      "soru": "Birincil sektör nedir?",
+      "cevap": "Birincil sektör, ekonomide doğrudan doğal kaynaklardan yararlanılan sektördür. Bu sektör tarım, ormancılık, balıkçılık ve madenciliği içerir. Sektörde elde edilen ürünlerin çoğu diğer endüstriler için hammadde olarak kullanılmaktadır. Birincil sektör genellikle gelişmekte olan ülkelerde önemli bir sektör olup sanayileşmiş ülkelerde genellikle daha az önem taşımaktadır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Birincil_sekt%C3%B6r)"
+    },
+    {
+      "soru": "Birleşmiş Milletler Sınai Kalkınma Örgütü nedir?",
+      "cevap": "Birleşmiş Milletler Endüstriyel Gelişme Örgütü (İngilizce: United Nations Industrial Development Organization (UNIDO)), Viyana, Avusturya merkezli Birleşmiş Milletler sistemi içinde özel bir ajanstır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_S%C4%B1nai_Kalk%C4%B1nma_%C3%96rg%C3%BCt%C3%BC)"
+    },
+    {
+      "soru": "Endüstriyel kontrol sistemi nedir?",
+      "cevap": "Endüstriyel kontrol sistemi (EKS), SCADA sistemleri, dağıtılmış kontrol sistemlerinde ve programlanabilir mantıksal denetleyiciler gibi diğer küçük kontrol sistem yapılandırmalarında kullanılan kontrol sisteminin genel adıdır. EKS, elektrik üretimi, su, yağ, gaz ve veri gibi endüstrilerde kullanılır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/End%C3%BCstriyel_kontrol_sistemi)"
+    },
+    {
+      "soru": "Endüstriyel robot nedir?",
+      "cevap": "Endüstriyel robot, ISO 8373 standardına göre üretim için kullanılan robot sistemidir. Endüstriyel robotlar otomatiktir, programlanabilir ve üç veya daha fazla eksende hareket edebilir. Kaynak, boyama, montaj, demontaj, baskılı devre kartları alma ve yerleştirme, paketleme ve etiketleme, paletleme, ürün kalite kontrol ve testi robotların tipik uygulamalarıdır. Bunların hepsi hızlı ve hassas şekilde yapılır. Malzeme elleçlemeye de yardımcı olabilirler. Uluslararası Robotik Federasyonu'na (IFR) göre 2022 yılında dünyada tahmini 3.903.633 adet endüstriyel robot faaliyetteydi. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/End%C3%BCstriyel_robot)"
+    },
+    {
+      "soru": "Fleksografi nedir?",
+      "cevap": "Fleksografi veya yaygın olarak kullanılan adı ile flexo (flekso), genellikle ambalaj sanayisinde kullanılan bir baskı türüdür. Genellikle ambalaj sanayisinde kullanılmakla birlikte, etiket sanayisinde de kullanılır. Bu baskı türünde nyloprint klişe kalıpları kullanılır. baskı yapılan yüzeyler ise; PP, PE gibi film grubu ya da kuşe, 1.hamur gibi kâğıt grubu materyalleridir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Fleksografi)"
+    },
+    {
+      "soru": "Fordizm nedir?",
+      "cevap": "Fordizm, Henry Ford'un öncülüğünü yaptığı, üretim bandının uygulamaya konmasını içeren üretim sistemi. Geçen yüzyıl boyunca en baskın olarak kullanılan üretim yöntemidir. 1920'li yılların başında uygulamaya konan yöntem, vasıfsız işçilerin bir üretim bandı oluşturduğu, kitle üretimi ve kitle tüketimi üzerine kurulu bir sistemdir. Her bir işçi üretim bandında çok küçük ve vasıfsız bir işle görevlendirilmiş olup, bütünün (yani üretilen ürünün) ne olduğu konusunda bilgisizdirler. Önceleri Gramsci tarafından Amerikan endüstriyel yaşam biçimini belirtmek için kullanılmış, daha sonra literatürde Fordizm kavramı, kavramsal olarak kapitalist endüstrileşmenin daha çok II. Dünya Savaşı sonrası gelişimiyle ilgili olarak kullanılmıştır. Fordizmin özellikleri; Üretimin standartlaştırılması, Otomasyon yoluyla kitlesel üretim yapılması, Sosyal refah devletinin düzenleyici ve kontrol edici rolü, Üretimde merkezi örgütlenme ve Taylorculuk yönetim anlayışı, Kalifiye düzeyi düşük işçilerin büyük ölçekli işletmelerde yoğunlaşması olarak sayılabilir. Richard Sennett, Karakter Aşınması adlı kitabında bu olguya... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Fordizm)"
+    },
+    {
+      "soru": "Makine sanayi nedir?",
+      "cevap": "Makine sanayi veya makine endüstrisi, tarım, ulaşım, savunma gibi alanlarda ekonomik faaliyet gösteren sanayi kolları için makine imalatı ve bakım ihtiyaçlarını karşılayan temel endüstri sektörüdür. Geleneksel olarak ağır sanayi alanında hizmet veren bu sektör, günümüz serbest piyasalarında iş yapan şirketler tarafından hafif sanayinin bir parçası olarak kabul edilmektedir. Makine endüstrisi, elektronik cihazlardan otomobil ve uçaklara kadar muhtelif teknoloji ekipmanlarının üretimini sağladığı gibi tarım, madencilik ve inşaat işletmelerindeki üretim araçlarından ve kamu hizmeti için gerekli pek çok donanımdan da sorumludur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Makine_sanayi)"
+    },
+    {
+      "soru": "Nanolif nedir?",
+      "cevap": "Nanolif veya nanofiber, ortalama lif çapları nanometreler (nanometre=10−9 metre) mertebesinde olan yaklaşık olarak bir insan saçı telinin binde biri kadar ince liflerdir. Genel anlamda lifler söz konusu olduğunda ‘nano’ terimi, lif çapının büyüklüğü hakkında bilgi verir. Günümüzde, mevcut lif üretim teknikleriyle çapı bir mikron ve altında lif üretilemediği için, çalışmalarda “çapı bir mikron ve altındaki lifler” nanolif olarak kabul edilmektedir. Bu lifleri üretmek için geliştirilmiş en son teknolojilerden biri olan elektro-üretim (elektroeğirme veya elektrospinning) yöntemidir. Birçok uygulama nanoliflerin kısa zaman içerisinde hayatın pek çok alanına gireceğini göstermektedir. Polimer esaslı nanoliflerin üretimi için en etkin ve kolay yöntem elektro-üretim (electrospinning) yöntemi olarak görülmektedir. Bunun dışında özel çekim metotları ve gaz-buharı (vapor-grown) yöntemleri ile de nanolif üretmek mümkündür. Nanoliflerin kullanım alanları arasında doku mühendisliği, uyuşturucu iletimi, hava filtrasyonu, optik sensörler, batarya separatörleri, yara örtücüler, dış cephe kaplamaları... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Nanolif)"
+    },
+    {
+      "soru": "Prefabrikasyon nedir?",
+      "cevap": "Prefabrikasyon, genelde inşaat, gemi inşaatı, otomotiv, madencilik ve makine sanayi gibi seri üretim gerektiren alanlarda sıklıkla kullanılan bir yöntem olup, daha önceden yapılmış bir planlamaya göre hazır elemanların sahada bir araya getirilmesi yöntemine verilen isimdir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Prefabrikasyon)"
+    },
+    {
+      "soru": "Proje yöneticisi nedir?",
+      "cevap": "Bir proje yöneticisi, proje idaresi alanında bir profesyoneldir. Proje yöneticileri, mühendisliğin herhangi bir alanında, planlama, temin etme ve projenin yerine getirilmesinde sorumluluk sahibidir. Proje yöneticileri bir organizasyonun çeşitli departmanlarında meydana gelen problemlerin ya da uyumsuzlukların daha yüksek otoritelere ulaşmadan önce başvurulması gereken ilk merci noktasıdır. Proje idaresi, proje yöneticisinin sorumluluğundadır. Bu kişi nihai sonucu meydana getiren olaylara nadiren direkt olarak müdahil olur, ancak karşılıklı etkileşim, çeşitli bölümlerin iş aşaması, sürecin idaresi, bütünün hatasını azaltacak bir yöntem biçimi ile sürece katkıda bulunmak için çabalar, faydaları azaltır ve maliyeti düşürmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Proje_y%C3%B6neticisi)"
+    },
+    {
+      "soru": "Promışlennik nedir?",
+      "cevap": "Promışlennik, (Rusça промышленник promışlennik [tekil] промышленники promışlenniki [çoğul], İngilizce Promyshlennik), Amerika'nın Ruslar tarafından sömürgeleştirilmesi sürecinde Rus Amerikası'nda deniz kürk ticaretinde sözleşmeli olarak çalışan ve çoğunlukla Rus ve Ruslaşmış Sibirya yerlisi olan işçiler. Bunların büyükçe bir kısmı kürk ticaretinde çalışsa da, diğer kısmını denizci, marangoz ve diğer mesleklerden esnaf oluştururdu. Promışlennikler Alaska'daki ticari operasyonların belkemiğini oluşturur. 1820'lerin başlarında maaşa göre paylaşım sistemine terk edilmiş olsa da bu ad altında anılmaya devam etmişlerdir. Sonra Rus-Amerikan Kumpanyası çalışanları olarak devam etmiş ve kürk toplama faaliyetinde daha az bulunmuşlardır. 1784 yılında Supiklere karşı yapılan Awa’uq Katliamı'nda da aktif rol oynamışlardır. Promışlenniklerin Alaska yerlileri ile yaptıkları evliliklerden doğan çocuklar Kreol (Creoles) olarak adlandırılır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Prom%C4%B1%C5%9Flennik)"
+    },
+    {
+      "soru": "Sanayi nedir?",
+      "cevap": "Sanayi, endüstri veya işleyim; devamlı veya belli zamanlarda, makine ve benzeri araçlar kullanarak bir madde veya gücün niteliğini veya biçimini değiştirerek toplu üretimde bulunan faaliyet dalı ve ekonominin ana sektörlerinden birisidir. Terim, el sanatlarından yüksek teknolojiye kadar bir dizi insan faaliyetine atıfta bulunabilir ancak en yaygın olarak, birincil sektörden gelen hammaddelerin büyük ölçekte işlenmiş ürünlere dönüştürüldüğü endüstriyel tasarım için kullanılır. Bu tür mallar, uçak, beyaz eşya, spor ekipmanları veya otomobiller gibi diğer daha karmaşık ürünlerin üretimi için diğer üreticilere satılabilir veya üçüncül endüstri yoluyla ve genellikle marketler, pazarlar aracılığıyla son kullanıcıya ve tüketiciye kadar dağıtılabilir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Sanayi)"
+    },
+    {
+      "soru": "Çalışma ekonomisi ve endüstri ilişkileri nedir?",
+      "cevap": "Sanayi devriminden sonra işgücünde meydana gelen artış ve buna bağlı olarak çalışma ilişkilerinin karmaşıklaşması Çalışma Ekonomisi ve Endüstri ilişkilerini başlangıcını oluşturur. İlk olarak İngiltere'de ortaya çıkmıştır. Sanayi devrimi işçi sınıfı meydana getirmiş, toplumun en kalabalık kesimini oluşturmalarına neden olmuştur. İşverenlerin aşırı kar güdüsü ve kazanma hırsı çalışanların daha fazla sömürülmesine neden olmuştur. Bu durum 18. yüzyılda İngiltere'de işçi sınıfı oldukça çalışma koşullarına sahip olmasına neden olmuştur. Günde 14 saat ve üzerinde çalışmak durumunda bırakılmışlardır. İngiltere hükûmetinin çalışma saatlerini sınırlaması ve çalışma ortamlarının iyileştirilmesi ile ilgili çıkardığı yasalarla sosyal politika alanında ilk önlemleri almış olup direkt olarak Endüstri İlişkilerini düzenlemiştir. Çalışma ekonomisi ve endüstri ilişkileri'nin, Türkiye'de kuruluşu 1859'a kadar uzanan Siyasal Bilgiler Fakültesi içinde olmuştur. İlk kez 1960 yılında Prof. Dr. Cahit Talas tarafından kurulan Sosyal Siyaset Kürsüsü ile başlar. \"Çalışma ekonomisti\" unvanıyla lisans derecesi vermenin... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C3%87al%C4%B1%C5%9Fma_ekonomisi_ve_end%C3%BCstri_ili%C5%9Fkileri)"
+    },
+    {
+      "soru": "İş etüdü nedir?",
+      "cevap": "İş etüdü, gelişme olanağı yaratabilmek amacıyla, belirli bir olayı ya da etkinliği ekonomiklik ve etkenlik yönünden etkileyen tüm kaynakları ve etmenleri dizgesel olarak araştırmaya yönelik ve insan çalışmasını geniş kapsamda inceleyen bir teknik olup özellikle İş Ölçümü ve Zaman Etüdü teknikleri için kullanılan genel bir terimdir. İş etüdü verimlilikle doğrudan ilişkilidir. Bu nedenle mevcut kaynaklardan sağlanacak üretimi, çok az ya da hiç yatırım gerektirmeksizin, artırmak amacıyla çok yaygın olarak kullanılmaktadır. İş etüdü bilen ve uygulayan meslek gruplarının başında endüstri mühendisleri ve işletme mühendisleri gelmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_et%C3%BCd%C3%BC)"
     }
   ]
 }
