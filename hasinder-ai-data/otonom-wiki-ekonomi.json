@@ -122,6 +122,62 @@
     {
       "soru": "Üçüncü taraf lojistik nedir?",
       "cevap": "Üçüncü taraf lojistik, bir şirketin kendi nakliye, depolama ve dağıtım işlemlerini dışarıya vermesi ve bu işlemlerin başka şirket tarafından yürütülmesi anlamına gelmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C3%9C%C3%A7%C3%BCnc%C3%BC_taraf_lojistik)"
+    },
+    {
+      "soru": "Blue chip nedir?",
+      "cevap": "Blue chip (mavi fiş), borsalarda büyük firmalara ait ve yıllar itibarıyla istikrarlı bir seyir izleyen menkul kıymetlere verilen addır. Bunlar genelde tanınmış ve yatırımcı tarafından güven duyulan şirketlerin hisselerinden oluşur. Böylesi hisse senetleri; Nasdaq, S&P 500, BIST30 gibi ana endekslerde listelenirler. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Blue_chip)"
+    },
+    {
+      "soru": "Halka arz nedir?",
+      "cevap": "Halka arz, hisse senetlerinin çok sayıda ve önceden bilinmeyen yatırımcılara çağrı ve ilan yoluyla satışıdır. Şirketlerin, özkaynak yoluyla hisse senedi ihraç ederek fonlama sağlaması olarak da tanımlanır. Bunun dışında, şirketlerin kaynak ihtiyaçlarını karşılamak için yabancı kaynaklardan borç alması da mümkündür. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Halka_arz)"
+    },
+    {
+      "soru": "Hisse senedi piyasası nedir?",
+      "cevap": "Hisse senedi piyasası, işletmeler üzerindeki sahiplik iddialarını temsil eden ve stok alışverişi yapan alıcı ve satıcıların toplamasıdır. Bunlar halka açık bir borsada listelenen menkul kıymetleri içerebilir. Hisse senedi kitle fonlaması platformları aracılığıyla yatırımcılara satılan özel şirketlerin hisseleridir. Borsaya yatırım genellikle borsalar ve elektronik ticaret platformları aracılığıyla yapılır. Yatırım genellikle akılda bir yatırım stratejisi ile yapılır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Hisse_senedi_piyasas%C4%B1)"
+    },
+    {
+      "soru": "Kripto para borsası nedir?",
+      "cevap": "Yatırımcıların geleneksel para birimleri veya diğer dijital para birimleri gibi diğer varlıklar için kripto para birimleri ve dijital para birimleri ticareti yapmasına olanak tanıyan platformlardır. Borsalar, dijital para birimleri veya kripto para birimleri karşılığında kredi kartı ödemelerini, banka havalelerini veya diğer birçok ödeme şekillerini kabul edebilir. Bir kripto para borsası, genellikle alış-satış işlemleri için işlem komisyonu olarak alan veya eşleşen bir platform olarak sadece üyelik ücreti alan bir piyasa yapıcı olabilir. Robinhood ve eToro gibi hisse senetleri gibi diğer yatırım araçlarına odaklanan bazı aracı kurumlar, kullanıcıların kripto para birimi satın almalarına ve ticaretini yapmalarına izin verir, ancak yatırımcıların kripto paralarını cüzdanlarına çekmelerine izin vermezler. Bununla birlikte, Binance ve Coinbase gibi özel kripto para borsaları yatırımcıların kripto para çekme işlemlerine izin verir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kripto_para_borsas%C4%B1)"
+    },
+    {
+      "soru": "Lightning Network nedir?",
+      "cevap": "Lightning Network, bitcoin veya litecoin gibi blok zinciri tabanlı bir kripto para biriminin üzerine katmanlandırılmak üzere tasarlanmış bir \"katman 2\" ödeme protokolüdür. Katılımcı düğümler arasında hızlı işlemleri mümkün kılmak amaçlanmıştır ve bitcoin ölçeklenebilirlik sorununa bir çözüm olarak önerilmiştir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Lightning_Network)"
+    },
+    {
+      "soru": "Menkul kıymetler borsası nedir?",
+      "cevap": "Menkul kıymetler borsası, hisse senedi komisyoncuları ve tüccarların hisse senedi, tahvil ve diğer menkul kıymetleri satın alıp satabildiği borsalardır. Bir menkul kıymetin belirli bir borsada alınıp satılabilmesi için menkul kıymetin orada listelenmiş olması gerekir. Genellikle en azından kayıt tutmak için merkezi bir konumu vardır ancak modern pazarlar elektronik iletişim ağlarını kullandığından ticaret giderek daha az fiziksel yere bağlıdır. Elektronik iletişim ağları pazarlara hız ve az işlem maliyeti sağlar. Borsada ticaret, borsaya üye olan komisyoncularla (ing:brokerler) sınırlıdır. Son yıllarda elektronik iletişim ağları, alternatif ticaret sistemlerleri ve \"karanlık havuz'lar gibi çeşitli diğer ticaret mekanları ticari faaliyetlerin çoğunu geleneksel borsalardan uzaklaştırdı. Yatırımcılara ilk halka arzlarda hisse senedi ve tahvil, birincil piyasada ve müteakip alım satım ise ikincil piyasada yapılır. Borsa genellikle hisse senedi piyasasının en önemli bileşenidir. Hisse senedi piyasalarında arz ve talep, tüm serbest piyasalarda olduğu gibi hisse senetlerinin fiyatını etkileyen... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1)"
+    },
+    {
+      "soru": "Merval nedir?",
+      "cevap": "Merval, Buenos Aires Borsası'nın en önemli endeksi. Merval'in temeli 30 Haziran 1986 günü 0.01 Arjantin pezosu olarak fikse edildi. Arjantin'in öncü endekslerinden biri olan bu endeks, en yüksek işlem hacmine sahip hisse senetlerinin piyasa değerlerini yansıtır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Merval)"
+    },
+    {
+      "soru": "Nama yazılı hisse senedi nedir?",
+      "cevap": "Nama Yazılı Hisse Senedi veya Nama Yazılı Pay Senedi anonim ortaklık payını temsil etmek üzere çıkarılan ve belli bir kişinin adına düzenlenmiş yani TK 487/2'ye göre sahibinin adını da içeren kıymetli evrak. Pay senetleri, hamiline veya nama yazılı olabilir (TK 484/1). Nama yazılı pay senetleri kanunen emre yazılıdır. Bunun anlamı; nama yazılı pay senetlerinin devrinin ciro ve senedin zilyetliğin devralana geçirilerek yapılacağıdır (TK 490/2). Şirkette bulunan azınlık pay sahiplerini talepte bulunmaları halinde, nama yazılı pay senedi bastırılıp tüm nama yazılı pay senedi sahiplerine dağıtılmalıdır (TK 486/3). Bu bakımdan hamiline yazılı pay senetlerinden ayrılır. Pay bedelinin tamamının ödenmesi tarihinden itibaren üç ay içinde hamiline yazılı pay senetlerinin yönetim kurulu tarafından bastırılıp dağıtılması zorunludur. Nama yazılı pay senetlerinde böyle bir zorunluluk bulunmamakla beraber en az azınlığı oluşturan pay sahiplerinin istemi halinde yine nama yazılı pay senedi bastırmak zorunlu hale gelir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Nama_yaz%C4%B1l%C4%B1_hisse_senedi)"
+    },
+    {
+      "soru": "Nominal değer nedir?",
+      "cevap": "Nominal Değer (Par Value, Face Value), menkul kıymetlerin nominal değerleriyle aynı olan piyasa fiyatı için kullanılan bir bankacılık ve borsa terimidir. Para, çek, senet, hisse senedi, tahvil, pul vb. menkul (taşınabilir) kıymetlerin üzerinde yazılı olan değerdir. İlgili kıymetin reel değerinden ayrımı kıymetin piyasadaki gerçek değerini yansıtmaması, sadece sayısal ifade odaklı olup alım gücünü belirtmemesidir. Piyasa koşullarına göre bu değerin altında veya üstünde fiyata alınıp satılabilirler. İhraç edilen devlet tahvillerinin nominal değeri o tahvilin geri ödeme günündeki değerini gösterir, dolayısıyla bir tahvilin piyasa değeri nominal değerinin altında olur ki, tahvili alarak devlete borç veren kişi kazanç elde edebilir. Örneğin, Hazine ve Maliye Bakanlığı tarafından çıkarılan her bir devlet iç borçlanma senedinin nominal değeri, üzerinde fiilen yazan değer olan 10 kuruştur. Benzer şekilde 1 TL'nin nominal değeri üzerinde yazan değer olan 1 TL'dir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Nominal_de%C4%9Fer)"
+    },
+    {
+      "soru": "Pre-IPO nedir?",
+      "cevap": "Pre-IPO (İngilizce: Pre-Initial Public Offering) ayrıca Halka Arz Öncesi, henüz halka açık olmayan bir şirkete, IPO sürecinin başlangıcından kısa bir süre önce yapılabilen yatırımdır. Şirket açısından bakıldığında pre-IPO, sermayenin bir kısmının, sermaye piyasasına sunulma öncesi, finansman sağlanması amacıyla satışıdır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Pre-IPO)"
+    },
+    {
+      "soru": "Rüçhan hakkı pazarı nedir?",
+      "cevap": "Rüçhan Hakkı Pazarı, (bedelli hisse arttırımı olarak da bilinen), hisse senetleri borsada işlem gören şirketlerin nakit sermaye artışı yapmak üzere belirledikleri rüçhan hakkı kullanma süresi içinde söz konusu hisse senedi üzerinde bulunan yeni pay alma kuponunun alınıp satılabilmesi için açılan pazardır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/R%C3%BC%C3%A7han_hakk%C4%B1_pazar%C4%B1)"
+    },
+    {
+      "soru": "Sermaye artırımı nedir?",
+      "cevap": "Sermaye artırımı, bir şirketin esas sermayesine karşılık olan hisse senetlerinin bedelleri ödendikten sonra genel kurul kararı ile yeni hisse senedi çıkarılarak şirket sermayesinin artırılmasıdır. Bedelli ve bedelsiz olarak iki türde yapılmaktadır. Bedelli sermaye artırımı, karşılığında çıkardıkları hisse senetlerini nominal değerinden veya daha yüksek bir fiyattan satmak suretiyle gerçekleştirdikleri sermaye artırımlarına denir. Bedelsiz sermaye artırımı, anonim ortaklıkların şirket içi kaynaklar ile yaptıkları sermaye artırımı karşılığında çıkardıkları hisse senetlerini bir bedel almaksızın ortaklarına dağıtarak gerçekleştirdikleri sermaye artırımıdır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Sermaye_art%C4%B1r%C4%B1m%C4%B1)"
+    },
+    {
+      "soru": "Taban fiyat (borsa) nedir?",
+      "cevap": "Hisse senetlerinin bir seans içinde işlem görebileceği en düşük fiyattır. Her hisse senedi için fiyat ve fiyat adımı göz önüne alınarak ayrı ayrı hesaplanır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Taban_fiyat_(borsa))"
+    },
+    {
+      "soru": "İmtiyazlı hisse senedi nedir?",
+      "cevap": "İmtiyazlı hisse senedi veya İmtiyazlı Paylar imtiyaz; kâr payı, tasfiye payı, rüçhan ve oy hakkı gibi haklarda, paya tanınan üstün bir hak veya kanunda öngörülmemiş yeni bir pay sahipliği hak şeklinde tanımlanmıştır (TK 478/2). İmtiyaz, ilk esas sözleşme ile veya daha sonra esas sözleşme değişikliği yapılarak paya tanınabilir. İmtiyazlı hisse senetleri ile, yatırımcılar genellikle sürekli bir temettü garantisi altındadırlar. Bu, yönetim kurulu tarafından beyan edilen ve asla garanti edilmeyen değişken temettüleri bulunan hisse senetlerinden farklıdır. Aslında çoğu şirket adi hisse senedi için temettü ödememektedir. Bir diğer avantaj da, tasfiye halinde, imtiyazlı hissedarlara adi hisse senedi sahiplerinden önce ödeme yapılır (ama yine de tahvil sahiplerinden ve diğer alacaklılardan sonra). İmtiyazlı hisse senedi aynı zamanda “vade süresinden önce ödeme opsiyonlu” olabilir, bu da şirketin hisseleri imtiyazlı hissedarlardan herhangi bir zamanda, herhangi bir sebepten dolayı yeniden satın alma seçeneğine sahip olduğu anlamına gelir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0mtiyazl%C4%B1_hisse_senedi)"
     }
   ]
 }
