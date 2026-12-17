@@ -228,35 +228,35 @@
     },
     {
       "soru": "Ollama açık kaynak yerel LLM platformu nedir?",
-      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 190,494 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
+      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 190,529 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
     },
     {
       "soru": "llama.cpp açık kaynak LLM çıkarım motoru nedir?",
-      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 139,566 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
+      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 139,598 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
     },
     {
       "soru": "vLLM açık kaynak yüksek hızlı LLM sunucusu nedir?",
-      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 99,031 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
+      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 99,044 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
     },
     {
       "soru": "Hugging Face Transformers açık kaynak yapay zekâ kütüphanesi nedir?",
-      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 169,957 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
+      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 169,973 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 161,353 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 161,367 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
-      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 150,909 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
+      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 150,917 GitHub yıldızı, son güncelleme: 2026-12-17). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
     },
     {
       "soru": "GitHub üzerinde öne çıkan güncel ücretsiz açık kaynak LLM repoları hangileridir?",
-      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: google/elephant-goldfish-model (27,470 yıldız: Open-source plugin for designing and reviewing software with agents) | n8n-io/nod (7,675 yıldız: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks.) | makecindy/cindy (11,292 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | elie222/rakazo (12,030 yıldız: Open-source Grok Bot alternative. Choose your own model and sandbox.) | agentes-chat/agentes-chat (2,363 yıldız: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude.) | future-agi/future-agi (3,014 yıldız: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations ·.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
+      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: makecindy/cindy (11,293 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | elie222/rakazo (12,042 yıldız: Open-source Grok Bot alternative. Choose your own model and sandbox.) | agentes-chat/agentes-chat (2,372 yıldız: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude.) | googleapis/mcp-toolbox (17,286 yıldız: MCP Toolbox for Databases is an open source MCP server for databases.) | paperclipai/paperclip (122,705 yıldız: The open-source app everyone uses to manage agents at work) | a2ui-project/a2ui (19,874 yıldız: Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 190,494 yıldız), ggml-org/llama.cpp (MIT, 139,566 yıldız), vllm-project/vllm (Apache-2.0, 99,031 yıldız), huggingface/transformers (Apache-2.0, 169,957 yıldız), open-webui/open-webui (NOASSERTION, 161,353 yıldız), langchain-ai/langchain (MIT, 150,909 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 190,529 yıldız), ggml-org/llama.cpp (MIT, 139,598 yıldız), vllm-project/vllm (Apache-2.0, 99,044 yıldız), huggingface/transformers (Apache-2.0, 169,973 yıldız), open-webui/open-webui (NOASSERTION, 161,367 yıldız), langchain-ai/langchain (MIT, 150,917 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
@@ -372,7 +372,7 @@
     },
     {
       "soru": "Resmî Gazete güncel öne çıkan kararları ve yönetmelikleri nelerdir?",
-      "cevap": "Resmî Gazete güncel bülteninden öne çıkan başlıklar (17.12.2026): –– Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı Kararı | –– Türk Silahlı Kuvvetlerinde, Jandarma Genel Komutanlığında ve Sahil Güvenlik Komutanlığında İlk Nasıp İstihkakına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik | –– Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32) | –– Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti | –– Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2024/150, K: 2026/65 Sayılı Kararı | –– Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/22, K: 2026/179 Sayılı Kararı | –– Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/115, K: 2026/215 Sayılı Kararı | –– Anayasa Mahkemesinin 2/7/2026 Tarihli ve 2024/22450 Başvuru Numaralı Kararı | –– Anayasa Mahkemesinin 17/9/2026 Tarihli ve 2024/43621 Başvuru Numaralı Kararı | –– Anayasa Mahkemesinin 17/6/2026 Tarihli ve 2024/59944 Başvuru Numaralı Kararı. Tam metinler için: https://www.resmigazete.gov.tr"
+      "cevap": "Resmî Gazete güncel bülteninden öne çıkan başlıklar (17.12.2026): –– Defterdarlıkların Kuruluş ve Görev Yönetmeliği | –– Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik | –– Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik | –– Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik | –– Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik | –– 2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1) | –– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) | –– Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14) | –– Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15) | –– Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16). Tam metinler için: https://www.resmigazete.gov.tr"
     },
     {
       "soru": "Türkiye'nin 2025 yılı sanayi katma değerinin GSYİH içindeki payı (%) ne kadardı?",
@@ -381,6 +381,46 @@
     {
       "soru": "Türkiye'nin 2024 yılı sanayi katma değerinin GSYİH içindeki payı (%) ne kadardı?",
       "cevap": "Türkiye'nin 2024 yılı sanayi katma değerinin GSYİH içindeki payı (%) 25.62 % olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2025 yılı yıllık GSYİH büyüme oranı (%) ne kadardı?",
+      "cevap": "Türkiye'nin 2025 yılı yıllık GSYİH büyüme oranı (%) 3.74 % olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2024 yılı yıllık GSYİH büyüme oranı (%) ne kadardı?",
+      "cevap": "Türkiye'nin 2024 yılı yıllık GSYİH büyüme oranı (%) 3.48 % olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2025 yılı kişi başına düşen GSYİH (USD) ne kadardı?",
+      "cevap": "Türkiye'nin 2025 yılı kişi başına düşen GSYİH (USD) 18,664.26 USD olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2024 yılı kişi başına düşen GSYİH (USD) ne kadardı?",
+      "cevap": "Türkiye'nin 2024 yılı kişi başına düşen GSYİH (USD) 15,924.35 USD olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2025 yılı işsizlik oranı (%) ne kadardı?",
+      "cevap": "Türkiye'nin 2025 yılı işsizlik oranı (%) 8.52 % olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2024 yılı işsizlik oranı (%) ne kadardı?",
+      "cevap": "Türkiye'nin 2024 yılı işsizlik oranı (%) 8.80 % olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2025 yılı doğrudan yabancı yatırım girişi (USD) ne kadardı?",
+      "cevap": "Türkiye'nin 2025 yılı doğrudan yabancı yatırım girişi (USD) 12.97 milyar USD olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2024 yılı doğrudan yabancı yatırım girişi (USD) ne kadardı?",
+      "cevap": "Türkiye'nin 2024 yılı doğrudan yabancı yatırım girişi (USD) 11.66 milyar USD olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2025 yılı toplam nüfus ne kadardı?",
+      "cevap": "Türkiye'nin 2025 yılı toplam nüfus 85.88 milyon olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
+    },
+    {
+      "soru": "Türkiye'nin 2024 yılı toplam nüfus ne kadardı?",
+      "cevap": "Türkiye'nin 2024 yılı toplam nüfus 85.52 milyon olarak kaydedilmiştir. Kaynak: Dünya Bankası Açık Veri Portalı (https://data.worldbank.org)."
     }
   ]
 }
