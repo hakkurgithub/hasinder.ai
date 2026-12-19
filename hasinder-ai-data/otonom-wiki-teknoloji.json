@@ -602,6 +602,66 @@
     {
       "soru": "Google AI Bakışı nedir?",
       "cevap": "AI Bakışı (İngilizce: AI Overviews), Google Arama'ya entegre edilmiş ve arama sonuçlarının yapay zekâ tarafından oluşturulan özetlerini üreten bir özelliktir. Özellik, doğruluğu ve içerik web sitelerine giden trafiği azaltması nedeniyle eleştirilmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Google_AI_Bak%C4%B1%C5%9F%C4%B1)"
+    },
+    {
+      "soru": "INT 13H nedir?",
+      "cevap": "INT 13H, BIOS tarafından sağlanan ve x86 mimarisinde disk erişimi için kullanılan düşük seviyeli bir kesme(interrupt) servisidir. İnterrupt vektör tablosunda 20.kesme (0x13) karşılık gelir. BIOS tarafından sağlanan disk erişimi servisi olup yani örnek olarak sabit disk(HDD) veya Disket(Floppy) gibi depolama aygıtlarında sektör seviyesinde okuma ve yazma işlemleri yapmayı mümkün kılar. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/INT_13H)"
+    },
+    {
+      "soru": "Kalıtım (programlama) nedir?",
+      "cevap": "Kalıtım (İngilizce: inheritance), bir sınıfın üst sınıftan miras almasına denir. Pratikte karışıklıklara sebep olduğundan kimi programlama dilleri, ancak tekli kalıtıma izin verirler (Java gibi). Bu dillerde çoklu kalıtım yerine interface denilen nesnelerden faydalanılarak çoklu kalıtımın verdiği özellikler, yan etkileri olmaksızın kullanılabilmektedir. Çoklu kalıtıma izin veren programlama dillerindeyse doğrudan bir sınıfın birden fazla sınıftan miras alması mümkündür. (C++ ve C# gibi dillerde olduğu gibi). (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kal%C4%B1t%C4%B1m_(programlama))"
+    },
+    {
+      "soru": "Kodlama teorisi nedir?",
+      "cevap": "Kodlama teorisi, kodların özelliklerinin ve bunların belirli uygulamalar için uygunluğunun incelenmesini sağlayan bir teoridir. Kodlar, veri sıkıştırma, kriptografi, hata algılama ve düzeltme, veri iletimi ve veri depolama için kullanılabilir. Kodlar, verimli ve güvenilir veri aktarım yöntemlerinin tasarlanması amacıyla bilgi teorisi, elektrik mühendisliği, matematik, dilbilim ve bilgisayar bilimi gibi çeşitli bilimsel disiplinler tarafından incelenir. Bu genellikle fazlalığın kaldırılmasını ve iletilen verilerdeki hataların düzeltilmesini veya tespit edilmesini içerir. Dört tür kodlama tipi vardır: Veri sıkıştırma (veya kaynak kodlama) Hata kontrolü (veya kanal kodlaması) Kriptografik kodlama Hat kodlama Veri sıkıştırma, verileri daha verimli bir şekilde iletmek için veri içinde bulunan fazlalığı bir kaynaktan kaldırmaya çalışır. Örneğin, ZIP veri sıkıştırması, İnternet trafiğini azaltmak gibi amaçlarla veri dosyalarını küçültür. Veri sıkıştırma ve hata düzeltme birlikte incelenebilir. Hata düzeltme, veri aktarımı sırasında kanalı mevcut bozulmalara karşı daha sağlam hale getirmek için... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Kodlama_teorisi)"
+    },
+    {
+      "soru": "Konsensüs teoremi nedir?",
+      "cevap": "Boole cebirinde konsensüs teoremi (İngilizce: consensus theorem) ya da konsensüs kuralı, bir ifadedeki bazı terimlerin fazla olduğunu gösteren şu özdeşliktir: xy+x‾z+yz=xy+x‾z Bir terimde bir değişken kendi hâliyle, öteki terimde tümleyeniyle geçiyorsa, bu iki terimin geri kalan çarpanlarından oluşan üçüncü terim ifadeye yeni bir şey katmaz. Bu üçüncü terime iki terimin konsensüs terimi ya da kısaca konsensüsü denir; örnekte yz, xy ile xz terimlerinin konsensüsüdür. Bu denklemin ikizi (İngilizce: dual) ise (x+y)(x‾+z)(y+z)=(x+y)(x‾+z) biçiminde ifade edilir. Teorem, Boole ifadelerini sadeleştirirken fazla terimleri atmak ve sayısal devrelerde geçiş sorunlarını gidermek için kullanılır. Örneğin Karno haritasında komşu olduğu hâlde ortak bir çarpım terimiyle kapsanmayan iki 1 arasındaki geçişte çıkış kısa bir süre yanlış değer alabilir; bu iki 1'i birlikte kapsayan konsensüs terimi ifadeye eklendiğinde, teorem gereği fonksiyon değişmez ve bu geçiş sorunu ortadan kalkar. Konsensüs işleminin art arda uygulanması bir fonksiyonun bütün asal kapsayanlarını üretir ve bu yol, fonksiyonun bütün... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Konsens%C3%BCs_teoremi)"
+    },
+    {
+      "soru": "Multimedya bilgi alma nedir?",
+      "cevap": "Multimedya bilgi alma (MMIR veya MIR ), multimedya veri kaynaklarından anlamsal bilgi çıkarmayı amaçlayan bir bilgisayar bilimi araştırma disiplinidir. Ses, görüntü ve video gibi doğrudan algılanabilir medya, metin, anlamsal açıklamalar, biyolojik sinyaller gibi dolaylı olarak algılanabilir kaynaklar ve biyolojik bilgi, hisse senedi fiyatları vb. gibi algılanamayan kaynakları içerir. MMIR metodolojisi üç grupta düzenlenebilir: Medya içeriğinin özetlenmesine yönelik yöntemler (özellik çıkarma ). Özellik çıkarma işleminin sonucu bir açıklamadır. Medya açıklamalarının filtrelenmesine yönelik yöntemler (örneğin, gereksizliklerin ortadan kaldırılması ) Medya tanımlarının sınıflara ayrılmasına yönelik yöntemler . (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Multimedya_bilgi_alma)"
+    },
+    {
+      "soru": "OpenCV nedir?",
+      "cevap": "OpenCV (Open Source Computer Vision Library, anlamı Açık Kaynak Bilgisayar Görüsü Kütüphanesi) gerçek-zamanlı bilgisayar görüsü uygulamalarında kullanılan açık kaynaklı kütüphane. İlk olarak Intel tarafından geliştirilmiş, daha sonra Willow Garage ve sonra Itseez (Intel tarafından satın alındı) tarafından sürdürüldü. Bu kütüphane çoklu platform ve BSD lisansı altında açık kaynaklı bir yazılımdır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/OpenCV)"
+    },
+    {
+      "soru": "Sayısal algoritmalar nedir?",
+      "cevap": "Bilgisayar bilimi, matematiksel modelleme ve problem çözme yaklaşımlarında köklü bir değişim geçirmektedir. İlk bilgisayar bilimcileri öncelikle ayrık matematik ile ilgilenmişlerdir. Bu dönemde grafikler, ağaçlar ve sonlu sayıda veri seti içeren diziler gibi yapılara odaklanmışlardır. Hızlı kayan noktalı işlemleri \"büyük veriler\" ile birlikte icra etmeye çalışmışlardır. Üç boyutlu taramanın ve diğer yoğun girdi kaynaklarının gerçeklenmesi modern bilgisayar bilimi pratisyenleri ve mühendisleri tarafından mümkün kılınmıştır. Buna paralel olarak gerçek değere yakın veriyi işlemek ve anlamak için sağlam yöntemler tasarlama ihtiyacı da doğmuştur. Bu ihtiyacın karşılanması için bilgisayar bilimcileri, özellikle ayrık matematik, çok değişkenli hesap, lineer cebir gibi alanlarda bilgi ve tecrübelerini kullanmalıdırlar. Sayısal algoritmalar ise bütün bu alanların genelleştirilmiş bir ifadesi olmakla birlikte hem istemci hem de tasarımcılar için gerekli becerileri sunar. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Say%C4%B1sal_algoritmalar)"
+    },
+    {
+      "soru": "Sıralama (bilgi erişim) nedir?",
+      "cevap": "Sorgu sıralaması, arama motorlarının arkasındaki bilimsel/mühendislik disiplini olan bilgi alma (BA) temel sorunlardan biridir ve sorguyla eşleşen bir belge koleksiyonu D verildiğinde , sorun , D' deki belgeleri bazı ölçütlere göre sıralamak, yani sıralamaktır; böylece \"en iyi\" sonuçlar, kullanıcıya gösterilen sonuç listesinde erken görünür. Bilgi alma açısından sıralama, bilgisayar biliminde önemli bir kavramdır ve arama motoru sorguları ve öneri sistemleri gibi birçok farklı uygulamada kullanılır. Arama motorlarının çoğu, kullanıcılara doğru ve alakalı sonuçlar sağlamak için sıralama algoritmaları kullanır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/S%C4%B1ralama_(bilgi_eri%C5%9Fim))"
+    },
+    {
+      "soru": "Teorik bilgisayar bilimi nedir?",
+      "cevap": "Teorik bilgisayar bilim(ler)i, bilgisayar biliminin alt dallarıdırlar ve daha çok soyut, mantıksal ve matematiksel yönleri üzerine odaklanırlar. Algoritma analizi, programlama dillerinin şeklî semantiği ve otomat teorisi, bu alt dallardan birkaçıdır. Teknik olarak bu üç alt dalın dışında muhtelif alt dallar da bulunmaktadır. Bu alt dallarının her birinin başında popülerliğine göre o alanda lider kişiler bulunur ve pek çok dernekler ve profesyonel sosyal grupların yaptığı çalışmalar sonucunda çeşitli yayımlar ortaya çıkarılır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Teorik_bilgisayar_bilimi)"
+    },
+    {
+      "soru": "Type of service nedir?",
+      "cevap": "ToS (Type of Service) IP datagram başlığı üzerinde yer alan servis türü alanı, ağları talep ettikleri hizmetler hakkında bilgilendirir. Bu bilgilere hizmet parametreleri denir. Böylece öncelik, gecikme, hizmet gibi parametre tanımlamaları yapılabilir. 8 bitlik alan içerisinde yer alan bitlerin taşıyabileceği anlamlar şunlardır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Type_of_service)"
+    },
+    {
+      "soru": "Tür sistemi nedir?",
+      "cevap": "Tür sistemi (İngilizce: type system), bir programlama dilindeki ifadelerin, değişkenlerin ve fonksiyonların hangi türde değerler alabileceğini tanımlayan kurallar bütünüdür. Bu sistem, programların doğruluğunu ve güvenliğini artırmak için tasarlanmıştır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/T%C3%BCr_sistemi)"
+    },
+    {
+      "soru": "Veritabanı dizini nedir?",
+      "cevap": "Bir veritabanı dizini, veri ve dizinin veri yapısını koruyan ve ek depolama alanı maliyetiyle bir veritabanı tablosundaki veri alma işlemlerinin hızını artıran bir veri yapısıdır. İndeksler, bir veritabanı tablosuna yapılan bütün erişimlerde, veritabanı tablosundaki her satırı tek tek aramaya gerek kalmadan hızlı bir şekilde verileri bulmak için kullanılır. İndeksler, hızlı rastgele aramalarda ve sipariş edilen kayıtların verimli bir biçimde erişimine olanak sağlayan bir veritabanı tablosunun bir veya daha fazla sütunu kullanılarak ve genişletilerek oluşturulabilir. Dizin, bir verinin seçilen sütunlarının bir kopyasını, çok verimli bir şekilde aranabilen, aynı zamanda bir alt düzey disk blok adresi veya kopyalanan verinin tüm satırına doğrudan bağlantı içeren bir kopyadır. Bazı veritabanları, geliştiricilerin işlevler veya ifadeler üzerinde dizinler oluşturmalarına izin vererek dizin oluşturma gücünü genişletir. Örneğin, last_name alanının yalnızca büyük harf sürümlerini dizinde saklanacak üst(last_name) adlı bir dizin oluşturulabilir. Bazen desteklenen başka bir seçenek, parçalı indekslemelerin... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Veritaban%C4%B1_dizini)"
+    },
+    {
+      "soru": "İkili karar diyagramı nedir?",
+      "cevap": "Bilgisayar biliminde, ikili karar diyagramı (BDD) veya dallanma programı, bir veri yapısı olup Boolean fonksiyonunu temsil etmek için kullanılır. Daha soyut bir düzeyde, BDD'ler kümelerin veya ilişkilerin sıkıştırılmış bir gösterimi olarak düşünülebilir. Diğer sıkıştırılmış gösterimlerden farklı olarak, işlemler sıkıştırılmış hali üzerinde doğrudan, yani açılmadan gerçekleştirilir. Benzer veri yapıları arasında negation normal form (NNF), Zhegalkin polinomları ve önerme yönlendirilmiş döngüsüz grafikler (PDAG) bulunur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0kili_karar_diyagram%C4%B1)"
+    },
+    {
+      "soru": "İnkâr edilebilen şifreleme nedir?",
+      "cevap": "İnkâr edilebilen şifreleme (İngilizce: Deniable encryption), kriptografi ve steganografide kullanıcılarına şifrelenmiş bir bilginin varlığını inandırıcı şekilde inkâr edebilme imkânını sunan, karşı tarafı aldatmak için kullanılan usuldur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0nk%C3%A2r_edilebilen_%C5%9Fifreleme)"
+    },
+    {
+      "soru": "İnsan merkezli bilişim nedir?",
+      "cevap": "İnsan merkezli bilişim insanların bilgi-işlem yeteneğine sahip nesnelerle nasıl etkileşime girdiğini araştıran bir daldır. Amacı insanların bu teknolojileri nasıl benimsediğini anlamak ve yeni teknolojilerin tasarımında yol göstermektir. Disiplinlerarası bir yaklaşıma sahip olan dal bilgisayar bilimi, sosyoloji, psikoloji, bilişsel bilimler, mühendislik, grafik tasarım ve endüstriyel tasarım gibi dallardan faydalanır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/%C4%B0nsan_merkezli_bili%C5%9Fim)"
     }
   ]
 }
