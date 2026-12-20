@@ -826,6 +826,58 @@
     {
       "soru": "Nakdi kredi nedir?",
       "cevap": "Nakdi krediler belirli bir süre sonunda vade faiziyle birlikte geri alınmak üzere tüzel ve gerçel kişilere bankalar tarafından verilen ödünç paradır. Nakdi kredi kullandırılırken bankalar ilgili komisyon oranına göre komisyon ücreti almanın yanı sıra banka ve müşteri ilişkileri doğrultusunda kendi inisiyatiflerini kullanarak ipotek, çek veya kefalet gibi teminatlar alabilirler. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Nakdi_kredi)"
+    },
+    {
+      "soru": "Alım-satım opsiyon paritesi nedir?",
+      "cevap": "Finansal matematikte, alım-satım opsiyon paritesi ya da sadece alım-satım paritesi, dayanak varlıkları, kullanım fiyatı ve vadeleri aynı olan Avrupa tipi alım ve satım opsiyonlarının primleri arasındaki ilişkidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Al%C4%B1m-sat%C4%B1m_opsiyon_paritesi)"
+    },
+    {
+      "soru": "Baç nedir?",
+      "cevap": "Baç, gümrük ve alış-veriş vergisidir. Osmanlı Devleti'nde gümrükten geçirilen ticari mallar ile satılmak üzere pazara getirilen mallardan alınan vergidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Ba%C3%A7)"
+    },
+    {
+      "soru": "Binom modeli nedir?",
+      "cevap": "Finansta ve finansal matematikte binom modeli ya da Cox-Ross-Rubinstein modeli, opsiyon ya da türev ürünlerini fiyatlamada kullanılan nümerik bir yönteme verilen addır. Model, opsiyonların dayanak varlığının değişen fiyatlarının kesikli-zamana (latis bazlı) uyarlanması sonucu oluşan bir modeldir. Binom modeli, ilk başta William Sharpe'ın Investments adlı kitabında yer almıştır. Yaklaşık aynı zamanda, Cox, Ross ve Rubinstein'ın 1979'daki makalesinde daha esaslı bir sistemde sunulmuştur. Yine aynı yılda, Rendleman ve Bartter'ın da bu konuda bir çalışması vardır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Binom_modeli)"
+    },
+    {
+      "soru": "Finans nedir?",
+      "cevap": "Finans, para, döviz ve sermaye varlıklarının incelenmesi ve disiplinidir. Mal ve hizmetlerin üretimi, dağıtımı ve tüketiminin incelenmesi olan ekonomi ile ilgilidir ancak ondan farklıdır. Kapsama dayalı olarak Finansal sistemlerde finansal faaliyetlere ilişkin disiplin, kişisel, kurumsal ve kamu finansmanı olarak ayrılabilir. Bu finansal sistemlerde varlıklar, para birimleri, krediler, tahviller, hisse senetleri, stoklar, opsiyonlar, vadeli işlemler vb. gibi finansal araçlar olarak alınır, satılır veya ticareti yapılır. Varlıklar ayrıca değeri en üst düzeye çıkarmak ve kaybı en aza indirmek için bankaya yatırılabilir, yatırım yapılabilir ve sigortalanabilir. Uygulamada finansal riskler her türlü finansal eylem ve kuruluşta her zaman vardır. Kapsam geniş olduğundan finansda büyük bir alt alan yelpazesi vardır. Varlık, para, risk ve yatırım yönetimi, değeri en üst düzeye çıkarmayı ve oynaklığı en aza indirmeyi amaçlar. Finansal analiz, bir eylemin veya varlığın yaşayabilirliğini, istikrarını ve karlılığını değerlendirir. Finansal matematik, mali hukuk, finansal ekonomi, finans mühendisliği... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Finans)"
+    },
+    {
+      "soru": "Talep nedir?",
+      "cevap": "Talep piyasalarda, belirli bir mal ve hizmete yönelen, belirli bir satın alma gücüyle desteklenmiş, satın alma isteğidir. Kuşkusuz pek çok mal ve hizmet, pek çok kullanıcı tarafından talep edilmektedir. Ancak bu isteğin piyasada talep haline dönüşebilmesi için yeterli satın alma gücüyle desteklenmesi gerekir, aksi takdirde sadece kişisel bir niyet olarak kalır, ekonomi üzerinde herhangi bir etkisi olmaz. Herhangi bir mal ve hizmete yönelen bu piyasa talebini etkileyen pek çok unsur vardır, moda, kişisel tercihler ve kişisel gereksinimlerin şiddeti, ikame mal ve hizmetlerin koşulları gibi. Ancak bunların hiçbiri, ölçülebilir, genellenebilir ve öngörülebilir olmadıkları için, ekonomik olayları açıklamakta kullanılabilecek bir model açısından hareket noktası olarak alınamazlar. Ancak bir mal ya da hizmete yönelen talebin, fiyat değişmeleri karşısında göstereceği tepki ölçülebilir, genellenebilir ve öngörülebilir bir tepkidir. Dolayısıyla ekonomi biliminde fiyatla talep arasında fonksiyonel bir ilişki olduğu kabul edilir ve bu kavram \"Talep Fonksiyonu\" olarak tanımlanır. Kuşkusuz talep fonksiyonu... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Talep)"
+    },
+    {
+      "soru": "Tam İstihdam nedir?",
+      "cevap": "Tam istihdam, bir ekonomide mevcut olan tüm üretim faktörlerinin tam olarak kullanılmasıdır. Ancak ekonomik kuramda ve uygulamada tam istihdam üretim faktörlerinden emek üzerinden tanımlanmaktadır. Bununla beraber, tam istihdamı toplam işgücünün hepsinin istihdam edilmesi gibi bir durum olarak düşünmek hatalıdır. Birçok ekonomist geçici veya yapısal unsurlarında göz önünde tutularak makul işsizliğin olduğu bir istihdam düzeyini, tam istihdam durumu olarak kabul eder. Doğal olarak tam istihdam düzeyinde ortaya çıkacak işsizlik (friksiyonel işsizlik) oranı ülkeden ülkeye ve çeşitli koşullara bağlı olarak değişecektir. Klasik iktisata göre, sanayileşmiş ülkelerde tam istihdam durumu, doğal durumdur, ekonominin kendi dinamikleri onu tam istihdam durumuna taşıyacaktır. Adam Smithin Görünmeyen El kuramı, bu dinamikleri ve süreci açıklamaktadır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Tam_%C4%B0stihdam)"
+    },
+    {
+      "soru": "Teşvik nedir?",
+      "cevap": "Teşvik, bireyi bir eylem gerçekleştirmek için motive eden kavramdır. Teşvik yapılarının incelenmesi, tüm ekonomik faaliyetlerin incelenmesinde (bireysel karar verme, büyük bir kurumsal yapı içerisinde işbirliği veya rekabet açısından) merkezi bir konudur. Bu nedenle toplumlar veya bir toplumdaki kuruluşlar arasındaki farklılıkların ekonomik analizi, kolektif çabalara katılan bireylerin karşılaştıkları teşvik yapılarındaki farklılıkların karakterize edilmesine dayanır. Teşvikler genelde kazanç sağlamak ve kurumsal başarıya katkıda bulunmayı amaçlar. Dolayısıyla teşvik sistemlerinin oluşturulması ekonomik başarılar için kilit önem taşır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Te%C5%9Fvik)"
+    },
+    {
+      "soru": "Teşvik sistemi nedir?",
+      "cevap": "Teşvik sistemi, bireylerin belirli eylemleri gerçekleştirmek için motive edilmesini sağlayan teşvik uygulamalarını ifade eden genel bir terimdir ve biyoloji, eğitim ve felsefe dahil olmak üzere çeşitli alanlarda uygulanabilir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Te%C5%9Fvik_sistemi)"
+    },
+    {
+      "soru": "Ticaret dengesi nedir?",
+      "cevap": "Ticaret dengesi, belli dönem içinde gerçekleştirdiği mal ve hizmet ithalatı ile ihracatı arasındaki değer farkı. Bir ülkede yaşayanlar ile öteki ülkede yaşayanlar arasında gerçekleşen her türlü işleme gerçekleştiren her türlü işlemi içeren ödemeler dengesinin bir birleşimidir. İhracat miktarı, yurt dışına satılan malların değerleri toplamına eşitken; ithalat miktarıysa yurt dışından ülkeye giren malların değerleri toplamına eşittir. Buna göre dış ticaret dengesi ihracat ile ithalat arasındaki ilişkiyi açıklar. Ülke ihracatı, ithalatından büyükse net ihracat 0'dan büyük olur. Bu durumda, ülkenin dış ticaret fazlası vardır. Aksine, ülke ihracatı, ithalatından küçükse net ihracat 0'dan küçük olur. Bu durumdaysa ülkenin dış ticaret açığı vardır. Ülkenin ihracat ve ithalat değerlerinin birbirine eşit olması durumundaysa net ihracat 0'a eşittir ve dış ticaret dengesi 0'dır. Ülke dış ticareti dengededir. Mal ihracatı ile ithalatı arasındaki farka dış ticaret dengesi veya kısaca ticaret dengesi denir. Bu fark negatif bir değer ise ticaret açığı, pozitif bir değer ise ticaret fazlası söz konusudur... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Ticaret_dengesi)"
+    },
+    {
+      "soru": "Toplam harcama nedir?",
+      "cevap": "Harcama bir kaynağın belirli bir amaç için kullanılmasıdır. Toplam harcama ise tüketim harcamaları, yatırım harcamaları, devlet (kamu) harcamaları, ihracat ve ithalat harcamalarının toplamını ifade eden makro ekonomik bir terimdir. Harcamalar çoğu zaman tüketim ile karıştırılmaktadır. Hâlbuki ekonomide harcama ile tüketim arasında ince bir sınır vardır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Toplam_harcama)"
+    },
+    {
+      "soru": "Tüketim nedir?",
+      "cevap": "Tüketim; üretilen mal ve hizmetlerin; gereksinim ve isteklerini karşılamaları amacıyla insanlar tarafından kullanılmasıdır. Keynesçi ekonomide tüketim, bireysel tüketim harcaması demektir ve tüketim fonksiyonu ile gösterilir. Tüketim fonksiyonunun en önemli kısmı marjinal tüketim eğilimidir. MPC elde edilen her yeni gelirin yüzde kaçının tüketim harcamaları için değerlendirildiğini gösterir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/T%C3%BCketim)"
+    },
+    {
+      "soru": "Uluslararası rezervler nedir?",
+      "cevap": "Uluslararası rezerv, herhangi bir para biriminin merkez bankaları ve para üstünde söz sahibi kuruluşlarca tutulan miktarıdır. Ancak günümüz koşullarında uluslararası rezerv terimi bu kurumların elinde tuttuğu döviz, altın ve özel çekme haklarını da kapsar. Günümüzde uluslararası rezervlerde baskın para birimi Amerikan dolarıdır. Bunun yanı sıra Euro büyük bir yüzde teşkil etmektedir. Japon yeni, İngiliz sterlini ve Çin yuanı uluslararası rezervlerde payını arttıran paralardır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_rezervler)"
+    },
+    {
+      "soru": "Washington Konsensüsü nedir?",
+      "cevap": "Washington Konsensüsü, ABD ve diğer G-8 ülkeleri tarafından kabul edilen; IMF, Dünya Bankası ve WTO tarafından dayatılan neo-liberal ekonomi politikalarıdır. IMF ve Dünya Bankası'nın standart paketi hâline gelmiştir. Latin ülkeleri için oluşturulmuş ama zamanla diğer gelişmekte olan ülkelere de yayılmıştır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Washington_Konsens%C3%BCs%C3%BC)"
     }
   ]
 }
