@@ -722,6 +722,66 @@
     {
       "soru": "Yenilenebilir enerji nedir?",
       "cevap": "Yenilenebilir enerji, güneş ışığı, rüzgar, yağmur, gelgitler, dalgalar ve jeotermal ısı gibi doğal süreçlerle sürekli yenilenen ve insan zaman ölçeğinde tükenmeyen enerji kaynaklarından elde edilen enerjidir. Başlıca yenilenebilir enerji kaynakları güneş enerjisi, rüzgâr enerjisi, dalga enerjisi, jeotermal enerji, hidrolik enerji ve biyokütle enerjisi olarak sıralanır. Bu kaynaklar, oluşum hızlarından çok daha hızlı tüketilen ve yanma sırasında yüksek miktarda sera gazı salan fosil yakıtlardan temel olarak ayrılır. 2024 yılı sonu itibarıyla, dünyada üretilen elektriğin % 30'dan fazlası yenilenebilir enerji kaynakları kullanılarak üretilmiştir. 2030 yılında bu oranın %45'in üzerine çıkması öngörülüyor. Amerikan Enerji Bakanlığı'nın ön görülerine göre 2014'te 5288 TWh (terawatt.saat) olan yenilenilenebilir enerjiden elektrik üretimi 2040'lara gelindiğinde 10000 TWh'ın üzerinde olacak. 2014 yılında 273 milyar dolar; 2015 yılında 285.9 milyar dolar yenilenebilir güç ve yakıtlarına yatırım yapılmıştır. 2014 yılında 665 GW (gigawatt) olan hidroelektrik dışında yeni kurulan santral kapasitesi... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Yenilenebilir_enerji)"
+    },
+    {
+      "soru": "Gelgit enerjisi nedir?",
+      "cevap": "Gelgit enerjisi, denizlerdeki oluşan gelgit olayından yararlanan yenilenebilir birincil enerji kaynağıdır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Gelgit_enerjisi)"
+    },
+    {
+      "soru": "Gibbs serbest enerjisi nedir?",
+      "cevap": "Gibbs serbest enerjisi; entalpiden, entropi ve mutlak sıcaklığın çarpımının çıkarılmasıyla elde edilen termodinamik bir değişkendir. Genel olarak kimyasal bir reaksiyonun enerji potansiyelinin işe dönüştürülebilmesiyle ilgilidir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Gibbs_serbest_enerjisi)"
+    },
+    {
+      "soru": "Google AI Modu nedir?",
+      "cevap": "AI Modu (İngilizce: AI Mode), Google Arama içerisinde kullanılan bir arama özelliğidir. Mart 2025'te Google, arama platformunda deneysel bir yapay zeka modu tanıttı. Bu özellik, kullanıcıların karmaşık ve çok parçalı sorgular girmesine ve karşılığında kapsamlı, yapay zeka tarafından oluşturulan yanıtlar almasına olanak tanır. Özellik, sistemin muhakeme yeteneklerini geliştiren ve metin, görsel ve ses dahil olmak üzere çok modlu girdileri destekleyen Google'ın gelişmiş Gemini modellerinden (başlangıçta Gemini 2.0, günümüzde Gemini 3 ailesi) güç almaktadır. Başlangıçta AI Modu, Search Labs platformu üzerinden Amerika Birleşik Devletleri'ndeki Google One AI Premium abonelerinin kullanımına sunuldu. Bu kademeli dağıtım, Google'ın daha geniş çaplı bir genel kullanımdan önce kullanıcı geri bildirimlerini toplamasına ve özelliği iyileştirmesine olanak tanıdı. Özellik, 18 Şubat 2026 tarihi itibarıyla \"AI Bakışı\" (AI Overviews) ile birlikte Türkiye'deki kullanıcıların da erişimine açılmıştır. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Google_AI_Modu)"
+    },
+    {
+      "soru": "Grafik işlem birimi nedir?",
+      "cevap": "Grafik işlemci birimi ya da kısaca GPU (İngilizce'de Graphics Processing Unit kelimelerin kısaltılmışı), kişisel bilgisayar, iş istasyonları veya oyun konsollarında grafik yaratımı için kullanılan aygıttır. Çağdaş GPU'lar bilgisayar grafiklerini işleme ve göstermekte son derece verimlidir ve yüksek paralel yapıları kompleks algoritmalar için CPU'dan daha etkin kılar. GPU ekran kartının hemen üstünde olabileceği gibi anakarta entegrede halde de olabilir. Yeni masaüstü bilgisayarların ve laptopların %90'ından fazlasında özel GPU'lardan çok daha güçsüz olan entegre GPU'lar kullanılmaktadır. Sayısal görüntü işleme ve bilgisayar grafiklerini hızlandırmak için tasarlanmış olup, ayrı bir grafik kartında bir bileşen olarak veya anakartlara, cep telefonlarına, kişisel bilgisayarlara, iş istasyonlarına ve oyun konsollarına gömülü olarak mevcuttur. Daha sonra, paralel yapıları nedeniyle utanç verici derecede paralel problemleri içeren grafik dışı hesaplamalar için kullanışlı oldukları keşfedilmiştir. GPU'ların çok sayıda hesaplamayı hızla gerçekleştirebilme yeteneği, veri yoğun ve hesaplama gerektiren... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Grafik_i%C5%9Flem_birimi)"
+    },
+    {
+      "soru": "Grist değirmeni nedir?",
+      "cevap": "Grist değirmeni (ayrıca: grist değirmeni, mısır değirmeni, un değirmeni, yem değirmeni) tahıl tanelerini un ve ufalama haline getirmektedir. Terim, öğütme mekanizmasına veya onu tutan binaya atıfta bulunabilir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Grist_de%C4%9Firmeni)"
+    },
+    {
+      "soru": "Hi! PARIS nedir?",
+      "cevap": "Hi! PARIS yapay zeka (AI) ve veri analitiği alanlarında eğitim, araştırma ve inovasyonu destekleyen Paris merkezli bir kuruluştur. Hi! PARIS'nin çalışmaları, teknik yapay zeka güvenliği ve yapay zeka etiği alanındaki araştırmaları, savunuculuğu ve yapay zeka güvenliği araştırma alanını büyütme desteğini kapsar. 2020 yılında HEC Paris ve Institut polytechnique de Paris tarafından oluşturulmuştur. Temmuz 2021'de Inria ortak oldu. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Hi!_PARIS)"
+    },
+    {
+      "soru": "Hibrit akıllı sistem nedir?",
+      "cevap": "Hibrit akıllı sistem, yapay zeka alt alanlarından gelen yöntem ve tekniklerin bir kombinasyonunu kullanan bir yazılım sistemini ifade eder: Nöro-sembolik sistemler Nöro-bulanık sistemler Hibrit bağlantıcı-sembolik modeller Bulanık uzman sistemler Bağlantıcı uzman sistemler Evrimsel sinir ağları Genetik bulanık sistemler Kaba bulanık hibridizasyon Bulanık, sinirsel veya evrimsel yöntemlerin yanı sıra sembolik akıl yürütme yöntemleriyle pekiştirmeli öğrenme. Bilişsel bilim perspektifinden bakıldığında, her bir doğal akıllı sistem hibrittir çünkü hem sembolik hem de alt sembolik seviyelerde zihinsel işlemler gerçekleştirmektedir. Son yıllarda, yapay zeka sistemlerinin entegrasyonu konusunun önemi giderek daha fazla tartışılmaktadır. Basit ve spesifik yapay zekâ sistemlerinin (bilgisayarlı görü, konuşma sentezleyici vb. sistemler veya yukarıda bahsedilen modellerden bazılarını kullanan yazılımlar gibi) zaten oluşturulduğu ve şimdi geniş kapsamlı yapay zeka oluşturmak için entegrasyonun zamanının geldiği fikrine dayanarak yapılan sistemlerdir. Bu yaklaşımın savunucuları Marvin Minsky, Ron... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Hibrit_ak%C4%B1ll%C4%B1_sistem)"
+    },
+    {
+      "soru": "IBM Watson nedir?",
+      "cevap": "Watson, IBM tarafından geliştirilen ve doğal dilde sorulan sorulara cevap vermek için tasarlanan bir yapay zekâ programıdır. Adı, IBM'e önayak olan Thomas J. Watson'dan gelmektedir; Watson, IBM'in DeepQA araştırma projesinin bir parçası olarak geliştirilmektedir. Program, POWER7 işlemcisi tabanlı sistemler üzerinde çalışmaktadır. 2011 süresince Watson, yetenekleri test edilme amacıyla televizyondaki yarışma programı Jeopardy!'da tamamlandı. İki oyunda, üç Jeopardy! bölümünde kombine edilmiş denk yayın, 14-16 Şubat'ta yayınlandı; Watson, Jeopardy!'da tüm zamanların en çok parasını kazanan Brad Rutter ile en uzun süre şampiyon serisini elinde tutan Ken Jennings'i geçti. Ken Jennings ve Brad Rutter, ilk oyunlarında sırasıyla 300.000$ ve 200.000$ kazanırken Watson, ilk oyununda 1 milyon dolar kazandı. Jennings ve Rutter, kazandıklarının yarısını hayır amacıyla bağışlama sözü verirken IBM, Watson'un kazandıklarını iki kurum arasında böldü. Bu, Jeopardy! tarihinde insanın makineye karşı olan ilk yarışıydı. Yarışmada, tüm yarışmacılar, Watson dahil, sunucunun tamamen ipucu vermesine kadar beklemek... (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/IBM_Watson)"
+    },
+    {
+      "soru": "IBM Watsonx nedir?",
+      "cevap": "Watsonx, IBM'in ticari bulut tabanlı üretken yapay zeka ve bilimsel veri platformu. Başta IBM'in kendi Granite modeli dahil olmak üzere birçok büyük dil modelini destekler. Platform, şirket odaklı bir yapay zeka aracıdır ve müşterilerin isteklerine göre kişiselleştirilebildiği gibi IBM'in kullanıcı verileri üzerinde hak iddia etmemesi sebebiyle kişiye özel veriyle eğitilebilir. Platform ayrıca önceden eğitilmiş modellerin girilen yeni veriyi öğrenmelerine olanak tanıyan ince ayar özelliğine sahiptir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/IBM_Watsonx)"
+    },
+    {
+      "soru": "Nordex nedir?",
+      "cevap": "Nordex SE, rüzgâr türbinleri tasarlayan, üreten ve satan bir Alman şirketidir. Yönetim kademesinin Hamburg'da bulunmasına rağmen şirketin merkezi Alman kenti Rostock'tadır. Üretim Rostock'un yanı sıra Çin'de ve kısa bir süre için de olsa Jonesboro, Arkansas gerçekleşir. Şirket Danimarka, Give'de 1985 yılında kurulmuştur. O zamandan beri, şirket giderek büyüdü. 1995 yılında seri üretimde Nordex, 1 MW türbini çıkarabilen ilk firma oldu. Südwind Babcock-Borsig şirketi 1 Ekim 2001'de Nordex'e tamamen dahil edildi. Nordex ayrıca daha önce iflas etmiş olan üretici Südwind'in türbinlerini üretmeye başladı. Nordex 2001'den itibaren 1,5 MW sınıfında (ProTec MD 1.500 kW) türbin üretmeye başladı - aslen \"pro + pro Energiesysteme\" (aerodyn Energiesysteme GmbH ve Denker & Wulf'un bir yan kuruluşu) S70'i ve daha sonra lisans ile S77'yi geliştirdi. 2016 yılında İspanyol holding Acciona'nın rüzgar türbini üretim iş birimi olan Acciona Windpower, Nordex'in iş birimleriyle birleşerek Nordex Group'u oluşturdu. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Nordex)"
+    },
+    {
+      "soru": "Rüzgâr gücü nedir?",
+      "cevap": "Rüzgâr gücü, elektrik üretmek için rüzgâr türbinleri, mekaniksel güç için yel değirmeni, su veya kuyu pompalama için rüzgâr pompaları veya gemileri yürütmek için yelkenler kullanarak rüzgârın kullanışlı formundaki rüzgâr enerjisinin sonucudur. 2022 itibarıyla dünya çapındaki rüzgâr enerji santrallerinin (RES) elektrik üretimi 2000 TWs'a (terawattsaat) ulaşmıştır. Bu da dünyada kullanılan elektriğin %7'si anlamına gelmektedir. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_g%C3%BCc%C3%BC)"
+    },
+    {
+      "soru": "Rüzgâr güç endüstrisi nedir?",
+      "cevap": "Rüzgâr güç endüstrisi, Rüzgâr türbinlerinin tasarımı, imalatı, yapım ve bakımı ile ilgilidir. Modern Rüzgâr güç endüstrisi, 1979'da Danimarkalı imalatçılar tarafından seri üretime geçti. Endüstri şu an hızlı bir küreselleşme ve gelişim sürecine girdi. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_g%C3%BC%C3%A7_end%C3%BCstrisi)"
+    },
+    {
+      "soru": "Savonius rüzgâr türbini nedir?",
+      "cevap": "Savonius rüzgar türbinleri, rüzgârın kuvvetini dönen bir şaft üzerinde torka dönüştürmek için kullanılan bir tür dikey eksenli rüzgâr türbinidir (DERT). Türbin, genellikle (ancak her zaman değil) dönen bir şaft veya çerçeve üzerine dikey olarak yerleştirilmiş, ya yere sabitlenmiş ya da havadaki sistemlere bağlanmış birçok kanat profilinden oluşur. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Savonius_r%C3%BCzg%C3%A2r_t%C3%BCrbini)"
+    },
+    {
+      "soru": "Tezek nedir?",
+      "cevap": "Tezek, yakıt olarak kullanılan kurutulmuş hayvan dışkısıdır. Genelde sığır gibi büyükbaş hayvanların dışkısı (mayısı) henüz sıcakken, yani hayvan dışkıyı bırakır bırakmaz kolay tutuşsun diye içine biraz ot, saman karıştırılarak iki el kullanılarak hamur açar gibi düzleştirilip yuvarlaklaştırılır ve daha sonra kuruyunca kolayca kaldırılabilsin diye düz bir zemine çoğunlukla da bina duvarlarına yapıştırılırlar. (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Tezek)"
+    },
+    {
+      "soru": "Yenilenebilir Enerji Genel Müdürlüğü nedir?",
+      "cevap": "Yenilenebilir Enerji Genel Müdürlüğü (YEGM), 2 Kasım 2011 tarihinde 662 sayılı Kanun hükmünde kararname ile kuruldu. 662 sayılı Enerji ve Tabii Kaynaklar Bakanlığı'nın teşkilat ve görevleri hakkında kanun hükmünde kararname ile bazı kanun ve kanun hükmünde kararnamelerde değişiklik yapılmasına dair kanun hükmünde kararname uyarınca Elektrik İşleri Etüt İdaresi Genel Müdürlüğü kapatılmış olmakla beraber yenilenebilir enerji ve enerji verimliliğine ilişkin görevler, 3154 sayılı Kanun'un 10. maddesi uyarınca kurulan Yenilenebilir Enerji Genel Müdürlüğü çatısı altında devam etti. 10 Temmuz 2018 sayılı Resmi Gazete'de yayınlanan Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin (Kararname Numarası: 1) beşinci bölümünde Enerji ve Tabii Kaynaklar Bakanlığı görev, yetkileri ve teşkilat yapısı belirlenirken Yenilenebilir enerji ve enerji verimliliği alanındaki konular Enerji İşleri Genel Müdürlüğü'nün görevlerine devredildi.[1] (Kaynak: Türkçe Vikipedi — https://tr.wikipedia.org/wiki/Yenilenebilir_Enerji_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC)"
     }
   ]
 }
