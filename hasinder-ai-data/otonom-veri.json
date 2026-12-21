@@ -152,7 +152,7 @@
     },
     {
       "soru": "1 Amerikan Doları kaç Türk Lirası?",
-      "cevap": "Güncel döviz verilerine göre 1 Amerikan Doları 51.42 Türk Lirası değerindedir (döviz kuru tarihi: 2026-12-18). Kaynak: Frankfurter App (https://api.frankfurter.app)."
+      "cevap": "Güncel döviz verilerine göre 1 Amerikan Doları 51.44 Türk Lirası değerindedir (döviz kuru tarihi: 2026-12-21). Kaynak: Frankfurter App (https://api.frankfurter.app)."
     },
     {
       "soru": "TCMB güncel Amerikan Doları (USD) kuru ne kadar?",
@@ -172,7 +172,7 @@
     },
     {
       "soru": "1 Euro kaç Türk Lirası?",
-      "cevap": "Güncel çapraz kurlara göre 1 Euro yaklaşık 55.04 Türk Lirası seviyesindedir (tarih: 2026-12-18). Kaynak: Frankfurter App."
+      "cevap": "Güncel çapraz kurlara göre 1 Euro yaklaşık 55.07 Türk Lirası seviyesindedir (tarih: 2026-12-21). Kaynak: Frankfurter App."
     },
     {
       "soru": "Türkiye'nin 2025 yılı cari işlemler dengesi (USD) ne kadardı?",
@@ -228,15 +228,15 @@
     },
     {
       "soru": "Ollama açık kaynak yerel LLM platformu nedir?",
-      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 190,940 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
+      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 190,954 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
     },
     {
       "soru": "llama.cpp açık kaynak LLM çıkarım motoru nedir?",
-      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 140,080 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
+      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 140,089 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
     },
     {
       "soru": "vLLM açık kaynak yüksek hızlı LLM sunucusu nedir?",
-      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 99,265 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
+      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 99,276 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
     },
     {
       "soru": "Hugging Face Transformers açık kaynak yapay zekâ kütüphanesi nedir?",
@@ -244,19 +244,19 @@
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 161,657 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 161,665 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
-      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 151,028 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
+      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 151,032 GitHub yıldızı, son güncelleme: 2026-12-21). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
     },
     {
       "soru": "GitHub üzerinde öne çıkan güncel ücretsiz açık kaynak LLM repoları hangileridir?",
-      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: MervinPraison/PraisonAI (10,567 yıldız: Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully.) | langwatch/langwatch (5,091 yıldız: Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.) | paperclipai/paperclip (123,481 yıldız: The open-source app everyone uses to manage agents at work) | makecindy/cindy (11,368 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | langfuse/langfuse (38,883 yıldız: 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One.) | kortix-ai/CompanyOS (20,945 yıldız: Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
+      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: elie222/rakazo (12,301 yıldız: Open-source Grok Bot alternative. Choose your own model and sandbox.) | makecindy/cindy (11,370 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | vercel/ai (28,677 yıldız: The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications.) | pollinations/pollinations (5,395 yıldız: Your Friendly Open-Source Gen-AI Platform) | a2ui-project/a2ui (20,000 yıldız: Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter.) | uxlfoundation/oneDNN (4,112 yıldız: Open-source library of optimized deep learning operations (matmul, convolution, attention) for CPUs (x64, AArch64, RISC-V) and Intel GPUs.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 190,940 yıldız), ggml-org/llama.cpp (MIT, 140,080 yıldız), vllm-project/vllm (Apache-2.0, 99,265 yıldız), huggingface/transformers (Apache-2.0, 170,091 yıldız), open-webui/open-webui (NOASSERTION, 161,657 yıldız), langchain-ai/langchain (MIT, 151,028 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 190,954 yıldız), ggml-org/llama.cpp (MIT, 140,089 yıldız), vllm-project/vllm (Apache-2.0, 99,276 yıldız), huggingface/transformers (Apache-2.0, 170,091 yıldız), open-webui/open-webui (NOASSERTION, 161,665 yıldız), langchain-ai/langchain (MIT, 151,032 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
