@@ -228,35 +228,35 @@
     },
     {
       "soru": "Ollama açık kaynak yerel LLM platformu nedir?",
-      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 191,615 GitHub yıldızı, son güncelleme: 2026-12-27). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
+      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 191,661 GitHub yıldızı, son güncelleme: 2026-12-28). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
     },
     {
       "soru": "llama.cpp açık kaynak LLM çıkarım motoru nedir?",
-      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 140,974 GitHub yıldızı, son güncelleme: 2026-12-27). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
+      "cevap": "ggml-org/llama.cpp, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: C++, yaklaşık 141,009 GitHub yıldızı, son güncelleme: 2026-12-28). Özet: LLM inference in C/C++ Depo adresi: https://github.com/ggml-org/llama.cpp"
     },
     {
       "soru": "vLLM açık kaynak yüksek hızlı LLM sunucusu nedir?",
-      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 99,706 GitHub yıldızı, son güncelleme: 2026-12-27). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
+      "cevap": "vllm-project/vllm, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 99,740 GitHub yıldızı, son güncelleme: 2026-12-28). Özet: A high-throughput and memory-efficient inference and serving engine for LLMs Depo adresi: https://github.com/vllm-project/vllm"
     },
     {
       "soru": "Hugging Face Transformers açık kaynak yapay zekâ kütüphanesi nedir?",
-      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 170,418 GitHub yıldızı, son güncelleme: 2026-12-26). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
+      "cevap": "huggingface/transformers, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (Apache-2.0 lisansı, ana dil: Python, yaklaşık 170,435 GitHub yıldızı, son güncelleme: 2026-12-28). Özet: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. Depo adresi: https://github.com/huggingface/transformers"
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 162,248 GitHub yıldızı, son güncelleme: 2026-12-27). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 162,291 GitHub yıldızı, son güncelleme: 2026-12-28). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
-      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 151,258 GitHub yıldızı, son güncelleme: 2026-12-27). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
+      "cevap": "langchain-ai/langchain, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Python, yaklaşık 151,272 GitHub yıldızı, son güncelleme: 2026-12-27). Özet: The agent engineering platform. Depo adresi: https://github.com/langchain-ai/langchain"
     },
     {
       "soru": "GitHub üzerinde öne çıkan güncel ücretsiz açık kaynak LLM repoları hangileridir?",
-      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: paperclipai/paperclip (124,775 yıldız: The open-source app everyone uses to manage agents at work) | Shubhamsaboo/awesome-llm-apps (149,636 yıldız: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.) | makecindy/cindy (11,658 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | future-agi/future-agi (7,005 yıldız: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations ·.) | kortix-ai/CompanyOS (20,979 yıldız: Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep.) | n8n-io/nod (8,093 yıldız: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
+      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: QwenLM/qwen-code (31,625 yıldız: Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model.) | future-agi/future-agi (7,090 yıldız: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations ·.) | QuantumNous/new-api (54,302 yıldız: Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage.) | beenuar/AiSOC (9,714 yıldız: Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger.) | LibreChat-AI/LibreChat (48,668 yıldız: The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents.) | Shubhamsaboo/awesome-llm-apps (149,695 yıldız: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 191,615 yıldız), ggml-org/llama.cpp (MIT, 140,974 yıldız), vllm-project/vllm (Apache-2.0, 99,706 yıldız), huggingface/transformers (Apache-2.0, 170,418 yıldız), open-webui/open-webui (NOASSERTION, 162,248 yıldız), langchain-ai/langchain (MIT, 151,258 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 191,661 yıldız), ggml-org/llama.cpp (MIT, 141,009 yıldız), vllm-project/vllm (Apache-2.0, 99,740 yıldız), huggingface/transformers (Apache-2.0, 170,435 yıldız), open-webui/open-webui (NOASSERTION, 162,291 yıldız), langchain-ai/langchain (MIT, 151,272 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
@@ -372,7 +372,7 @@
     },
     {
       "soru": "Resmî Gazete güncel öne çıkan kararları ve yönetmelikleri nelerdir?",
-      "cevap": "Resmî Gazete güncel bülteninden öne çıkan başlıklar (27.12.2026): –– Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği | –– Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği | –– Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15143 (1-227) Sayılı Kararları | –– Enerji Piyasası Düzenleme Kurulunun 24/12/2026 Tarihli ve 15162, 15170, 15174, 15175, 15176, 15177, 15178, 15179, 15180, 15181, 15182, 15186 ve 15187 Sayılı Kararları | b - Artırma, Eksiltme ve İhale İlânları | – T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri. Tam metinler için: https://www.resmigazete.gov.tr"
+      "cevap": "Resmî Gazete güncel bülteninden öne çıkan başlıklar (28.12.2026): –– Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği | –– Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği | –– İstanbul Arel Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik | –– İstanbul Arel Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği | –– Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği | –– IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) ile İlgili 2026/17 Sayılı Cumhurbaşkanlığı Genelgesi | b - Artırma, Eksiltme ve İhale İlânları | – T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri. Tam metinler için: https://www.resmigazete.gov.tr"
     },
     {
       "soru": "Türkiye'nin 2025 yılı sanayi katma değerinin GSYİH içindeki payı (%) ne kadardı?",
