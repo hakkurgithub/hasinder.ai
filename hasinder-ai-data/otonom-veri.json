@@ -244,7 +244,7 @@
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 162,418 GitHub yıldızı, son güncelleme: 2026-12-29). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 162,419 GitHub yıldızı, son güncelleme: 2026-12-29). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
@@ -256,7 +256,7 @@
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 191,813 yıldız), ggml-org/llama.cpp (MIT, 141,147 yıldız), vllm-project/vllm (Apache-2.0, 99,822 yıldız), huggingface/transformers (Apache-2.0, 170,493 yıldız), open-webui/open-webui (NOASSERTION, 162,418 yıldız), langchain-ai/langchain (MIT, 151,330 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 191,813 yıldız), ggml-org/llama.cpp (MIT, 141,147 yıldız), vllm-project/vllm (Apache-2.0, 99,822 yıldız), huggingface/transformers (Apache-2.0, 170,493 yıldız), open-webui/open-webui (NOASSERTION, 162,419 yıldız), langchain-ai/langchain (MIT, 151,330 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
