@@ -228,7 +228,7 @@
     },
     {
       "soru": "Ollama açık kaynak yerel LLM platformu nedir?",
-      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 192,184 GitHub yıldızı, son güncelleme: 2027-01-02). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
+      "cevap": "ollama/ollama, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (MIT lisansı, ana dil: Go, yaklaşık 192,185 GitHub yıldızı, son güncelleme: 2027-01-02). Özet: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. Depo adresi: https://github.com/ollama/ollama"
     },
     {
       "soru": "llama.cpp açık kaynak LLM çıkarım motoru nedir?",
@@ -244,7 +244,7 @@
     },
     {
       "soru": "Open WebUI ücretsiz açık kaynak yapay zekâ arayüzü nedir?",
-      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 162,709 GitHub yıldızı, son güncelleme: 2027-01-02). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
+      "cevap": "open-webui/open-webui, ücretsiz ve açık kaynaklı bir yapay zekâ/LLM projesidir (NOASSERTION lisansı, ana dil: Svelte, yaklaşık 162,710 GitHub yıldızı, son güncelleme: 2027-01-02). Özet: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) Depo adresi: https://github.com/open-webui/open-webui"
     },
     {
       "soru": "LangChain yapay zekâ uygulama geliştirme çatısı nedir?",
@@ -252,11 +252,11 @@
     },
     {
       "soru": "GitHub üzerinde öne çıkan güncel ücretsiz açık kaynak LLM repoları hangileridir?",
-      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: strelov1/freehire (4,341 yıldız: Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.) | ExplosiveCoderflome/AI-Novel-Writing-Assistant (3,992 yıldız: Biz Novel Studio · 开源 AI 小说写作助手 | Open-source AI novel writing assistant. 支持中英文长篇小说、网文连载和短篇创作。自动导演分卷规划、逐章写作与审校，追踪人物关系和伏笔，支持拆书与写法引擎。AI.) | elie222/rakazo (12,992 yıldız: Open-source Grok Bot alternative. Choose your own model and sandbox.) | makecindy/cindy (11,916 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | kortix-ai/CompanyOS (21,002 yıldız: Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep.) | paperclipai/paperclip (126,289 yıldız: The open-source app everyone uses to manage agents at work). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
+      "cevap": "GitHub açık kaynak yapay zekâ ekosisteminde güncel olarak öne çıkan ücretsiz LLM projeleri: future-agi/future-agi (8,642 yıldız: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations ·.) | makecindy/cindy (11,917 yıldız: Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。) | paperless-ngx/paperless-ngx (50,223 yıldız: A community-supported open-source document management system: scan, index and archive all your documents) | strelov1/freehire (4,341 yıldız: Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.) | mengxi-ream/read-frog (10,838 yıldız: 🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代) | ExplosiveCoderflome/AI-Novel-Writing-Assistant (3,992 yıldız: Biz Novel Studio · 开源 AI 小说写作助手 | Open-source AI novel writing assistant. 支持中英文长篇小说、网文连载和短篇创作。自动导演分卷规划、逐章写作与审校，追踪人物关系和伏笔，支持拆书与写法引擎。AI.). (Kaynak: GitHub Açık API, otomatik güncelleme.)"
     },
     {
       "soru": "Ücretsiz ve açık kaynak yerel LLM çalıştırmak için hangi araçlar kullanılır?",
-      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 192,184 yıldız), ggml-org/llama.cpp (MIT, 141,606 yıldız), vllm-project/vllm (Apache-2.0, 100,054 yıldız), huggingface/transformers (Apache-2.0, 170,629 yıldız), open-webui/open-webui (NOASSERTION, 162,709 yıldız), langchain-ai/langchain (MIT, 151,445 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
+      "cevap": "Ücretsiz ve açık kaynak büyük dil modellerini (LLM) yerel veya sunucu ortamında çalıştırmak için en yaygın kullanılan GitHub projeleri: ollama/ollama (MIT, 192,185 yıldız), ggml-org/llama.cpp (MIT, 141,606 yıldız), vllm-project/vllm (Apache-2.0, 100,054 yıldız), huggingface/transformers (Apache-2.0, 170,629 yıldız), open-webui/open-webui (NOASSERTION, 162,710 yıldız), langchain-ai/langchain (MIT, 151,445 yıldız). Bu araçlar API ücreti ödemeden açık ağırlıklı modellerle çalışma imkânı sunar."
     },
     {
       "soru": "Hugging Face üzerinde öne çıkan ücretsiz açık kaynak Türkçe LLM modelleri hangileridir?",
